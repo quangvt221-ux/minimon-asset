@@ -73,16 +73,16 @@
   },
   "Icon/Icon003.png": {
    "h": 1280,
-   "sha256": "31104435e6e4f93ac64e889aaf177c3eb4ea2ccfc7f92de68a127e380d863206",
-   "size": 1849953,
-   "v": "31104435",
+   "sha256": "dba92a0e57b618cc7cbee7be2805c13f751bed227be5f089b6872cf6e228d1dc",
+   "size": 2000118,
+   "v": "dba92a0e",
    "w": 1280
   },
   "Icon/Icon004.png": {
    "h": 1280,
-   "sha256": "36c471aed97ac66b7f95a5a45d9c859eeb2827d747c5d029fc71aca6781a5881",
-   "size": 990525,
-   "v": "36c471ae",
+   "sha256": "2a8999917b6173adc8848d0ebc54f5bfae498feb94f92003e06ae941e14fe10d",
+   "size": 1308550,
+   "v": "2a899991",
    "w": 1280
   },
   "Icon/IconA1.png": {
@@ -682,10 +682,10 @@
   },
   "Minimon/Miti.png": {
    "h": 1536,
-   "sha256": "4c88f8bbace068d2dbbcd71306d44aa012c51eb25ebb786628aefcfe0291ac2b",
-   "size": 281457,
-   "v": "4c88f8bb",
-   "w": 1024
+   "sha256": "bac215236e29c7f3e4ec5bf7129c022c926252eb0ebd4d2ff7102ce4c9e21fd4",
+   "size": 3022020,
+   "v": "bac21523",
+   "w": 2048
   },
   "Minimon/Mitomaze.png": {
    "h": 1536,
