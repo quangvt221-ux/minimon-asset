@@ -535,9 +535,9 @@
   },
   "Minimon/Greedy.png": {
    "h": 1536,
-   "sha256": "1f2f7e6a3c362596e4e432af554a2fab9dc7e33791397e9507ec6d3c30c165db",
-   "size": 4356556,
-   "v": "1f2f7e6a",
+   "sha256": "b8e63e7815122732f482d7dbf9c69fd8773a15399b918ae974aeeb02a40de0d7",
+   "size": 4916725,
+   "v": "b8e63e78",
    "w": 2048
   },
   "Minimon/Growly.png": {
@@ -702,11 +702,11 @@
    "w": 1024
   },
   "Minimon/Maxquin.png": {
-   "h": 1086,
-   "sha256": "1637289752ed4340b1901f300b33aaef610e40857ca1af12e51ce35698b45ddc",
-   "size": 2286327,
-   "v": "16372897",
-   "w": 1448
+   "h": 1536,
+   "sha256": "a888cb3f66f527abd174cba6d745b314e6fe9f0f2a8bec6175aee91cb8e5f366",
+   "size": 3724617,
+   "v": "a888cb3f",
+   "w": 2048
   },
   "Minimon/Mianti.png": {
    "h": 1536,
@@ -913,9 +913,9 @@
   },
   "Minimon/Starsky.png": {
    "h": 1536,
-   "sha256": "23b460758335a1b608e7a5b2a916ccb34140e30a7a00db9162524a7b8e2403ea",
-   "size": 6039917,
-   "v": "23b46075",
+   "sha256": "e9fc6d875a16809f733048fd87d92c3f24dc45069370e45630d2a6a8edd0bf3d",
+   "size": 5996805,
+   "v": "e9fc6d87",
    "w": 2048
   },
   "Minimon/Starwing.png": {
