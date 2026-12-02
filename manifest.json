@@ -1,5 +1,5 @@
 {
- "count": 194,
+ "count": 195,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -87,9 +87,9 @@
   },
   "Icon/Icon005.png": {
    "h": 1280,
-   "sha256": "5db04fdd8e4ef2e79a1be49b2f80940dc8f195ab657652d7682adec351a56a18",
-   "size": 2250814,
-   "v": "5db04fdd",
+   "sha256": "e6ce7b728dd17dd899c89e142d9ea7c5f7fa7ef073da43ae277a7e480a214dbb",
+   "size": 2317148,
+   "v": "e6ce7b72",
    "w": 1280
   },
   "Icon/IconA1.png": {
@@ -575,6 +575,13 @@
    "v": "e72ea4db",
    "w": 1024
   },
+  "Minimon/GioGod.png": {
+   "h": 3072,
+   "sha256": "bd1591da5f0796ea550ff3f1ba7754e685baec90a31ce2e50bfb0b26f384f0ed",
+   "size": 15300509,
+   "v": "bd1591da",
+   "w": 4096
+  },
   "Minimon/Glaciolf.png": {
    "h": 1536,
    "sha256": "407c007ade1599ab595f0fce0b75104cfb83ce5646fba4f30266d849f8bd4b5f",
@@ -822,10 +829,10 @@
   },
   "Minimon/Pikazard.png": {
    "h": 1536,
-   "sha256": "6a295edcf60167c775f0717cf231c55bd8acc295843e416838ef7f8731961b23",
-   "size": 353236,
-   "v": "6a295edc",
-   "w": 1024
+   "sha256": "4c1d43f770e5e819dcb9015fc46aba99432b8d6032db8a0b2d08e9fb417c7b9f",
+   "size": 4480478,
+   "v": "4c1d43f7",
+   "w": 2048
   },
   "Minimon/Pillartem.png": {
    "h": 1536,
