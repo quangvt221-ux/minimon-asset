@@ -66,9 +66,9 @@
   },
   "Icon/Icon001.png": {
    "h": 1280,
-   "sha256": "d462ff062b5f11a3d5c4b68b173aa25dcc3f9f0c2c9b441828e946ca3e302618",
-   "size": 3499110,
-   "v": "d462ff06",
+   "sha256": "bf7e4eda87e41ee2b98bdc6a10c3e34f89d36e2b6fb9411377f2cafc4ec2b1f4",
+   "size": 3513628,
+   "v": "bf7e4eda",
    "w": 1280
   },
   "Icon/Icon003.png": {
@@ -561,7 +561,7 @@
    "v": "e72ea4db",
    "w": 1024
   },
-  "Minimon/GioGod.png": {
+  "Minimon/Giong.png": {
    "h": 3072,
    "sha256": "bd1591da5f0796ea550ff3f1ba7754e685baec90a31ce2e50bfb0b26f384f0ed",
    "size": 15300509,
