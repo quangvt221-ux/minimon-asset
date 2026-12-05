@@ -66,9 +66,9 @@
   },
   "Icon/Icon001.png": {
    "h": 1280,
-   "sha256": "b86c909971a030d9d3008871c68066e50996356e70d2e095cffa72ee822e1156",
-   "size": 3641483,
-   "v": "b86c9099",
+   "sha256": "b521957ff9b2560c7422413dc4e5fb42638488729477030d7edcc63d332c41fe",
+   "size": 3642100,
+   "v": "b521957f",
    "w": 1280
   },
   "Icon/Icon003.png": {
@@ -801,10 +801,10 @@
   },
   "Minimon/Minitus.png": {
    "h": 1536,
-   "sha256": "77e01b1cc0ff8e0c5f43e83b629aa8b4ad6fe21e9e1d80d7ce42a2f44b65f74a",
-   "size": 350927,
-   "v": "77e01b1c",
-   "w": 1024
+   "sha256": "db3dda552d0e18702103be83490451c25a2614fdcb96d670fc2b1d8c8ceedfde",
+   "size": 4497132,
+   "v": "db3dda55",
+   "w": 2048
   },
   "Minimon/Miti.png": {
    "h": 1536,
