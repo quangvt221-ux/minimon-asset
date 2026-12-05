@@ -1,5 +1,5 @@
 {
- "count": 202,
+ "count": 206,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -640,10 +640,10 @@
   },
   "Minimon/Hoaboo.png": {
    "h": 1536,
-   "sha256": "ab73f9586e8ed2cd03a5ebd12a68e9bd0eccd0ffa1b9b15d03de4efa5001be61",
-   "size": 285939,
-   "v": "ab73f958",
-   "w": 1024
+   "sha256": "51a0f2c459143982f7a4cb058d9e73bce38764380a7a90766388048031681a1e",
+   "size": 5701898,
+   "v": "51a0f2c4",
+   "w": 2048
   },
   "Minimon/Huthachila.png": {
    "h": 3072,
@@ -703,10 +703,10 @@
   },
   "Minimon/Kimboo.png": {
    "h": 1536,
-   "sha256": "6e180c4bd294e2b84aa7ced5a63001afecc07c1affafb79ab928ea0d349664df",
-   "size": 284081,
-   "v": "6e180c4b",
-   "w": 1024
+   "sha256": "c87bdecb99f3a1ef16610f64bb3868dba0a0e1588c2c3ae32f7581bbce08ec90",
+   "size": 5036456,
+   "v": "c87bdecb",
+   "w": 2048
   },
   "Minimon/Kingess.png": {
    "h": 3072,
@@ -997,10 +997,10 @@
   },
   "Minimon/Starboo.png": {
    "h": 1536,
-   "sha256": "789345f8f247c751dfd189e97622832cda8ca8714ee4f44d986c3acf8b8946bf",
-   "size": 272011,
-   "v": "789345f8",
-   "w": 1024
+   "sha256": "aa783554473dc6a8f113d5001a97efd8707d07e05d7a4e8fc3925c843ec5a752",
+   "size": 5325740,
+   "v": "aa783554",
+   "w": 2048
   },
   "Minimon/Starsky.png": {
    "h": 1536,
@@ -1259,6 +1259,34 @@
    "sha256": "0d2478ee64026dbc4297b56451d6dad69e7e86835ab1c690b700808f624e1c55",
    "size": 695537,
    "v": "0d2478ee",
+   "w": 768
+  },
+  "VFX/VFX_CORE_04.png": {
+   "h": 1152,
+   "sha256": "d6e8baf17dcae56d25288e541f193e35dbee10eff206e1a4e99e4d6a12d46290",
+   "size": 1415390,
+   "v": "d6e8baf1",
+   "w": 768
+  },
+  "VFX/VFX_CORE_05.png": {
+   "h": 1152,
+   "sha256": "8c4c570dad9166dae42903af255a01db0afeee532c4c5ab3d8fa5f09b22db99c",
+   "size": 1485767,
+   "v": "8c4c570d",
+   "w": 768
+  },
+  "VFX/VFX_CORE_06.png": {
+   "h": 1152,
+   "sha256": "5a7fd9daf51d566c3ad8362a7841df30432beccd62622083bb07a2978ca6038c",
+   "size": 1282138,
+   "v": "5a7fd9da",
+   "w": 768
+  },
+  "VFX/VFX_CORE_07.png": {
+   "h": 1152,
+   "sha256": "a58540ef49ac02820751773d209bc90cb7a7d9a74ae1b02bc55a884b9e561177",
+   "size": 1491944,
+   "v": "a58540ef",
    "w": 768
   },
   "VFX/VFX_bind.png": {
