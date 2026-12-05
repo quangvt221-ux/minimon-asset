@@ -1,5 +1,5 @@
 {
- "count": 206,
+ "count": 207,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -101,9 +101,9 @@
   },
   "Icon/Icon007.png": {
    "h": 1280,
-   "sha256": "cc859c9088884309829ab3bbec554e0bba6f9c52380b34064abdf541d6604c0e",
-   "size": 1057450,
-   "v": "cc859c90",
+   "sha256": "8d4430b19b65199f5d833c8657c07047d07963092e53c8b6044fbb07e415517b",
+   "size": 2071000,
+   "v": "8d4430b1",
    "w": 1280
   },
   "Icon/IconA1.png": {
@@ -526,6 +526,13 @@
    "v": "be2bc93e",
    "w": 2560
   },
+  "Minimon/Freejin.png": {
+   "h": 1536,
+   "sha256": "d278307b80396770648d7d80205d342426287f7963d93bfbae8693a44d59d46b",
+   "size": 4727724,
+   "v": "d278307b",
+   "w": 2048
+  },
   "Minimon/Frostpup.png": {
    "h": 1536,
    "sha256": "81e171f7dffdbc89d9c5bf96e97f1ae3029653a75a2d1f81987937bf417f260e",
@@ -675,24 +682,24 @@
   },
   "Minimon/Impark.png": {
    "h": 1536,
-   "sha256": "d80c312e8c5ad3bbc206b6a70584cd9f9933f21e3fa3e770c56353c2e8608970",
-   "size": 331039,
-   "v": "d80c312e",
-   "w": 1024
+   "sha256": "833af3133308bef3f3b843ee152331543556f1005b4c758fe6a40045557d6d07",
+   "size": 3937127,
+   "v": "833af313",
+   "w": 2048
   },
   "Minimon/Impba.png": {
    "h": 1536,
-   "sha256": "685e91a55e2317f13ed3b057909eff907f75fd7340207009d78332e2cab0bfe9",
-   "size": 418003,
-   "v": "685e91a5",
-   "w": 1024
+   "sha256": "30272aaee5ac0474fdee44f45be828f84b3f4100528b2b09e5c85f1e333900d1",
+   "size": 5116549,
+   "v": "30272aae",
+   "w": 2048
   },
   "Minimon/Impower.png": {
    "h": 1536,
-   "sha256": "6681f0ec8fb94e0b51985c73a978308f5f381c179ee465bfc392f263c5d04aa2",
-   "size": 435011,
-   "v": "6681f0ec",
-   "w": 1024
+   "sha256": "0bc9388ccd168ff2c10e712ee1427e49fbfb09eb0c9ffa6fc8336ad5241eb838",
+   "size": 4656735,
+   "v": "0bc9388c",
+   "w": 2048
   },
   "Minimon/Ivy.png": {
    "h": 1536,
@@ -787,9 +794,9 @@
   },
   "Minimon/Midjin.png": {
    "h": 1536,
-   "sha256": "d278307b80396770648d7d80205d342426287f7963d93bfbae8693a44d59d46b",
-   "size": 4727724,
-   "v": "d278307b",
+   "sha256": "4aa40432bb5ebcf54d9fab7dd1d47cd5dc64ff966eb04ff238b38272e8b4f518",
+   "size": 3902949,
+   "v": "4aa40432",
    "w": 2048
   },
   "Minimon/Minitus.png": {
@@ -1088,24 +1095,24 @@
   },
   "Minimon/VF3.png": {
    "h": 1536,
-   "sha256": "ced38b24f5a146522b2f80591835369f0c499bbfa5c6b9fa1e84854e791e48b6",
-   "size": 4126838,
-   "v": "ced38b24",
-   "w": 2560
+   "sha256": "dcb2dcf47bbb07aabf7cc42c44145a763d70626387e48b59021a649be230ec77",
+   "size": 5178550,
+   "v": "dcb2dcf4",
+   "w": 2048
   },
   "Minimon/VFcraft.png": {
-   "h": 1536,
-   "sha256": "6550530b2909c4961fdd470eb20f08faf209489dcac69f00ea5d25be8d298352",
-   "size": 3014174,
-   "v": "6550530b",
-   "w": 2560
+   "h": 6144,
+   "sha256": "fb108bd96f3e977d9f8be76a643ea9fafda35536d930499ee3ea7bb3494eb27e",
+   "size": 35183672,
+   "v": "fb108bd9",
+   "w": 8192
   },
   "Minimon/VFrhino.png": {
    "h": 1536,
-   "sha256": "d88ae2ae2ab8352b592440fdcd17db75f6a48debe72e33d3c6e4c5678d797572",
-   "size": 3872812,
-   "v": "d88ae2ae",
-   "w": 2560
+   "sha256": "bae033b4c2d4516168db48719708d5c0389f3e001b57d1334bd604cdba2f94e0",
+   "size": 4588806,
+   "v": "bae033b4",
+   "w": 2048
   },
   "Minimon/Vilabi.png": {
    "h": 1536,
