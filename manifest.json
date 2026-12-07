@@ -1,5 +1,5 @@
 {
- "count": 221,
+ "count": 250,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -56,6 +56,209 @@
    "size": 677084,
    "v": "69a349bf",
    "w": 1024
+  },
+  "Field/rpg/AdvAmbush.png": {
+   "h": 724,
+   "sha256": "0077f48e239c4dd934f189e3cdc530450f0fb7dd9dd32f92fcf81e83bdf36c86",
+   "size": 2185497,
+   "v": "0077f48e",
+   "w": 2172
+  },
+  "Field/rpg/AdvBgBridgeFar.png": {
+   "h": 724,
+   "sha256": "fa19b7aadcdd495b47fef377c37e810df4a0e0101a7a6def5dc3e58dfbd60172",
+   "size": 1688703,
+   "v": "fa19b7aa",
+   "w": 2172
+  },
+  "Field/rpg/AdvBgBridgeMid.png": {
+   "h": 724,
+   "sha256": "b586d29d0e333b3ca080e9fe5e115f859c2c55ba20d0c9800babdc41387e0aa2",
+   "size": 1665618,
+   "v": "b586d29d",
+   "w": 2172
+  },
+  "Field/rpg/AdvBgCaveFar.png": {
+   "h": 724,
+   "sha256": "441aed5203e360c2af7e9e7672cef54b5eb8e7b13aaf9e6a0c429ae1c64d792a",
+   "size": 1524536,
+   "v": "441aed52",
+   "w": 2172
+  },
+  "Field/rpg/AdvBgCaveMid.png": {
+   "h": 724,
+   "sha256": "fedcfa49c141fd09eb0975f6c416cc3a99f4566ae0a8f61ec6dffb490453a250",
+   "size": 1649775,
+   "v": "fedcfa49",
+   "w": 2172
+  },
+  "Field/rpg/AdvBgForestFar.png": {
+   "h": 724,
+   "sha256": "0147b5874ebe1d9b5b37fdbe24d9df549b03927bd4d882ea87c6262b47cb17f2",
+   "size": 1675984,
+   "v": "0147b587",
+   "w": 2172
+  },
+  "Field/rpg/AdvBgForestMid.png": {
+   "h": 724,
+   "sha256": "b410f5332a3c54d4b29e78954f5dc2cf60cb5d055ffbdc052d0299f573d52422",
+   "size": 1903471,
+   "v": "b410f533",
+   "w": 2172
+  },
+  "Field/rpg/AdvBrCliff.png": {
+   "h": 887,
+   "sha256": "f6a8cb132c70c0ca85388a48e45ff7a5ecee31c1a6e24bee479690f5ed6f2a91",
+   "size": 1865426,
+   "v": "f6a8cb13",
+   "w": 1774
+  },
+  "Field/rpg/AdvBrPost.png": {
+   "h": 1245,
+   "sha256": "848ffa0aa29cd25f26599accad64d006690af30fd45ebe3fa226d41c36357a25",
+   "size": 1441850,
+   "v": "848ffa0a",
+   "w": 1263
+  },
+  "Field/rpg/AdvBrTree.png": {
+   "h": 887,
+   "sha256": "c550fe9666b779152483b91c2b7c6368a229ec5ff671f91df1e3395276083cf3",
+   "size": 2370160,
+   "v": "c550fe96",
+   "w": 1774
+  },
+  "Field/rpg/AdvBrVine.png": {
+   "h": 1245,
+   "sha256": "393ad683af071033346522110b77385cf4d1bced7bd5d1aad3234e32bc082006",
+   "size": 914487,
+   "v": "393ad683",
+   "w": 1263
+  },
+  "Field/rpg/AdvCvCrystal.png": {
+   "h": 512,
+   "sha256": "6e421c6574037e51ea14d40be0cd13ccad685c0558f3989785ae97e9347aa944",
+   "size": 787534,
+   "v": "6e421c65",
+   "w": 1536
+  },
+  "Field/rpg/AdvCvRock.png": {
+   "h": 256,
+   "sha256": "b53921c57f830c50c045e12861d1dc97585bcc54cf49e5072d9273527e043c23",
+   "size": 271423,
+   "v": "b53921c5",
+   "w": 1024
+  },
+  "Field/rpg/AdvCvStalac.png": {
+   "h": 512,
+   "sha256": "75cfa00443b697cab5bcedc2caad86468fc4368e505d1c61767478b3664e6cf9",
+   "size": 200358,
+   "v": "75cfa004",
+   "w": 768
+  },
+  "Field/rpg/AdvCvStalag.png": {
+   "h": 512,
+   "sha256": "1ff466e7ec91456fcfdf507af5f1f7aa26194b50d5e7b40d06022d1a694e7960",
+   "size": 241207,
+   "v": "1ff466e7",
+   "w": 768
+  },
+  "Field/rpg/AdvFoBush.png": {
+   "h": 384,
+   "sha256": "32cecf0f81c16e710755af683fd5cbe5841609ac92ab43f81b1befd12242d738",
+   "size": 729539,
+   "v": "32cecf0f",
+   "w": 1536
+  },
+  "Field/rpg/AdvFoFern.png": {
+   "h": 384,
+   "sha256": "439d7a058b9a194633c32b9c19cabf662c2502442ab5279321902189ecaa4529",
+   "size": 316885,
+   "v": "439d7a05",
+   "w": 1024
+  },
+  "Field/rpg/AdvFoTree.png": {
+   "h": 887,
+   "sha256": "aedc0609db45c218e4ee85765474db9034d7204f76c9ac00fe0629a3b1ac4599",
+   "size": 2417724,
+   "v": "aedc0609",
+   "w": 1774
+  },
+  "Field/rpg/AdvFoVine.png": {
+   "h": 1246,
+   "sha256": "4de11c66eedeed94e1d57fdf2fc6edf476d2d35f3cb5aa97c820443c565b0704",
+   "size": 1070206,
+   "v": "4de11c66",
+   "w": 1263
+  },
+  "Field/rpg/AdvFxBurst.png": {
+   "h": 512,
+   "sha256": "04d31346f23377d8dc248d6221cc777a847fb5511f90793f18dc92c31398401c",
+   "size": 292306,
+   "v": "04d31346",
+   "w": 1024
+  },
+  "Field/rpg/AdvFxGlow.png": {
+   "h": 128,
+   "sha256": "13c6b32164289630a14526bb886309d3b2395d0be9db9fb31de4848a43a170b9",
+   "size": 20806,
+   "v": "13c6b321",
+   "w": 128
+  },
+  "Field/rpg/AdvFxLeaf.png": {
+   "h": 128,
+   "sha256": "5cb2e0c4cb43c3fda56fab4601c307b7af829b17de93e7dcb0bb798b5288588f",
+   "size": 45751,
+   "v": "5cb2e0c4",
+   "w": 512
+  },
+  "Field/rpg/AdvFxMist.png": {
+   "h": 512,
+   "sha256": "c88890b14718da423fb4dd48e539108f3e50fb340567421e8933e8caf24a43b7",
+   "size": 490056,
+   "v": "c88890b1",
+   "w": 1024
+  },
+  "Field/rpg/AdvFxShaft.png": {
+   "h": 1024,
+   "sha256": "8075ff524dbb57688abf59d5f457a6348ff3ddcd402ef5362ebd1ff1a0b04806",
+   "size": 499510,
+   "v": "8075ff52",
+   "w": 512
+  },
+  "Field/rpg/AdvSign.png": {
+   "h": 1448,
+   "sha256": "503ecb94d1ac71227017df82f2bb2af904fde06a1acba6349899041cd92971bf",
+   "size": 1428295,
+   "v": "503ecb94",
+   "w": 1086
+  },
+  "Field/rpg/AdvTexDirt.png": {
+   "h": 1254,
+   "sha256": "f9f8ad0cf0ca9ea6f5e0f6a6d641c549669fdfdc2755c9c0d4a27361b9f166ca",
+   "size": 2022069,
+   "v": "f9f8ad0c",
+   "w": 1254
+  },
+  "Field/rpg/AdvTexGrass.png": {
+   "h": 1254,
+   "sha256": "c16c46f01a99bd981bc2265eb26935d59fc1d1842a0b5598ce8c0b78782b451d",
+   "size": 2258214,
+   "v": "c16c46f0",
+   "w": 1254
+  },
+  "Field/rpg/AdvTexPlank.png": {
+   "h": 1254,
+   "sha256": "0e140fb323b1c51c070f3ccaf9ec846e774df2db5994f304174972afb0fd1749",
+   "size": 2057931,
+   "v": "0e140fb3",
+   "w": 1254
+  },
+  "Field/rpg/AdvTexStone.png": {
+   "h": 1254,
+   "sha256": "a4239e1d3b3a8b76c3038871716dd3969fe2edfbc868cd6fa9d6926a1e16823d",
+   "size": 1988403,
+   "v": "a4239e1d",
+   "w": 1254
   },
   "Icon/Gacha.png": {
    "h": 1024,
