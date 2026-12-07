@@ -1,5 +1,5 @@
 {
- "count": 261,
+ "count": 264,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -311,9 +311,9 @@
   },
   "Icon/Icon008.png": {
    "h": 1280,
-   "sha256": "a0dec05c2b5ea560cb107a56653d0ada1bc10a8487a7972eeb6459bf950a6519",
-   "size": 2403871,
-   "v": "a0dec05c",
+   "sha256": "373b41a5aca17ad8fb6e3e39cc336652cd8583e7371673919f01b6f279a1f670",
+   "size": 3238990,
+   "v": "373b41a5",
    "w": 1280
   },
   "Icon/IconA1.png": {
@@ -484,6 +484,13 @@
    "v": "7effa701",
    "w": 2048
   },
+  "Minimon/Batzone.png": {
+   "h": 1536,
+   "sha256": "49c3585b9019ea8f4a851121500a1c734828beaeef1eb6e57e040d8cd7ba07b8",
+   "size": 6141655,
+   "v": "49c3585b",
+   "w": 2048
+  },
   "Minimon/Benzard.png": {
    "h": 1536,
    "sha256": "7077562a76bc92c494e8809eec50d42be90fed629080b4368cd75f4eb92bc978",
@@ -638,6 +645,13 @@
    "v": "96d5542a",
    "w": 2048
   },
+  "Minimon/Draculat.png": {
+   "h": 1536,
+   "sha256": "ced625abd1242dc7f44b4db70abdb9efc2feb9764a022630be61c00f6ab4ceba",
+   "size": 3614124,
+   "v": "ced625ab",
+   "w": 2048
+  },
   "Minimon/Dravi.png": {
    "h": 1536,
    "sha256": "be26a9e496e949b211971395c84a0935405b94f9cacba7ed1b13c58cefdff481",
@@ -667,11 +681,11 @@
    "w": 2048
   },
   "Minimon/Dustmole.png": {
-   "h": 1264,
-   "sha256": "08dba5bd5eca3aa591663220c6721cb703cd3db8d0f036d0e99cc033100efe18",
-   "size": 186884,
-   "v": "08dba5bd",
-   "w": 848
+   "h": 1536,
+   "sha256": "d7d9c96900a5d591b71ff1f2c694bc128e5c582a4af0ae6e2c7971cf57d764af",
+   "size": 3310699,
+   "v": "d7d9c969",
+   "w": 2048
   },
   "Minimon/Echotaro.png": {
    "h": 1536,
@@ -1114,6 +1128,13 @@
    "v": "c302a347",
    "w": 2048
   },
+  "Minimon/Neogre.png": {
+   "h": 1536,
+   "sha256": "220d0128b1d7be9c2aa6a20b5d299bff96fa5688c250b1f3f7e271e3b23bad3d",
+   "size": 3556654,
+   "v": "220d0128",
+   "w": 2048
+  },
   "Minimon/Nimoja.png": {
    "h": 1152,
    "sha256": "651decfab6e6b21d0d74c6a4d52202978ba45a6234dc2d00aef80fe89740958a",
@@ -1277,10 +1298,10 @@
   },
   "Minimon/Sparkbat.png": {
    "h": 1536,
-   "sha256": "875b412a44c0f513806c46428041b7d3e8976d4a7c5a2958ff52512125f4953c",
-   "size": 576392,
-   "v": "875b412a",
-   "w": 1024
+   "sha256": "13d11074fe14122a5609f3a2577957684e6a49f839da84beabd6830b34afe7ae",
+   "size": 5464477,
+   "v": "13d11074",
+   "w": 2048
   },
   "Minimon/Spirilla.png": {
    "h": 1536,
