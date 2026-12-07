@@ -1,5 +1,5 @@
 {
- "count": 251,
+ "count": 257,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -276,9 +276,9 @@
   },
   "Icon/Icon003.png": {
    "h": 1280,
-   "sha256": "0b40396c276dec5efd4163e8d9ba45fc14d17f75e3b14789f2037c3f5c2bbb26",
-   "size": 3227178,
-   "v": "0b40396c",
+   "sha256": "f09a3f1a83db7fae148ad627e30a9f5a0ad82fd0c78f6e10ce69d92249fcb373",
+   "size": 3171781,
+   "v": "f09a3f1a",
    "w": 1280
   },
   "Icon/Icon004.png": {
@@ -311,9 +311,9 @@
   },
   "Icon/Icon008.png": {
    "h": 1280,
-   "sha256": "faa49aca1a009c3d0e191c4839a1276c8298d3466084d7227f9d542f51911507",
-   "size": 955117,
-   "v": "faa49aca",
+   "sha256": "a0dec05c2b5ea560cb107a56653d0ada1bc10a8487a7972eeb6459bf950a6519",
+   "size": 2403871,
+   "v": "a0dec05c",
    "w": 1280
   },
   "Icon/IconA1.png": {
@@ -505,6 +505,13 @@
    "v": "17810eab",
    "w": 2048
   },
+  "Minimon/Blackmark.png": {
+   "h": 1536,
+   "sha256": "0660be7f1243848741ad992d0db16ee93ecc6b486a356462d85f7c4fba38d3a2",
+   "size": 4635126,
+   "v": "0660be7f",
+   "w": 2048
+  },
   "Minimon/Bomboo.png": {
    "h": 1536,
    "sha256": "ff5e117276bade9761e65b122d5983a7d2dfe70d1d8a8eaea374d9588674098c",
@@ -611,11 +618,11 @@
    "w": 2048
   },
   "Minimon/Dee.png": {
-   "h": 971,
-   "sha256": "b5f4903d1ebb95ef2631ff08bdf3b973375ef7102816bebc7a2d643eca8f6728",
-   "size": 2180772,
-   "v": "b5f4903d",
-   "w": 1619
+   "h": 1536,
+   "sha256": "29f306d4548e609cba84ca75da178ef9a12166dd5bf0f7d9de3017f113a3644e",
+   "size": 3466817,
+   "v": "29f306d4",
+   "w": 2048
   },
   "Minimon/Diamord.png": {
    "h": 1536,
@@ -640,10 +647,10 @@
   },
   "Minimon/Drillmon.png": {
    "h": 1536,
-   "sha256": "f8082c010d06b561f0e3fc031603a6f6acd52370311d70459fcd50fe68617bd9",
-   "size": 296628,
-   "v": "f8082c01",
-   "w": 1024
+   "sha256": "903e9c04238077551a013d1f8b76e8b1ff6736f77e956184a0d5f5585a49fa50",
+   "size": 4741470,
+   "v": "903e9c04",
+   "w": 2048
   },
   "Minimon/Driworm.png": {
    "h": 1536,
@@ -770,6 +777,13 @@
    "size": 224082,
    "v": "0e603572",
    "w": 848
+  },
+  "Minimon/Galanu.png": {
+   "h": 1536,
+   "sha256": "16f9a691c159584acff0b24d55cc8b509e1b07d15d754ecde2800491d3287686",
+   "size": 5332377,
+   "v": "16f9a691",
+   "w": 2048
   },
   "Minimon/Giner.png": {
    "h": 1536,
@@ -1046,10 +1060,10 @@
   },
   "Minimon/Mitomaze.png": {
    "h": 1536,
-   "sha256": "6df490571fd09964f61c3eea66aadbc7f35a21ad272ff26f52e1385649877e43",
-   "size": 2591610,
-   "v": "6df49057",
-   "w": 1536
+   "sha256": "90251a02a5040db5c9380f9aaeb9b103a653360675daf1a35ca4281da8d3cdd6",
+   "size": 5513903,
+   "v": "90251a02",
+   "w": 2048
   },
   "Minimon/MrTronu.png": {
    "h": 1536,
@@ -1058,12 +1072,26 @@
    "v": "1146d4cf",
    "w": 2048
   },
-  "Minimon/Musron.png": {
+  "Minimon/Muscham.png": {
    "h": 1536,
-   "sha256": "15b5c37626012331c22987cb85cd86f59024869e0b3eb70d7001632e08d2cd74",
-   "size": 329018,
-   "v": "15b5c376",
-   "w": 1024
+   "sha256": "fb912b3f8a7cc80b35bbb8cee1cbc0beb4e581b70c0150e7ea7039130c8220ce",
+   "size": 5593778,
+   "v": "fb912b3f",
+   "w": 2048
+  },
+  "Minimon/Musron.png": {
+   "h": 1086,
+   "sha256": "928997ec5a82699132c3017c4cc497fbd47864bfba7abe6b1ba39b3d62f12964",
+   "size": 2936693,
+   "v": "928997ec",
+   "w": 1448
+  },
+  "Minimon/Mustar.png": {
+   "h": 1536,
+   "sha256": "c302a347a3c0a7dc1ed9b4cf9c827bc1e56f4ee1b8e1e5df872072b03b7b6e59",
+   "size": 4689334,
+   "v": "c302a347",
+   "w": 2048
   },
   "Minimon/Nimoja.png": {
    "h": 1152,
@@ -1071,6 +1099,13 @@
    "size": 246639,
    "v": "651decfa",
    "w": 1152
+  },
+  "Minimon/Nudo.png": {
+   "h": 1536,
+   "sha256": "d3fb24261658248afcbd848d5e6570d37fbd71d55996e982349f390533930be1",
+   "size": 5939192,
+   "v": "d3fb2426",
+   "w": 2048
   },
   "Minimon/Paospy.png": {
    "h": 1536,
@@ -1280,6 +1315,13 @@
    "sha256": "d287ab1b9774dba33d8f4a472e0702335df3ba0756d3c106b74c217663f9fa10",
    "size": 5021667,
    "v": "d287ab1b",
+   "w": 2048
+  },
+  "Minimon/Steelbone.png": {
+   "h": 1536,
+   "sha256": "aaf9445545da81305c5909a78a58d3e15976d6d8eee4576604845f98440b9eb6",
+   "size": 5243043,
+   "v": "aaf94455",
    "w": 2048
   },
   "Minimon/Stumix.png": {
