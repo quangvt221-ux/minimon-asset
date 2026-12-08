@@ -1,5 +1,5 @@
 {
- "count": 264,
+ "count": 263,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -311,9 +311,9 @@
   },
   "Icon/Icon008.png": {
    "h": 1280,
-   "sha256": "373b41a5aca17ad8fb6e3e39cc336652cd8583e7371673919f01b6f279a1f670",
-   "size": 3238990,
-   "v": "373b41a5",
+   "sha256": "7df9952f97805fa77fedce540fef2ea559bd66bbeae0b21d8612d5233047694b",
+   "size": 3544346,
+   "v": "7df9952f",
    "w": 1280
   },
   "Icon/IconA1.png": {
@@ -785,13 +785,6 @@
    "v": "81e171f7",
    "w": 2048
   },
-  "Minimon/Furrowl.png": {
-   "h": 1264,
-   "sha256": "0e603572651c111a6315da5f7b15313d28d311ad41f32ffe0ac3e510fe9bbde0",
-   "size": 224082,
-   "v": "0e603572",
-   "w": 848
-  },
   "Minimon/Galanu.png": {
    "h": 1536,
    "sha256": "16f9a691c159584acff0b24d55cc8b509e1b07d15d754ecde2800491d3287686",
@@ -1129,18 +1122,18 @@
    "w": 2048
   },
   "Minimon/Neogre.png": {
-   "h": 1536,
-   "sha256": "220d0128b1d7be9c2aa6a20b5d299bff96fa5688c250b1f3f7e271e3b23bad3d",
-   "size": 3556654,
-   "v": "220d0128",
-   "w": 2048
+   "h": 3072,
+   "sha256": "644f535e638811113a556aa424daadf34ceefa259c6a69f3257520f9c5ee0e0a",
+   "size": 10246147,
+   "v": "644f535e",
+   "w": 4096
   },
   "Minimon/Nimoja.png": {
-   "h": 1152,
-   "sha256": "651decfab6e6b21d0d74c6a4d52202978ba45a6234dc2d00aef80fe89740958a",
-   "size": 246639,
-   "v": "651decfa",
-   "w": 1152
+   "h": 1536,
+   "sha256": "74bdd8d6f7c5417e6bd5462f52969a1d498874fea8ab21b7cc67903f5b579f9d",
+   "size": 2929049,
+   "v": "74bdd8d6",
+   "w": 2048
   },
   "Minimon/Nudo.png": {
    "h": 1536,
@@ -1479,11 +1472,11 @@
    "w": 2048
   },
   "Minimon/VFcraft.png": {
-   "h": 6144,
-   "sha256": "fb108bd96f3e977d9f8be76a643ea9fafda35536d930499ee3ea7bb3494eb27e",
-   "size": 35183672,
-   "v": "fb108bd9",
-   "w": 8192
+   "h": 3072,
+   "sha256": "559ca2ba8ffaf7d1219d34fa9bd32174d0a47c0a099e2d33b1f66fe0cb002d69",
+   "size": 9580637,
+   "v": "559ca2ba",
+   "w": 4096
   },
   "Minimon/VFrhino.png": {
    "h": 1536,
