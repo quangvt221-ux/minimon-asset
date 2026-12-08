@@ -1,5 +1,5 @@
 {
- "count": 263,
+ "count": 265,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -272,6 +272,13 @@
    "sha256": "596b48a2e866555458bac70e8f13497b37c2558ebc1ce73438d788f4aae89da1",
    "size": 3488195,
    "v": "596b48a2",
+   "w": 1280
+  },
+  "Icon/Icon002.png": {
+   "h": 1280,
+   "sha256": "c9f37c9845b01e905d1c47eac97f9233fdd88e1c4c1b1494eed298c8a7aadeb0",
+   "size": 161476,
+   "v": "c9f37c98",
    "w": 1280
   },
   "Icon/Icon003.png": {
@@ -687,6 +694,13 @@
    "v": "d7d9c969",
    "w": 2048
   },
+  "Minimon/Eacheft.png": {
+   "h": 1536,
+   "sha256": "fa2cda1df51841c44634863209e18f7a970d30f0bfb3f3043f7202c99bc05ca8",
+   "size": 3811807,
+   "v": "fa2cda1d",
+   "w": 2048
+  },
   "Minimon/Echotaro.png": {
    "h": 1536,
    "sha256": "52df78d83bae6296da598fc623146419765985db6dc45bc16d810adfaa613b7b",
@@ -822,9 +836,9 @@
   },
   "Minimon/Glaciolf.png": {
    "h": 3072,
-   "sha256": "357205c7008d45d27a0343f0bd66287edfa7d245415ace16b38ab9e309228af9",
-   "size": 19816447,
-   "v": "357205c7",
+   "sha256": "26c0c4398ae7d61951f68be15c5ba90a654fef94c2f739931027673b8717aec5",
+   "size": 16178927,
+   "v": "26c0c439",
    "w": 4096
   },
   "Minimon/Gravlet.png": {
@@ -891,11 +905,11 @@
    "w": 2560
   },
   "Minimon/Hegrou.png": {
-   "h": 971,
-   "sha256": "88472cba135ec29e96c705a344fa4e388fbe97811f99bbb30a8a02cf491a38c0",
-   "size": 2747340,
-   "v": "88472cba",
-   "w": 1619
+   "h": 1536,
+   "sha256": "6bde70e66e6d91561c5ac0cd63ca5027a1b7d68d0f9456704a110e7863869a90",
+   "size": 4513234,
+   "v": "6bde70e6",
+   "w": 2048
   },
   "Minimon/Herasir.png": {
    "h": 1536,
@@ -934,9 +948,9 @@
   },
   "Minimon/Icequin.png": {
    "h": 3072,
-   "sha256": "d830dab4bd5557ca35a4aea7dde876152eaecf352db2f2957d064498a75a1689",
-   "size": 18808711,
-   "v": "d830dab4",
+   "sha256": "de9524df5a6c14476cd34c7486c92bfdfc8ef7497e07db5a48853efbdf49ce82",
+   "size": 15089697,
+   "v": "de9524df",
    "w": 4096
   },
   "Minimon/Icolf.png": {
