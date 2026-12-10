@@ -1,5 +1,5 @@
 {
- "count": 274,
+ "count": 275,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -304,9 +304,9 @@
   },
   "Icon/Icon006.png": {
    "h": 1280,
-   "sha256": "564eb6df3bde32ccea43f00daeb222968792eaafb9b0ba422f51923adf821df3",
-   "size": 3572511,
-   "v": "564eb6df",
+   "sha256": "05198455526628fe91bcfb89532b445e8a28752f8bc4df65563ad2443e5410cc",
+   "size": 3866041,
+   "v": "05198455",
    "w": 1280
   },
   "Icon/Icon007.png": {
@@ -604,11 +604,11 @@
    "w": 2048
   },
   "Minimon/Commantre.png": {
-   "h": 3072,
-   "sha256": "c44601b7e9010d12299a2cc229dffb32491875522b57242f08164f97ac0f6e7d",
-   "size": 12924577,
-   "v": "c44601b7",
-   "w": 4096
+   "h": 1536,
+   "sha256": "1dcd239669315064396cd14796ac0ff2bab3441dca8e86dff702b3fc49d7c312",
+   "size": 2899189,
+   "v": "1dcd2396",
+   "w": 2048
   },
   "Minimon/Coon.png": {
    "h": 1536,
@@ -813,6 +813,13 @@
    "v": "81e171f7",
    "w": 2048
   },
+  "Minimon/Gadgetoto.png": {
+   "h": 1536,
+   "sha256": "ddf87b686a521ef3cf272ae7ca4c485ddff210223779042a61450aa4b38f7f8a",
+   "size": 4330462,
+   "v": "ddf87b68",
+   "w": 2048
+  },
   "Minimon/Galanu.png": {
    "h": 1536,
    "sha256": "16f9a691c159584acff0b24d55cc8b509e1b07d15d754ecde2800491d3287686",
@@ -842,11 +849,11 @@
    "w": 2048
   },
   "Minimon/Giong.png": {
-   "h": 3072,
-   "sha256": "bd1591da5f0796ea550ff3f1ba7754e685baec90a31ce2e50bfb0b26f384f0ed",
-   "size": 15300509,
-   "v": "bd1591da",
-   "w": 4096
+   "h": 1536,
+   "sha256": "e56c8ed7b3b2db91f0b80aef29030acced9ae17a8b74941bc6b261287d9f0403",
+   "size": 2980508,
+   "v": "e56c8ed7",
+   "w": 2048
   },
   "Minimon/Glaciolf.png": {
    "h": 3072,
@@ -1024,11 +1031,11 @@
    "w": 2048
   },
   "Minimon/Kingess.png": {
-   "h": 3072,
-   "sha256": "af889bcae426f55aa093d3e67ddb8a15c5460ae991086fb9c1c05482210dd73a",
-   "size": 15664845,
-   "v": "af889bca",
-   "w": 4096
+   "h": 1536,
+   "sha256": "9ba17f76637b19e6af274a2302301a4dd81cf02af1eaf0992f0b78dda405499a",
+   "size": 2977739,
+   "v": "9ba17f76",
+   "w": 2048
   },
   "Minimon/Kingti.png": {
    "h": 1536,
