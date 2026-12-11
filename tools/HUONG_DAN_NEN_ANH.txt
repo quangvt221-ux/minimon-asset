@@ -1,0 +1,67 @@
+HUONG DAN NEN ANH SPRITESHEET (compress_all.py)
+=================================================
+
+Muc dich
+--------
+Dua cac spritesheet trong thu muc Minimon xuong duoi 3 MB, giu dung ten file, khong doi bo cuc luoi 8 cot x 6 hang.
+Script chi dung cac thu vien Python pillow, numpy, scipy.
+
+Chuan bi (chi lam 1 lan)
+------------------------
+1. Cai Python 3.9 tro len tu https://www.python.org/downloads/ .
+   Khi cai, TICH vao o "Add python.exe to PATH".
+2. Mo CMD va kiem tra:  python --version
+   (Neu may dung lenh "py" thi thay "python" bang "py" o cac buoc duoi. File run_compress.bat tu nhan ra.)
+3. Thu vien se duoc cai tu dong khi chay run_compress.bat. Neu muon cai tay:
+      python -m pip install pillow numpy scipy
+
+Cach chay (de nhat)
+-------------------
+1. Dam bao Git cua ban sach (da commit het) de de so sanh/hoan tac.
+2. Nhap doi chuot vao  D:\Github\minimon-asset\tools\run_compress.bat
+3. Buoc 1 la CHAY THU: chi liet ke, khong sua file nao. Doc ket qua tren man hinh,
+   hoac mo file tools\compress_report_dryrun.csv bang Excel.
+4. Neu ung y, go chu Y roi Enter de chay that. Khoang vai phut den muoi mot phut.
+
+Script se lam gi voi tung file PNG lon hon 3 MB
+-----------------------------------------------
+- Sao luu ban goc vao  D:\Github\minimon-asset_backup_original\  (NGOAI repo, Git khong theo doi).
+  Neu ban sao luu da co san thi khong ghi de.
+- Sheet o chuan 256 (2048x1536): chi xoa pixel alpha 1-8 gan nhu vo hinh, roi giam do sau mau
+  8 -> 7 -> 6 -> 5 bit moi kenh, DUNG LAI o muc dau tien dat duoi 3 MB.
+- Sheet o 512 (4096x3072) hoac lon hon: thu mot nua xuong o 256, lam sach vien sang, lam muot vien,
+  lam net nhe, roi giam do sau mau nhu tren.
+- File co bo cuc la (khong phai 8 cot x 6 hang o vuong, vi du Fatronu 2560x1536) KHONG bi dung toi,
+  chi duoc ghi vao bao cao voi trang thai SKIP-CHECK.
+- File da duoi 3 MB duoc bo qua.
+
+Y nghia trang thai trong bao cao
+--------------------------------
+ok                  da nen xuong duoi muc tieu
+skip                da nho san, khong dong vao
+STILL-ABOVE-TARGET  nen toi da (5 bit) van tren 3 MB, can xu ly tay
+SKIP-CHECK          bo cuc la hoac ket qua khong nho hon, khong dong vao, can xem tay
+ERROR               loi doc/ghi file (xem noi dung o cot note)
+
+Chay tuy chon (CMD, trong thu muc tools)
+----------------------------------------
+python compress_all.py --dry-run                 chi chay thu
+python compress_all.py --target 2.5              muc tieu 2.5 MB
+python compress_all.py --only Ageutro,Aquavi     chi xu ly mot vai file
+python compress_all.py --clean                   them buoc lam sach vien cho ca sheet 256 (mac dinh khong lam)
+python compress_all.py "D:\Duong\dan\khac"       xu ly thu muc khac
+
+Sau khi chay xong
+-----------------
+1. Mo ngau nhien 5-10 file bang trinh xem anh nen toi (hoac trong engine) va kiem tra:
+   mau co bi "vach" o vung chuyen mau muot (canh hoa, hieu ung phat sang) khong.
+   File nao khong ung y: chep de ban goc tu thu muc sao luu.
+2. Kiem tra git:  git status   va   git diff --stat
+3. Neu repo co tools\build_manifest.py / manifest.json va CI phu thuoc vao kich thuoc/hash file anh,
+   hay chay lai build_manifest.py de cap nhat manifest truoc khi commit.
+4. Commit.
+
+Hoan tac
+--------
+Chep file tu D:\Github\minimon-asset_backup_original\ ve D:\Github\minimon-asset\Minimon\ (ghi de), hoac dung git:
+      git checkout -- Minimon
