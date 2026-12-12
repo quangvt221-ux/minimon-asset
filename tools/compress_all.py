@@ -10,6 +10,8 @@ Usage (run from the tools folder):
     python compress_all.py --only Ageutro,Aquavi
     python compress_all.py "D:\\some\\other\\folder"
 
+Everything printed is also written to compress_log.txt (same folder as this script).
+
 What it does for every PNG that is bigger than the target:
   * sheets with 512px (or bigger) cells are halved to 256px cells (premultiplied Lanczos) and get a light edge clean-up
   * pixels with alpha 1-8 (invisible haze) are removed, colour of fully transparent pixels is zeroed
@@ -18,9 +20,39 @@ Files with an unusual layout are never touched, only reported.
 """
 import argparse, csv, io, os, shutil, sys, time
 from pathlib import Path
-import numpy as np
-from PIL import Image, ImageFilter
-Image.MAX_IMAGE_PIXELS = None
+
+class Tee:
+    """print to the console AND to a log file"""
+    def __init__(self, *streams):
+        self.streams = streams
+    def write(self, x):
+        for f in self.streams:
+            try:
+                f.write(x); f.flush()
+            except Exception:
+                pass
+    def flush(self):
+        for f in self.streams:
+            try:
+                f.flush()
+            except Exception:
+                pass
+
+if __name__ == "__main__":
+    _here = Path(__file__).resolve().parent
+    _log = open(_here / "compress_log.txt", "w", encoding="utf-8")
+    sys.stdout = Tee(sys.__stdout__, _log)
+    sys.stderr = Tee(sys.__stderr__, _log)
+    print("compress_all.py started | python", sys.version.split()[0], "| script folder:", _here, flush=True)
+
+try:
+    import numpy as np
+    from PIL import Image, ImageFilter
+    Image.MAX_IMAGE_PIXELS = None
+except Exception as _e:
+    print("IMPORT ERROR (missing library?):", repr(_e))
+    print("Fix:  py -m pip install pillow numpy scipy")
+    sys.exit(2)
 
 def quant(arr, bits):
     p = arr.copy()
@@ -85,7 +117,7 @@ def process(path, target, dry, backup_dir, force_clean):
         try:
             arr = edge_clean(arr)
         except ImportError:
-            print("      (scipy not installed: edge clean-up skipped. Run: pip install scipy)")
+            print("      (scipy not installed: edge clean-up skipped. Run: py -m pip install scipy)")
     best = None
     for bits in (8, 7, 6, 5):
         data = encode(quant(arr, bits))
@@ -119,10 +151,11 @@ def main():
     a = ap.parse_args()
     folder = Path(a.folder); backup = Path(a.backup); target = a.target * 1_000_000
     only = {x.strip().lower() for x in a.only.split(",") if x.strip()}
+    print("Looking in:", folder, "| exists:", folder.exists(), flush=True)
     files = sorted(p for p in folder.glob("*.png") if not only or p.stem.lower() in only)
     if not files:
         print("No PNG files found in", folder); return 1
-    print(f"Folder : {folder}\nBackup : {backup}\nTarget : {a.target} MB   Mode: {'DRY RUN (no changes)' if a.dry_run else 'REAL RUN'}\nFiles  : {len(files)}\n")
+    print(f"Folder : {folder}\nBackup : {backup}\nTarget : {a.target} MB   Mode: {'DRY RUN (no changes)' if a.dry_run else 'REAL RUN'}\nFiles  : {len(files)}\n", flush=True)
     rows = []; t0 = time.time(); saved = 0
     for i, p in enumerate(files, 1):
         try:
@@ -130,7 +163,7 @@ def main():
         except Exception as e:
             status, msg, s0, s1, note = "ERROR", repr(e), p.stat().st_size, p.stat().st_size, ""
         saved += max(0, s0 - s1)
-        print(f"[{i:3d}/{len(files)}] {p.name:22s} {status:19s} {s0/1e6:6.2f} -> {s1/1e6:6.2f} MB  {msg}")
+        print(f"[{i:3d}/{len(files)}] {p.name:22s} {status:19s} {s0/1e6:6.2f} -> {s1/1e6:6.2f} MB  {msg}", flush=True)
         rows.append([p.name, status, round(s0 / 1e6, 2), round(s1 / 1e6, 2), msg])
     rep = here / ("compress_report_dryrun.csv" if a.dry_run else "compress_report.csv")
     with open(rep, "w", newline="", encoding="utf-8-sig") as f:
@@ -142,4 +175,11 @@ def main():
     return 0
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        code = main()
+    except Exception:
+        import traceback
+        traceback.print_exc()
+        code = 1
+    print("exit code", code, flush=True)
+    sys.exit(code)
