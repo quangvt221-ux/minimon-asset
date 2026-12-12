@@ -1,0 +1,202 @@
+compress_all.py started | python 3.14.7 | script folder: D:\Code\minimon-asset\tools
+Looking in: D:\Code\minimon-asset\Minimon | exists: True
+Folder : D:\Code\minimon-asset\Minimon
+Backup : D:\Code\minimon-asset_backup_original
+Target : 3.0 MB   Mode: REAL RUN
+Files  : 190
+
+[  1/190] Ageutro.png            ok                    3.67 ->   2.73 MB  7-bit colour
+[  2/190] Aquavi.png             ok                    3.82 ->   2.62 MB  7-bit colour
+[  3/190] Audee.png              SKIP-CHECK            3.29 ->   3.29 MB  cell size 181px is not 256 or a multiple of 256 - not touched
+[  4/190] Baboocian.png          ok                    4.29 ->   2.97 MB  7-bit colour
+[  5/190] Bach.png               ok                    4.96 ->   2.47 MB  6-bit colour
+[  6/190] Balando.png            skip                  1.92 ->   1.92 MB  already under target
+[  7/190] Bambi.png              ok                    3.64 ->   2.85 MB  7-bit colour
+[  8/190] Batofat.png            ok                    4.95 ->   2.63 MB  7-bit colour
+[  9/190] Batzone.png            ok                    6.14 ->   2.99 MB  6-bit colour
+[ 10/190] BDrake.png             ok                    4.73 ->   2.99 MB  6-bit colour
+[ 11/190] Benzard.png            ok                    5.47 ->   2.92 MB  6-bit colour
+[ 12/190] Bishopan.png           skip                  2.83 ->   2.83 MB  already under target
+[ 13/190] Bita.png               ok                    3.74 ->   2.64 MB  8-bit colour
+[ 14/190] Blackmark.png          ok                    4.64 ->   2.93 MB  6-bit colour
+[ 15/190] Bomboo.png             STILL-ABOVE-TARGET    6.15 ->   3.06 MB  5-bit colour
+[ 16/190] Boomizu.png            skip                  2.11 ->   2.11 MB  already under target
+[ 17/190] Brussi.png             ok                    3.86 ->   2.85 MB  8-bit colour
+[ 18/190] Bubblo.png             ok                    3.67 ->   2.59 MB  7-bit colour
+[ 19/190] Buggi.png              ok                    3.34 ->   2.40 MB  8-bit colour
+[ 20/190] Buptus.png             skip                  2.72 ->   2.72 MB  already under target
+[ 21/190] Buttavi.png            skip                  2.37 ->   2.37 MB  already under target
+[ 22/190] Canolafly.png          ok                    3.51 ->   2.63 MB  7-bit colour
+[ 23/190] Cato.png               SKIP-CHECK            4.21 ->   4.21 MB  unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+[ 24/190] Chita.png              ok                    3.79 ->   2.65 MB  8-bit colour
+[ 25/190] Clamper.png            ok                    4.49 ->   2.96 MB  7-bit colour
+[ 26/190] Commantre.png          skip                  2.90 ->   2.90 MB  already under target
+[ 27/190] Coon.png               SKIP-CHECK            5.17 ->   5.17 MB  unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+[ 28/190] Cubice.png             ok                    4.42 ->   2.46 MB  7-bit colour
+[ 29/190] Dbone.png              ok                    3.87 ->   2.60 MB  6-bit colour
+[ 30/190] Dee.png                ok                    3.47 ->   2.33 MB  8-bit colour
+[ 31/190] Diamord.png            SKIP-CHECK            3.98 ->   3.98 MB  unusual layout 2034x1536 (expected 8 columns x 6 rows of square cells) - not touched
+[ 32/190] Djiking.png            ok                    5.25 ->   2.94 MB  6-bit colour
+[ 33/190] Draculat.png           ok                    3.61 ->   2.54 MB  8-bit colour
+[ 34/190] Dravi.png              ok                    4.80 ->   2.85 MB  7-bit colour
+[ 35/190] Drillmon.png           ok                    4.74 ->   2.54 MB  6-bit colour
+[ 36/190] Driworm.png            skip                  0.52 ->   0.52 MB  already under target
+[ 37/190] Duona.png              ok                    4.33 ->   3.00 MB  7-bit colour
+[ 38/190] Dustmole.png           ok                    3.31 ->   2.89 MB  8-bit colour
+[ 39/190] Eacheft.png            ok                    6.90 ->   2.89 MB  5-bit colour
+[ 40/190] Echotaro.png           ok                    3.56 ->   2.62 MB  7-bit colour
+[ 41/190] Ecliptix.png           ok                    3.59 ->   2.55 MB  8-bit colour
+[ 42/190] Efansia.png            SKIP-CHECK            4.65 ->   4.65 MB  unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+[ 43/190] Eggelec.png            ok                    3.74 ->   2.83 MB  7-bit colour
+[ 44/190] Elefira.png            ok                    5.87 ->   2.81 MB  6-bit colour
+[ 45/190] Elemenape.png          ok                    5.96 ->   2.96 MB  6-bit colour
+[ 46/190] Elfan.png              ok                    5.09 ->   2.91 MB  7-bit colour
+[ 47/190] Fantasia.png           ok                    3.88 ->   2.97 MB  7-bit colour
+[ 48/190] Fatronu.png            SKIP-CHECK            8.47 ->   8.47 MB  unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+[ 49/190] Fazymizu.png           skip                  2.79 ->   2.79 MB  already under target
+[ 50/190] Feltgold.png           ok                    6.02 ->   2.62 MB  5-bit colour
+[ 51/190] Flaminga.png           ok                    5.36 ->   2.61 MB  5-bit colour
+[ 52/190] FonCanon.png           SKIP-CHECK            4.53 ->   4.53 MB  unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+[ 53/190] Fongiga.png            SKIP-CHECK            5.55 ->   5.55 MB  unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+[ 54/190] Foxi.png               ok                    4.69 ->   2.90 MB  7-bit colour
+[ 55/190] Freejin.png            ok                    4.73 ->   2.76 MB  6-bit colour
+[ 56/190] Frostpup.png           ok                    4.63 ->   2.79 MB  7-bit colour
+[ 57/190] Gadgetoto.png          ok                    4.33 ->   2.98 MB  7-bit colour
+[ 58/190] Galanu.png             ok                    5.33 ->   2.96 MB  6-bit colour
+[ 59/190] Generchino.png         SKIP-CHECK            3.37 ->   3.37 MB  cell size 181px is not 256 or a multiple of 256 - not touched
+[ 60/190] Generti.png            ok                    5.09 ->   2.43 MB  5-bit colour
+[ 61/190] Giner.png              ok                    5.39 ->   2.53 MB  6-bit colour
+[ 62/190] Giong.png              skip                  2.98 ->   2.98 MB  already under target
+[ 63/190] Glaciolf.png           skip                  2.49 ->   2.49 MB  already under target
+[ 64/190] Glucovi.png            ok                    6.66 ->   2.75 MB  5-bit colour
+[ 65/190] Gravlet.png            ok                    3.91 ->   2.76 MB  7-bit colour
+[ 66/190] Greedy.png             ok                    4.92 ->   2.67 MB  6-bit colour
+[ 67/190] Growly.png             skip                  2.38 ->   2.38 MB  already under target
+[ 68/190] Gundamato.png          ok                    5.32 ->   2.47 MB  6-bit colour
+[ 69/190] Halode.png             SKIP-CHECK            4.56 ->   4.56 MB  cell size 181px is not 256 or a multiple of 256 - not touched
+[ 70/190] Havi.png               skip                  0.44 ->   0.44 MB  already under target
+[ 71/190] Havimetal.png          ok                    3.31 ->   2.60 MB  8-bit colour
+[ 72/190] Havimoon.png           skip                  2.10 ->   2.10 MB  already under target
+[ 73/190] Havitron.png           ok                    3.70 ->   2.91 MB  8-bit colour
+[ 74/190] Hedarm.png             ok                    6.83 ->   2.91 MB  6-bit colour
+[ 75/190] Hegrou.png             ok                    4.51 ->   2.47 MB  6-bit colour
+[ 76/190] Herasir.png            ok                    3.94 ->   2.94 MB  7-bit colour
+[ 77/190] Herquin.png            ok                    3.68 ->   2.79 MB  7-bit colour
+[ 78/190] Hoaboo.png             ok                    5.70 ->   2.69 MB  6-bit colour
+[ 79/190] Huthachila.png         skip                  2.87 ->   2.87 MB  already under target
+[ 80/190] Iceflake.png           ok                    4.88 ->   2.97 MB  8-bit colour
+[ 81/190] Icequin.png            skip                  2.79 ->   2.79 MB  already under target
+[ 82/190] Icolf.png              ok                    4.40 ->   2.53 MB  6-bit colour
+[ 83/190] Impark.png             ok                    3.94 ->   2.70 MB  7-bit colour
+[ 84/190] Impba.png              ok                    5.12 ->   2.62 MB  6-bit colour
+[ 85/190] Impower.png            ok                    4.66 ->   2.62 MB  6-bit colour
+[ 86/190] Irelia.png             STILL-ABOVE-TARGET    7.80 ->   3.66 MB  5-bit colour
+[ 87/190] Ivy.png                skip                  2.30 ->   2.30 MB  already under target
+[ 88/190] Kimboo.png             ok                    5.04 ->   2.85 MB  7-bit colour
+[ 89/190] Kingess.png            skip                  2.98 ->   2.98 MB  already under target
+[ 90/190] Kingti.png             ok                    6.13 ->   2.84 MB  5-bit colour
+[ 91/190] Knarit.png             ok                    3.86 ->   2.76 MB  8-bit colour
+[ 92/190] Knisir.png             ok                    4.50 ->   2.86 MB  7-bit colour
+[ 93/190] Labi.png               ok                    4.28 ->   2.50 MB  8-bit colour
+[ 94/190] Leafkit.png            ok                    3.30 ->   2.84 MB  8-bit colour
+[ 95/190] Lilo.png               ok                   19.00 ->   2.77 MB  5-bit colour, halved 512->256px cells
+[ 96/190] Lionard.png            ok                    4.78 ->   2.46 MB  6-bit colour
+[ 97/190] Logavi.png             ok                    4.46 ->   2.70 MB  7-bit colour
+[ 98/190] Manglong.png           skip                  2.59 ->   2.59 MB  already under target
+[ 99/190] Mateyo.png             ok                    3.78 ->   2.56 MB  6-bit colour
+[100/190] Matre.png              ok                    4.53 ->   2.63 MB  7-bit colour
+[101/190] Maxquin.png            ok                    3.72 ->   2.71 MB  7-bit colour
+[102/190] Mechawood.png          skip                  2.94 ->   2.94 MB  already under target
+[103/190] Mianti.png             skip                  2.78 ->   2.78 MB  already under target
+[104/190] Midjin.png             ok                    3.90 ->   2.93 MB  8-bit colour
+[105/190] Minitus.png            ok                    4.50 ->   2.66 MB  6-bit colour
+[106/190] Miti.png               ok                    3.02 ->   2.85 MB  8-bit colour
+[107/190] Mitomaze.png           ok                    5.51 ->   2.86 MB  6-bit colour
+[108/190] Mothivi.png            ok                    3.92 ->   2.65 MB  8-bit colour
+[109/190] MrTronu.png            ok                    5.49 ->   2.67 MB  6-bit colour
+[110/190] Muscham.png            ok                    5.59 ->   2.45 MB  5-bit colour
+[111/190] Musron.png             skip                  2.94 ->   2.94 MB  already under target
+[112/190] Mustar.png             ok                    4.69 ->   2.59 MB  6-bit colour
+[113/190] Neogre.png             skip                  2.96 ->   2.96 MB  already under target
+[114/190] Nimoja.png             skip                  2.93 ->   2.93 MB  already under target
+[115/190] Nudo.png               ok                    5.94 ->   2.91 MB  5-bit colour
+[116/190] Paospy.png             ok                    5.62 ->   2.53 MB  5-bit colour
+[117/190] Pawni.png              skip                  2.71 ->   2.71 MB  already under target
+[118/190] Pikazard.png           ok                    4.48 ->   2.57 MB  5-bit colour
+[119/190] Pillartem.png          ok                    6.03 ->   2.96 MB  8-bit colour
+[120/190] Pobat.png              skip                  2.51 ->   2.51 MB  already under target
+[121/190] Puwafisher.png         ok                    3.78 ->   2.89 MB  7-bit colour
+[122/190] Puwalong.png           ok                    5.78 ->   2.70 MB  6-bit colour
+[123/190] Pyrovi.png             ok                    3.92 ->   2.62 MB  7-bit colour
+[124/190] Qena.png               ok                    3.87 ->   2.83 MB  7-bit colour
+[125/190] Ramborio.png           ok                    5.30 ->   2.65 MB  6-bit colour
+[126/190] Rocketo.png            ok                    4.66 ->   2.52 MB  6-bit colour
+[127/190] Rockhorn.png           ok                    3.81 ->   3.00 MB  7-bit colour
+[128/190] Rockpup.png            ok                    3.37 ->   2.88 MB  8-bit colour
+[129/190] Rockstorm.png          ok                    4.12 ->   2.87 MB  7-bit colour
+[130/190] Rockzard.png           ok                    4.63 ->   2.77 MB  7-bit colour
+[131/190] Rookun.png             ok                    5.86 ->   2.45 MB  5-bit colour
+[132/190] Rot.png                ok                    4.55 ->   2.73 MB  6-bit colour
+[133/190] Samuchino.png          ok                    4.21 ->   2.97 MB  8-bit colour
+[134/190] Sandkit.png            skip                  2.18 ->   2.18 MB  already under target
+[135/190] Shetron.png            ok                    3.84 ->   2.52 MB  7-bit colour
+[136/190] Shoguchino.png         ok                    4.77 ->   2.91 MB  6-bit colour
+[137/190] Sirbug.png             ok                    5.03 ->   2.60 MB  6-bit colour
+[138/190] Sodibula.png           skip                  2.97 ->   2.97 MB  already under target
+[139/190] Solvi.png              ok                    7.07 ->   2.96 MB  5-bit colour
+[140/190] Songorio.png           ok                    5.11 ->   2.48 MB  5-bit colour
+[141/190] Soufon.png             SKIP-CHECK            3.44 ->   3.44 MB  unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+[142/190] Sparkbat.png           ok                    5.46 ->   2.62 MB  6-bit colour
+[143/190] Spirilla.png           ok                    3.87 ->   2.65 MB  7-bit colour
+[144/190] Spookle.png            ok                    3.71 ->   2.57 MB  7-bit colour
+[145/190] Spreeng.png            ok                    5.16 ->   2.70 MB  7-bit colour
+[146/190] Sproutle.png           ok                    3.69 ->   2.73 MB  7-bit colour
+[147/190] Spycha.png             ok                    4.05 ->   2.44 MB  6-bit colour
+[148/190] Starbird.png           ok                    5.22 ->   2.88 MB  7-bit colour
+[149/190] Starboo.png            ok                    5.33 ->   2.65 MB  6-bit colour
+[150/190] Starrock.png           ok                    4.78 ->   2.92 MB  7-bit colour
+[151/190] Starsky.png            ok                    6.00 ->   2.94 MB  5-bit colour
+[152/190] Starwing.png           ok                    5.02 ->   2.76 MB  5-bit colour
+[153/190] Steelbone.png          ok                    5.24 ->   2.77 MB  5-bit colour
+[154/190] Stumix.png             ok                    3.90 ->   2.88 MB  7-bit colour
+[155/190] Sudee.png              SKIP-CHECK            3.45 ->   3.45 MB  cell size 181px is not 256 or a multiple of 256 - not touched
+[156/190] Sufomi.png             skip                  2.77 ->   2.77 MB  already under target
+[157/190] Tede.png               ok                    4.70 ->   2.76 MB  6-bit colour
+[158/190] Teenfo.png             ok                    3.92 ->   2.61 MB  7-bit colour
+[159/190] Tenaringo.png          ok                    5.69 ->   2.79 MB  5-bit colour
+[160/190] Tete.png               SKIP-CHECK            4.22 ->   4.22 MB  cell size 181px is not 256 or a multiple of 256 - not touched
+[161/190] Tifavi.png             ok                    4.63 ->   2.54 MB  7-bit colour
+[162/190] Titanock.png           ok                    5.17 ->   2.52 MB  5-bit colour
+[163/190] Titronu.png            SKIP-CHECK            5.19 ->   5.19 MB  unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+[164/190] Tombayar.png           ok                    4.42 ->   2.79 MB  7-bit colour
+[165/190] Tombog.png             ok                    4.76 ->   2.93 MB  6-bit colour
+[166/190] Tomboyar.png           ok                    5.17 ->   2.65 MB  5-bit colour
+[167/190] Trelong.png            ok                    4.09 ->   2.86 MB  8-bit colour
+[168/190] Trin.png               SKIP-CHECK            3.08 ->   3.08 MB  cell size 181px is not 256 or a multiple of 256 - not touched
+[169/190] TumbSte.png            ok                    4.33 ->   2.59 MB  7-bit colour
+[170/190] VF3.png                ok                    5.18 ->   2.50 MB  6-bit colour
+[171/190] VFcraft.png            skip                  2.73 ->   2.73 MB  already under target
+[172/190] VFrhino.png            ok                    4.59 ->   2.69 MB  6-bit colour
+[173/190] Vilabi.png             ok                    4.08 ->   2.86 MB  8-bit colour
+[174/190] Wamabu.png             ok                    4.03 ->   2.44 MB  8-bit colour
+[175/190] Wamantis.png           ok                    4.95 ->   2.91 MB  7-bit colour
+[176/190] Wapupet.png            ok                    4.17 ->   2.94 MB  8-bit colour
+[177/190] Wavi.png               ok                    4.57 ->   2.95 MB  7-bit colour
+[178/190] Wawibu.png             ok                    4.56 ->   2.68 MB  7-bit colour
+[179/190] Wealrio.png            ok                    4.67 ->   2.80 MB  7-bit colour
+[180/190] Winde.png              SKIP-CHECK            3.38 ->   3.38 MB  cell size 181px is not 256 or a multiple of 256 - not touched
+[181/190] Woodvi.png             ok                    3.99 ->   2.90 MB  7-bit colour
+[182/190] Wyveshock.png          ok                    4.31 ->   2.83 MB  8-bit colour
+[183/190] Xiclospy.png           ok                    4.41 ->   2.55 MB  6-bit colour
+[184/190] Yingyang.png           ok                    4.58 ->   2.79 MB  6-bit colour
+[185/190] Youragon.png           ok                    3.29 ->   2.95 MB  7-bit colour
+[186/190] Yvi.png                ok                    3.54 ->   2.76 MB  7-bit colour
+[187/190] Zerohog.png            ok                    5.37 ->   2.64 MB  5-bit colour
+[188/190] Zona.png               ok                    4.40 ->   2.98 MB  8-bit colour
+[189/190] Zonnarya.png           skip                  2.68 ->   2.68 MB  already under target
+[190/190] Zonzonroa.png          skip                  2.95 ->   2.95 MB  already under target
+
+Done in 552s. ok: 141  skipped (already small): 31  still above target: 2  need manual check: 16  errors: 0
+Space saved: 284 MB
+Report: D:\Code\minimon-asset\tools\compress_report.csv
+exit code 0

@@ -1,0 +1,191 @@
+﻿file,status,before_MB,after_MB,note
+Ageutro.png,ok,3.67,2.73,7-bit colour
+Aquavi.png,ok,3.82,2.62,7-bit colour
+Audee.png,SKIP-CHECK,3.29,3.29,cell size 181px is not 256 or a multiple of 256 - not touched
+Baboocian.png,ok,4.29,2.97,7-bit colour
+Bach.png,ok,4.96,2.47,6-bit colour
+Balando.png,skip,1.92,1.92,already under target
+Bambi.png,ok,3.64,2.85,7-bit colour
+Batofat.png,ok,4.95,2.63,7-bit colour
+Batzone.png,ok,6.14,2.99,6-bit colour
+BDrake.png,ok,4.73,2.99,6-bit colour
+Benzard.png,ok,5.47,2.92,6-bit colour
+Bishopan.png,skip,2.83,2.83,already under target
+Bita.png,ok,3.74,2.64,8-bit colour
+Blackmark.png,ok,4.64,2.93,6-bit colour
+Bomboo.png,STILL-ABOVE-TARGET,6.15,3.06,5-bit colour
+Boomizu.png,skip,2.11,2.11,already under target
+Brussi.png,ok,3.86,2.85,8-bit colour
+Bubblo.png,ok,3.67,2.59,7-bit colour
+Buggi.png,ok,3.34,2.4,8-bit colour
+Buptus.png,skip,2.72,2.72,already under target
+Buttavi.png,skip,2.37,2.37,already under target
+Canolafly.png,ok,3.51,2.63,7-bit colour
+Cato.png,SKIP-CHECK,4.21,4.21,unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+Chita.png,ok,3.79,2.65,8-bit colour
+Clamper.png,ok,4.49,2.96,7-bit colour
+Commantre.png,skip,2.9,2.9,already under target
+Coon.png,SKIP-CHECK,5.17,5.17,unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+Cubice.png,ok,4.42,2.46,7-bit colour
+Dbone.png,ok,3.87,2.6,6-bit colour
+Dee.png,ok,3.47,2.33,8-bit colour
+Diamord.png,SKIP-CHECK,3.98,3.98,unusual layout 2034x1536 (expected 8 columns x 6 rows of square cells) - not touched
+Djiking.png,ok,5.25,2.94,6-bit colour
+Draculat.png,ok,3.61,2.54,8-bit colour
+Dravi.png,ok,4.8,2.85,7-bit colour
+Drillmon.png,ok,4.74,2.54,6-bit colour
+Driworm.png,skip,0.52,0.52,already under target
+Duona.png,ok,4.33,3.0,7-bit colour
+Dustmole.png,ok,3.31,2.89,8-bit colour
+Eacheft.png,ok,6.9,2.89,5-bit colour
+Echotaro.png,ok,3.56,2.62,7-bit colour
+Ecliptix.png,ok,3.59,2.55,8-bit colour
+Efansia.png,SKIP-CHECK,4.65,4.65,unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+Eggelec.png,ok,3.74,2.83,7-bit colour
+Elefira.png,ok,5.87,2.81,6-bit colour
+Elemenape.png,ok,5.96,2.96,6-bit colour
+Elfan.png,ok,5.09,2.91,7-bit colour
+Fantasia.png,ok,3.88,2.97,7-bit colour
+Fatronu.png,SKIP-CHECK,8.47,8.47,unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+Fazymizu.png,skip,2.79,2.79,already under target
+Feltgold.png,ok,6.02,2.62,5-bit colour
+Flaminga.png,ok,5.36,2.61,5-bit colour
+FonCanon.png,SKIP-CHECK,4.53,4.53,unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+Fongiga.png,SKIP-CHECK,5.55,5.55,unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+Foxi.png,ok,4.69,2.9,7-bit colour
+Freejin.png,ok,4.73,2.76,6-bit colour
+Frostpup.png,ok,4.63,2.79,7-bit colour
+Gadgetoto.png,ok,4.33,2.98,7-bit colour
+Galanu.png,ok,5.33,2.96,6-bit colour
+Generchino.png,SKIP-CHECK,3.37,3.37,cell size 181px is not 256 or a multiple of 256 - not touched
+Generti.png,ok,5.09,2.43,5-bit colour
+Giner.png,ok,5.39,2.53,6-bit colour
+Giong.png,skip,2.98,2.98,already under target
+Glaciolf.png,skip,2.49,2.49,already under target
+Glucovi.png,ok,6.66,2.75,5-bit colour
+Gravlet.png,ok,3.91,2.76,7-bit colour
+Greedy.png,ok,4.92,2.67,6-bit colour
+Growly.png,skip,2.38,2.38,already under target
+Gundamato.png,ok,5.32,2.47,6-bit colour
+Halode.png,SKIP-CHECK,4.56,4.56,cell size 181px is not 256 or a multiple of 256 - not touched
+Havi.png,skip,0.44,0.44,already under target
+Havimetal.png,ok,3.31,2.6,8-bit colour
+Havimoon.png,skip,2.1,2.1,already under target
+Havitron.png,ok,3.7,2.91,8-bit colour
+Hedarm.png,ok,6.83,2.91,6-bit colour
+Hegrou.png,ok,4.51,2.47,6-bit colour
+Herasir.png,ok,3.94,2.94,7-bit colour
+Herquin.png,ok,3.68,2.79,7-bit colour
+Hoaboo.png,ok,5.7,2.69,6-bit colour
+Huthachila.png,skip,2.87,2.87,already under target
+Iceflake.png,ok,4.88,2.97,8-bit colour
+Icequin.png,skip,2.79,2.79,already under target
+Icolf.png,ok,4.4,2.53,6-bit colour
+Impark.png,ok,3.94,2.7,7-bit colour
+Impba.png,ok,5.12,2.62,6-bit colour
+Impower.png,ok,4.66,2.62,6-bit colour
+Irelia.png,STILL-ABOVE-TARGET,7.8,3.66,5-bit colour
+Ivy.png,skip,2.3,2.3,already under target
+Kimboo.png,ok,5.04,2.85,7-bit colour
+Kingess.png,skip,2.98,2.98,already under target
+Kingti.png,ok,6.13,2.84,5-bit colour
+Knarit.png,ok,3.86,2.76,8-bit colour
+Knisir.png,ok,4.5,2.86,7-bit colour
+Labi.png,ok,4.28,2.5,8-bit colour
+Leafkit.png,ok,3.3,2.84,8-bit colour
+Lilo.png,ok,19.0,2.77,"5-bit colour, halved 512->256px cells"
+Lionard.png,ok,4.78,2.46,6-bit colour
+Logavi.png,ok,4.46,2.7,7-bit colour
+Manglong.png,skip,2.59,2.59,already under target
+Mateyo.png,ok,3.78,2.56,6-bit colour
+Matre.png,ok,4.53,2.63,7-bit colour
+Maxquin.png,ok,3.72,2.71,7-bit colour
+Mechawood.png,skip,2.94,2.94,already under target
+Mianti.png,skip,2.78,2.78,already under target
+Midjin.png,ok,3.9,2.93,8-bit colour
+Minitus.png,ok,4.5,2.66,6-bit colour
+Miti.png,ok,3.02,2.85,8-bit colour
+Mitomaze.png,ok,5.51,2.86,6-bit colour
+Mothivi.png,ok,3.92,2.65,8-bit colour
+MrTronu.png,ok,5.49,2.67,6-bit colour
+Muscham.png,ok,5.59,2.45,5-bit colour
+Musron.png,skip,2.94,2.94,already under target
+Mustar.png,ok,4.69,2.59,6-bit colour
+Neogre.png,skip,2.96,2.96,already under target
+Nimoja.png,skip,2.93,2.93,already under target
+Nudo.png,ok,5.94,2.91,5-bit colour
+Paospy.png,ok,5.62,2.53,5-bit colour
+Pawni.png,skip,2.71,2.71,already under target
+Pikazard.png,ok,4.48,2.57,5-bit colour
+Pillartem.png,ok,6.03,2.96,8-bit colour
+Pobat.png,skip,2.51,2.51,already under target
+Puwafisher.png,ok,3.78,2.89,7-bit colour
+Puwalong.png,ok,5.78,2.7,6-bit colour
+Pyrovi.png,ok,3.92,2.62,7-bit colour
+Qena.png,ok,3.87,2.83,7-bit colour
+Ramborio.png,ok,5.3,2.65,6-bit colour
+Rocketo.png,ok,4.66,2.52,6-bit colour
+Rockhorn.png,ok,3.81,3.0,7-bit colour
+Rockpup.png,ok,3.37,2.88,8-bit colour
+Rockstorm.png,ok,4.12,2.87,7-bit colour
+Rockzard.png,ok,4.63,2.77,7-bit colour
+Rookun.png,ok,5.86,2.45,5-bit colour
+Rot.png,ok,4.55,2.73,6-bit colour
+Samuchino.png,ok,4.21,2.97,8-bit colour
+Sandkit.png,skip,2.18,2.18,already under target
+Shetron.png,ok,3.84,2.52,7-bit colour
+Shoguchino.png,ok,4.77,2.91,6-bit colour
+Sirbug.png,ok,5.03,2.6,6-bit colour
+Sodibula.png,skip,2.97,2.97,already under target
+Solvi.png,ok,7.07,2.96,5-bit colour
+Songorio.png,ok,5.11,2.48,5-bit colour
+Soufon.png,SKIP-CHECK,3.44,3.44,unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+Sparkbat.png,ok,5.46,2.62,6-bit colour
+Spirilla.png,ok,3.87,2.65,7-bit colour
+Spookle.png,ok,3.71,2.57,7-bit colour
+Spreeng.png,ok,5.16,2.7,7-bit colour
+Sproutle.png,ok,3.69,2.73,7-bit colour
+Spycha.png,ok,4.05,2.44,6-bit colour
+Starbird.png,ok,5.22,2.88,7-bit colour
+Starboo.png,ok,5.33,2.65,6-bit colour
+Starrock.png,ok,4.78,2.92,7-bit colour
+Starsky.png,ok,6.0,2.94,5-bit colour
+Starwing.png,ok,5.02,2.76,5-bit colour
+Steelbone.png,ok,5.24,2.77,5-bit colour
+Stumix.png,ok,3.9,2.88,7-bit colour
+Sudee.png,SKIP-CHECK,3.45,3.45,cell size 181px is not 256 or a multiple of 256 - not touched
+Sufomi.png,skip,2.77,2.77,already under target
+Tede.png,ok,4.7,2.76,6-bit colour
+Teenfo.png,ok,3.92,2.61,7-bit colour
+Tenaringo.png,ok,5.69,2.79,5-bit colour
+Tete.png,SKIP-CHECK,4.22,4.22,cell size 181px is not 256 or a multiple of 256 - not touched
+Tifavi.png,ok,4.63,2.54,7-bit colour
+Titanock.png,ok,5.17,2.52,5-bit colour
+Titronu.png,SKIP-CHECK,5.19,5.19,unusual layout 2560x1536 (expected 8 columns x 6 rows of square cells) - not touched
+Tombayar.png,ok,4.42,2.79,7-bit colour
+Tombog.png,ok,4.76,2.93,6-bit colour
+Tomboyar.png,ok,5.17,2.65,5-bit colour
+Trelong.png,ok,4.09,2.86,8-bit colour
+Trin.png,SKIP-CHECK,3.08,3.08,cell size 181px is not 256 or a multiple of 256 - not touched
+TumbSte.png,ok,4.33,2.59,7-bit colour
+VF3.png,ok,5.18,2.5,6-bit colour
+VFcraft.png,skip,2.73,2.73,already under target
+VFrhino.png,ok,4.59,2.69,6-bit colour
+Vilabi.png,ok,4.08,2.86,8-bit colour
+Wamabu.png,ok,4.03,2.44,8-bit colour
+Wamantis.png,ok,4.95,2.91,7-bit colour
+Wapupet.png,ok,4.17,2.94,8-bit colour
+Wavi.png,ok,4.57,2.95,7-bit colour
+Wawibu.png,ok,4.56,2.68,7-bit colour
+Wealrio.png,ok,4.67,2.8,7-bit colour
+Winde.png,SKIP-CHECK,3.38,3.38,cell size 181px is not 256 or a multiple of 256 - not touched
+Woodvi.png,ok,3.99,2.9,7-bit colour
+Wyveshock.png,ok,4.31,2.83,8-bit colour
+Xiclospy.png,ok,4.41,2.55,6-bit colour
+Yingyang.png,ok,4.58,2.79,6-bit colour
+Youragon.png,ok,3.29,2.95,7-bit colour
+Yvi.png,ok,3.54,2.76,7-bit colour
+Zerohog.png,ok,5.37,2.64,5-bit colour
+Zona.png,ok,4.4,2.98,8-bit colour
+Zonnarya.png,skip,2.68,2.68,already under target
+Zonzonroa.png,skip,2.95,2.95,already under target
