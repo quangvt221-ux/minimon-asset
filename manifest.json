@@ -1,5 +1,5 @@
 {
- "count": 289,
+ "count": 290,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -321,6 +321,13 @@
    "sha256": "a238516dfc61098ba4ca1414f3a50cea9e2faf48a24f8173070216126251fabd",
    "size": 3695008,
    "v": "a238516d",
+   "w": 1280
+  },
+  "Icon/Icon009.png": {
+   "h": 1280,
+   "sha256": "202cbfd34b72753a64daa239d0aac7ba9dee29d14c355dc6efebb778a4f9aefc",
+   "size": 1050876,
+   "v": "202cbfd3",
    "w": 1280
   },
   "Icon/IconA1.png": {
