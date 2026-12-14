@@ -1,5 +1,5 @@
 {
- "count": 297,
+ "count": 303,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -318,16 +318,16 @@
   },
   "Icon/Icon008.png": {
    "h": 1280,
-   "sha256": "a238516dfc61098ba4ca1414f3a50cea9e2faf48a24f8173070216126251fabd",
-   "size": 3695008,
-   "v": "a238516d",
+   "sha256": "4ce98f94b56444522a87970d5956dc88596a5e851e5c10bbb2243633427df712",
+   "size": 3861711,
+   "v": "4ce98f94",
    "w": 1280
   },
   "Icon/Icon009.png": {
    "h": 1280,
-   "sha256": "202cbfd34b72753a64daa239d0aac7ba9dee29d14c355dc6efebb778a4f9aefc",
-   "size": 1050876,
-   "v": "202cbfd3",
+   "sha256": "a39dddfdd38c31a63b27085edd9f35643630f115d83ccaa6063136d71e8058aa",
+   "size": 1910412,
+   "v": "a39dddfd",
    "w": 1280
   },
   "Icon/IconA1.png": {
@@ -667,11 +667,11 @@
    "w": 2034
   },
   "Minimon/Diviwo.png": {
-   "h": 1800,
-   "sha256": "ec50fcb5460eb75bd1ee54b92487d4266ca77bd2bfad23596ae250e1600b5a65",
-   "size": 5139767,
-   "v": "ec50fcb5",
-   "w": 2400
+   "h": 1536,
+   "sha256": "99f0380a1f641aafb95c30931e6457f995e9d05435c98246b6beb33689938409",
+   "size": 4719702,
+   "v": "99f0380a",
+   "w": 2048
   },
   "Minimon/Djiking.png": {
    "h": 1536,
@@ -1192,11 +1192,11 @@
    "w": 2048
   },
   "Minimon/Minus.png": {
-   "h": 1800,
-   "sha256": "c4300a8370c4fdcdd0a0a4cd37ecb385d9cf4bc6e0977392d6502b5fb0d932eb",
-   "size": 3922769,
-   "v": "c4300a83",
-   "w": 2400
+   "h": 1536,
+   "sha256": "01baa1a81d7b6b27203e32fa16f91643f61d07a53566e56e756f5a2588e27511",
+   "size": 3611112,
+   "v": "01baa1a8",
+   "w": 2048
   },
   "Minimon/Miti.png": {
    "h": 1536,
@@ -1227,11 +1227,11 @@
    "w": 2048
   },
   "Minimon/Multima.png": {
-   "h": 1800,
-   "sha256": "00b3f387a723506b24da3b5b2fdf3671be0ea888a2e2f8a2e5c2c7aee142ff0f",
-   "size": 5095281,
-   "v": "00b3f387",
-   "w": 2400
+   "h": 1536,
+   "sha256": "b999078b6f9f127f3fc2251176e0e072626e9beed26767035ec7de666d1034c0",
+   "size": 4809811,
+   "v": "b999078b",
+   "w": 2048
   },
   "Minimon/Muscham.png": {
    "h": 1536,
@@ -1304,11 +1304,11 @@
    "w": 2048
   },
   "Minimon/Plus.png": {
-   "h": 1800,
-   "sha256": "ea0923ed6f64fa83a06076edfa0c93d0ffeb57752b2e55832607d706909d7bbc",
-   "size": 5097557,
-   "v": "ea0923ed",
-   "w": 2400
+   "h": 1536,
+   "sha256": "c746b0dd608668e401206f804499d41a44363348fe841542e8a3c2dc07bbc55d",
+   "size": 4785326,
+   "v": "c746b0dd",
+   "w": 2048
   },
   "Minimon/Pobat.png": {
    "h": 1536,
@@ -1423,18 +1423,18 @@
    "w": 2048
   },
   "Minimon/Shoemo.png": {
-   "h": 1800,
-   "sha256": "f68df4488888bccb0cbdb5e49af5f9335bb140a9438e9958127c41260528e522",
-   "size": 6177871,
-   "v": "f68df448",
-   "w": 2400
+   "h": 1536,
+   "sha256": "76dab8e024b7dfaabc65621c13f5492a502a666de2b771b642a3e5a01eb9abe0",
+   "size": 5305166,
+   "v": "76dab8e0",
+   "w": 2048
   },
   "Minimon/Shoeshi.png": {
-   "h": 1800,
-   "sha256": "bdbca91890e4bf357e580806c84df598374b46295c168b305827f669c17b3983",
-   "size": 7959082,
-   "v": "bdbca918",
-   "w": 2400
+   "h": 1536,
+   "sha256": "56d809732e4db3e036ae44c7e9d185a23ac9ff12974326ab3999953c4a4fcfa2",
+   "size": 7928664,
+   "v": "56d80973",
+   "w": 2048
   },
   "Minimon/Shoguchino.png": {
    "h": 1536,
@@ -1448,6 +1448,13 @@
    "sha256": "9c2dda222130dfae6fa120e0944400e9bb2da856fefef0b0826f45af9bf93a8c",
    "size": 2596850,
    "v": "9c2dda22",
+   "w": 2048
+  },
+  "Minimon/So.png": {
+   "h": 1536,
+   "sha256": "3fbc203ca092f9eec8d76f476039506c61497d552b0aa071d6b7efe87296a256",
+   "size": 6043320,
+   "v": "3fbc203c",
    "w": 2048
   },
   "Minimon/Sodibula.png": {
@@ -1469,6 +1476,20 @@
    "sha256": "8055cc1f29256d23fbf6a6e8d24f3e95b001b0f2f69e2069a63332e0d3ddd33a",
    "size": 2482351,
    "v": "8055cc1f",
+   "w": 2048
+  },
+  "Minimon/Soti.png": {
+   "h": 1536,
+   "sha256": "25f62c2279c0862cecb6690c59e6870e3f8c3e6efd29f398aca6738c8b2622b6",
+   "size": 4942802,
+   "v": "25f62c22",
+   "w": 2048
+  },
+  "Minimon/Soting.png": {
+   "h": 1536,
+   "sha256": "b65a502b9ed31024b7e77cf87c870665144f7ae451e1af631c0ad628f4eede95",
+   "size": 5887955,
+   "v": "b65a502b",
    "w": 2048
   },
   "Minimon/SouFon.png": {
@@ -1584,11 +1605,11 @@
    "w": 2048
   },
   "Minimon/Sushi.png": {
-   "h": 1800,
-   "sha256": "b8ff329b0e4f52dcd63a51eb2a593bfa03307fd36ec19843238d0964277c40c3",
-   "size": 1897428,
-   "v": "b8ff329b",
-   "w": 2400
+   "h": 1536,
+   "sha256": "c45be5c7e856713efadf9a3dafb240382ee237d33b8c3da62bc07424fbcff4de",
+   "size": 2221544,
+   "v": "c45be5c7",
+   "w": 2048
   },
   "Minimon/Tede.png": {
    "h": 1536,
@@ -1617,6 +1638,27 @@
    "size": 4216056,
    "v": "dcab1cc8",
    "w": 1448
+  },
+  "Minimon/Thu.png": {
+   "h": 1536,
+   "sha256": "10c78bb7f0b4d8e416bfbbf8bcdf0ac2a06c6a3a5bdbbe80daf59fd7d12dce24",
+   "size": 3470612,
+   "v": "10c78bb7",
+   "w": 2048
+  },
+  "Minimon/Thuti.png": {
+   "h": 1536,
+   "sha256": "8a8c3b1354b392ee6239cda620ccbf06d32db35ee58cec5d357d3c87766cee84",
+   "size": 3610667,
+   "v": "8a8c3b13",
+   "w": 2048
+  },
+  "Minimon/Thuyng.png": {
+   "h": 1536,
+   "sha256": "866087587e3b602024d500e31eb8cf19398d3189cae6732ba97fbbd6bc4b34f4",
+   "size": 4260145,
+   "v": "86608758",
+   "w": 2048
   },
   "Minimon/Tifavi.png": {
    "h": 1536,
