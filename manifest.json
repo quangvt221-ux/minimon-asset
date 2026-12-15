@@ -1,5 +1,5 @@
 {
- "count": 303,
+ "count": 304,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -2106,6 +2106,13 @@
    "sha256": "cd0b502cca980b5332a2b9da349c12d7d5b4bafd40aa13512335ce1971bf1d34",
    "size": 154308,
    "v": "cd0b502c",
+   "w": 768
+  },
+  "VFX/vfx001.png": {
+   "h": 256,
+   "sha256": "85a9b6a71a73d9624365c334ab4b5f2135e69f15eefa50a98a64e924e16deb1f",
+   "size": 238965,
+   "v": "85a9b6a7",
    "w": 768
   },
   "VFX/vfx_sheet.png": {
