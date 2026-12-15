@@ -1,0 +1,241 @@
+audit_sheets.py started | python 3.14.7
+Auditing 204 sheets in D:\Code\minimon-asset\Minimon
+
+[  1/204] Ageutro.png            score   0  clean
+[  2/204] Aquavi.png             score   8  EDGE x6; STRAY x1
+[  3/204] Audee.png              score  15  EDGE x7; STRAY x4
+[  4/204] Baboocian.png          score   9  STATIC Idle/Back; HAZE 5.8%
+[  5/204] Bach.png               score   2  JITTER Hurt
+[  6/204] Balando.png            score  33  EDGE x16; STRAY x11; STATIC Back
+[  7/204] Bambi.png              score   2  JITTER Die
+[  8/204] Batofat.png            score  10  EDGE x4; STRAY x3
+[  9/204] Batzone.png            score  48  EDGE x34; STRAY x20
+[ 10/204] BDrake.png             score   0  clean
+[ 11/204] Benzard.png            score  27  EDGE x14; STRAY x8; STATIC Back
+[ 12/204] Bishopan.png           score  10  JITTER Attack/Die/Walk
+[ 13/204] Bita.png               score   8  EDGE x4; STRAY x2
+[ 14/204] Blackmark.png          score   0  clean
+[ 15/204] Bomboo.png             score   5  EDGE x3; STRAY x1
+[ 16/204] Boomizu.png            score   5  JITTER Idle; STATIC Idle
+[ 17/204] Brussi.png             score   6  EDGE x2; STRAY x2
+[ 18/204] Bubblo.png             score   1  EDGE x1
+[ 19/204] Buggi.png              score   0  clean
+[ 20/204] Buptus.png             score   8  JITTER Hurt; STATIC Idle/Back
+[ 21/204] Buttavi.png            score   0  clean
+[ 22/204] Canolafly.png          score  16  EDGE x8; STRAY x4
+[ 23/204] Cato.png               score   4  EDGE x1; STATIC Idle
+[ 24/204] Chita.png              score   8  EDGE x3; STRAY x1; STATIC Idle
+[ 25/204] Clamper.png            score  18  EDGE x9; STRAY x5
+[ 26/204] Commantre.png          score  10  STRAY x1; JITTER Walk
+[ 27/204] Coon.png               score   3  STATIC Idle
+[ 28/204] Cubice.png             score   7  EDGE x3; STRAY x2
+[ 29/204] Dbone.png              score   0  clean
+[ 30/204] Dee.png                score   0  clean
+[ 31/204] Diamord.png            score   3  STATIC Idle
+[ 32/204] Diviwo.png             score  13  EDGE x3; STRAY x2; JITTER Hurt
+[ 33/204] Djiking.png            score   0  clean
+[ 34/204] Draculat.png           score   5  EDGE x2; STATIC Idle
+[ 35/204] Dravi.png              score   0  clean
+[ 36/204] Drillmon.png           score  13  EDGE x7; STRAY x2; JITTER Walk
+[ 37/204] Driworm.png            score   2  EDGE x2
+[ 38/204] Duona.png              score   6  STATIC Idle/Back
+[ 39/204] Dustmole.png           score  25  EDGE x11; STRAY x7; STATIC Idle
+[ 40/204] Eacheft.png            score  10  EDGE x8; FOG-NEAR 1.55
+[ 41/204] Echotaro.png           score   0  clean
+[ 42/204] Ecliptix.png           score   0  clean
+[ 43/204] Efansia.png            score   0  clean
+[ 44/204] Eggelec.png            score   8  EDGE x6; STRAY x1
+[ 45/204] Elefira.png            score   0  clean
+[ 46/204] Elemenape.png          score   1  EDGE x1
+[ 47/204] Elfan.png              score  18  EDGE x9; STRAY x5
+[ 48/204] Fantasia.png           score   0  clean
+[ 49/204] Fatronu.png            score  62  SIZE; EDGE x48; STRAY x25; HAZE 10.5%
+[ 50/204] Fazymizu.png           score   0  clean
+[ 51/204] Feltgold.png           score  24  EDGE x15; STRAY x8
+[ 52/204] Flaminga.png           score  10  EDGE x6; STRAY x2
+[ 53/204] FonCanon.png           score   0  clean
+[ 54/204] Fongiga.png            score  35  EDGE x1; JITTER Attack/Back/Die/Hurt/Walk
+[ 55/204] Foxi.png               score  10  EDGE x6; STRAY x2
+[ 56/204] Freejin.png            score  24  EDGE x16; STRAY x8
+[ 57/204] Frostpup.png           score   7  JITTER Walk; STATIC Back
+[ 58/204] Gadgetoto.png          score  12  EDGE x6; STRAY x3
+[ 59/204] Galanu.png             score   0  clean
+[ 60/204] Generchino.png         score  94  EDGE x48; STRAY x28; JITTER Attack/Back/Die/Hurt/Idle/Walk; STATIC Idle/Back
+[ 61/204] Generti.png            score  16  EDGE x13; STRAY x4
+[ 62/204] Giner.png              score  11  EDGE x7; STRAY x2
+[ 63/204] Giong.png              score   3  EDGE x3
+[ 64/204] Glaciolf.png           score   7  EDGE x1; JITTER Walk
+[ 65/204] Glucovi.png            score  10  EDGE x15; FOG-NEAR 1.49
+[ 66/204] Gravlet.png            score  28  EDGE x12; STRAY x10
+[ 67/204] Greedy.png             score   0  clean
+[ 68/204] Growly.png             score   6  STATIC Idle/Back
+[ 69/204] Gundamato.png          score   0  clean
+[ 70/204] Halode.png             score   3  HAZE 29.9%
+[ 71/204] Havi.png               score   1  EDGE x1
+[ 72/204] Havimetal.png          score   0  clean
+[ 73/204] Havimoon.png           score   0  clean
+[ 74/204] Havitron.png           score  10  EDGE x4; STRAY x2; JITTER Walk
+[ 75/204] Hedarm.png             score   3  EDGE x3
+[ 76/204] Hegrou.png             score  15  EDGE x7; STRAY x4
+[ 77/204] Herasir.png            score  13  EDGE x5; STRAY x3; JITTER Walk
+[ 78/204] Herquin.png            score  16  EDGE x12; STRAY x4
+[ 79/204] Hoaboo.png             score  21  EDGE x5; STRAY x3; JITTER Die; STATIC Idle/Back
+[ 80/204] Huthachila.png         score   4  JITTER Die
+[ 81/204] Iceflake.png           score   0  clean
+[ 82/204] Icequin.png            score   4  EDGE x4
+[ 83/204] Icolf.png              score   8  EDGE x1; STRAY x2; STATIC Back
+[ 84/204] Impark.png             score   7  STRAY x2; STATIC Idle
+[ 85/204] Impba.png              score   7  EDGE x3; STRAY x2
+[ 86/204] Impower.png            score   5  EDGE x3; JITTER Die
+[ 87/204] Irelia.png             score  10  SIZE; EDGE x4; HAZE 27.1%; FOG-NEAR 0.86
+[ 88/204] Ivy.png                score   1  EDGE x1
+[ 89/204] Kimboo.png             score   8  EDGE x2; STRAY x2; JITTER Die
+[ 90/204] Kingess.png            score   2  STRAY x1
+[ 91/204] Kingti.png             score   6  EDGE x4; STRAY x1
+[ 92/204] Knarit.png             score   6  EDGE x2; STRAY x1; JITTER Walk
+[ 93/204] Knisir.png             score  30  EDGE x15; STRAY x10; JITTER Hurt
+[ 94/204] Labi.png               score   0  clean
+[ 95/204] Leafkit.png            score   0  clean
+[ 96/204] Lilo.png               score   0  clean
+[ 97/204] Lionard.png            score   1  EDGE x1
+[ 98/204] Logavi.png             score   0  clean
+[ 99/204] Manglong.png           score   0  clean
+[100/204] Mateyo.png             score   0  clean
+[101/204] Matre.png              score  13  EDGE x5; STRAY x4
+[102/204] Maxquin.png            score   4  EDGE x2; STRAY x1
+[103/204] Mechawood.png          score   0  clean
+[104/204] Mianti.png             score   0  clean
+[105/204] Midjin.png             score   0  clean
+[106/204] Minitus.png            score  12  EDGE x4; STRAY x4
+[107/204] Minus.png              score   9  EDGE x3; STRAY x1; JITTER Walk
+[108/204] Miti.png               score  13  EDGE x5; STRAY x4
+[109/204] Mitomaze.png           score  19  EDGE x11; STRAY x4; STATIC Back
+[110/204] Mothivi.png            score   0  clean
+[111/204] MrTronu.png            score   0  clean
+[112/204] Multima.png            score  13  EDGE x5; STRAY x4
+[113/204] Muscham.png            score  30  EDGE x30; STRAY x11
+[114/204] Musron.png             score 102  EDGE x48; STRAY x44; STATIC Idle/Back
+[115/204] Mustar.png             score  10  EDGE x6; STRAY x2
+[116/204] Neogre.png             score   1  EDGE x1
+[117/204] Nimoja.png             score   0  clean
+[118/204] Nudo.png               score   0  clean
+[119/204] Paospy.png             score  16  EDGE x10; STRAY x4
+[120/204] Pawni.png              score   7  EDGE x2; STRAY x1; HAZE 5.6%
+[121/204] Pikazard.png           score   0  clean
+[122/204] Pillartem.png          score   3  EDGE x1; STRAY x1
+[123/204] Plus.png               score  16  EDGE x2; STRAY x1; JITTER Hurt/Walk
+[124/204] Pobat.png              score  36  EDGE x14; STRAY x8; JITTER Attack; STATIC Idle/Back
+[125/204] Puwafisher.png         score  30  EDGE x23; STRAY x11
+[126/204] Puwalong.png           score   0  clean
+[127/204] Pyrovi.png             score   0  clean
+[128/204] Qena.png               score   4  JITTER Walk
+[129/204] Ramborio.png           score   5  EDGE x1; STRAY x1; JITTER Die
+[130/204] Rocketo.png            score   1  EDGE x1
+[131/204] Rockhorn.png           score   4  EDGE x2; STRAY x1
+[132/204] Rockpup.png            score   6  EDGE x1; JITTER Hurt; STATIC Back
+[133/204] Rockstorm.png          score   0  clean
+[134/204] Rockzard.png           score   4  EDGE x1; STATIC Back
+[135/204] Rookun.png             score  14  EDGE x5; STRAY x3; HAZE 26.7%
+[136/204] Rot.png                score   3  EDGE x1; STRAY x1
+[137/204] Samuchino.png          score  14  EDGE x9; STRAY x3
+[138/204] Sandkit.png            score   0  clean
+[139/204] Shetron.png            score  25  EDGE x7; STRAY x6; STATIC Idle/Back
+[140/204] Shoemo.png             score  11  EDGE x5; STRAY x3
+[141/204] Shoeshi.png            score   3  EDGE x3
+[142/204] Shoguchino.png         score  18  EDGE x8; STRAY x5
+[143/204] Sirbug.png             score  16  EDGE x10; STRAY x4
+[144/204] So.png                 score   4  EDGE x1; HAZE 2.3%
+[145/204] Sodibula.png           score  17  EDGE x6; STRAY x4; HAZE 11.5%
+[146/204] Solvi.png              score  13  EDGE x17; HAZE 26.0%; FOG-NEAR 0.46
+[147/204] Songorio.png           score   6  STATIC Back; HAZE 7.3%
+[148/204] Soti.png               score   0  clean
+[149/204] Soting.png             score   4  EDGE x2; STRAY x1
+[150/204] Soufon.png             score   0  clean
+[151/204] Sparkbat.png           score   6  EDGE x2; STRAY x2
+[152/204] Spirilla.png           score   0  clean
+[153/204] Spookle.png            score  19  EDGE x6; STRAY x3; JITTER Attack/Die; STATIC Idle
+[154/204] Spreeng.png            score  11  EDGE x5; STRAY x3
+[155/204] Sproutle.png           score   0  clean
+[156/204] Spycha.png             score   9  EDGE x5; STRAY x2
+[157/204] Starbird.png           score  28  EDGE x2; STRAY x1; JITTER Attack/Hurt/Walk; STATIC Idle/Back
+[158/204] Starboo.png            score  17  EDGE x5; STRAY x3; JITTER Attack/Die
+[159/204] Starrock.png           score   5  EDGE x3; STRAY x1
+[160/204] Starsky.png            score   8  EDGE x8
+[161/204] Starwing.png           score  15  EDGE x7; STRAY x4
+[162/204] Steelbone.png          score   0  clean
+[163/204] Stumix.png             score   4  EDGE x2; STRAY x1
+[164/204] Sudee.png              score  42  EDGE x16; STRAY x14; STATIC Idle/Back
+[165/204] Sufomi.png             score  17  EDGE x3; STRAY x1; JITTER Attack/Back; STATIC Idle/Back
+[166/204] Sushi.png              score   0  clean
+[167/204] Tede.png               score  15  EDGE x5; STRAY x4; JITTER Hurt
+[168/204] Teenfo.png             score   0  clean
+[169/204] Tenaringo.png          score   6  EDGE x4; STRAY x1
+[170/204] Tete.png               score   4  EDGE x2; STRAY x1
+[171/204] Thu.png                score   0  clean
+[172/204] Thuti.png              score   0  clean
+[173/204] Thuyng.png             score   0  clean
+[174/204] Tifavi.png             score   0  clean
+[175/204] Titanock.png           score   0  clean
+[176/204] Titronu.png            score   6  STATIC Idle/Back
+[177/204] Tombayar.png           score  11  EDGE x4; STRAY x2; STATIC Idle
+[178/204] Tombog.png             score   5  EDGE x3; STRAY x1
+[179/204] Tomboyar.png           score  18  EDGE x10; STRAY x5
+[180/204] Trelong.png            score   3  STATIC Back
+[181/204] Trin.png               score  14  EDGE x9; STRAY x3
+[182/204] Trio.png               score   0  clean
+[183/204] TumbSte.png            score  22  EDGE x10; STRAY x7
+[184/204] VF3.png                score   4  EDGE x2; JITTER Attack
+[185/204] VFcraft.png            score   2  JITTER Die
+[186/204] VFrhino.png            score   0  clean
+[187/204] Vilabi.png             score  22  EDGE x8; STRAY x7
+[188/204] Wamabu.png             score   5  EDGE x3; STRAY x1
+[189/204] Wamantis.png           score   5  EDGE x5
+[190/204] Wapupet.png            score  20  EDGE x7; STRAY x5; STATIC Idle
+[191/204] Wavi.png               score   7  EDGE x2; STRAY x1; STATIC Idle
+[192/204] Wawibu.png             score  14  EDGE x10; STRAY x3
+[193/204] Wealrio.png            score   0  clean
+[194/204] Winde.png              score  41  EDGE x24; STRAY x15; STATIC Idle
+[195/204] Woodvi.png             score   0  clean
+[196/204] Wyveshock.png          score  17  EDGE x5; STRAY x6
+[197/204] Xiclospy.png           score   2  JITTER Attack
+[198/204] Yingyang.png           score   0  clean
+[199/204] Youragon.png           score   0  clean
+[200/204] Yvi.png                score   0  clean
+[201/204] Zerohog.png            score   3  EDGE x3
+[202/204] Zona.png               score   0  clean
+[203/204] Zonnarya.png           score   1  EDGE x1
+[204/204] Zonzonroa.png          score   1  EDGE x1
+
+Done in 62s.  clean: 60  with findings: 144
+
+Worst 25 (check these first):
+  102  Musron.png             EDGE x48; STRAY x44; STATIC Idle/Back
+   94  Generchino.png         EDGE x48; STRAY x28; JITTER Attack/Back/Die/Hurt/Idle/Walk; STATIC Idle/Back
+   62  Fatronu.png            SIZE; EDGE x48; STRAY x25; HAZE 10.5%
+   48  Batzone.png            EDGE x34; STRAY x20
+   42  Sudee.png              EDGE x16; STRAY x14; STATIC Idle/Back
+   41  Winde.png              EDGE x24; STRAY x15; STATIC Idle
+   36  Pobat.png              EDGE x14; STRAY x8; JITTER Attack; STATIC Idle/Back
+   35  Fongiga.png            EDGE x1; JITTER Attack/Back/Die/Hurt/Walk
+   33  Balando.png            EDGE x16; STRAY x11; STATIC Back
+   30  Knisir.png             EDGE x15; STRAY x10; JITTER Hurt
+   30  Muscham.png            EDGE x30; STRAY x11
+   30  Puwafisher.png         EDGE x23; STRAY x11
+   28  Gravlet.png            EDGE x12; STRAY x10
+   28  Starbird.png           EDGE x2; STRAY x1; JITTER Attack/Hurt/Walk; STATIC Idle/Back
+   27  Benzard.png            EDGE x14; STRAY x8; STATIC Back
+   25  Dustmole.png           EDGE x11; STRAY x7; STATIC Idle
+   25  Shetron.png            EDGE x7; STRAY x6; STATIC Idle/Back
+   24  Feltgold.png           EDGE x15; STRAY x8
+   24  Freejin.png            EDGE x16; STRAY x8
+   22  TumbSte.png            EDGE x10; STRAY x7
+   22  Vilabi.png             EDGE x8; STRAY x7
+   21  Hoaboo.png             EDGE x5; STRAY x3; JITTER Die; STATIC Idle/Back
+   20  Wapupet.png            EDGE x7; STRAY x5; STATIC Idle
+   19  Mitomaze.png           EDGE x11; STRAY x4; STATIC Back
+   19  Spookle.png            EDGE x6; STRAY x3; JITTER Attack/Die; STATIC Idle
+
+Reports: D:\Code\minimon-asset\tools\audit_report.csv
+         D:\Code\minimon-asset\tools\audit_frames.csv
+         D:\Code\minimon-asset\tools\audit_preview (outlined previews)
+exit code 0

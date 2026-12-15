@@ -1,0 +1,1463 @@
+﻿file,row,row_name,frame,issue,detail
+Musron.png,1,Idle,1,EDGE,"R74,B50"
+Musron.png,1,Idle,2,EDGE,"L72,R78,B49"
+Musron.png,1,Idle,3,EDGE,"L76,R87,B48"
+Musron.png,1,Idle,4,EDGE,"L85,R81,B45"
+Musron.png,1,Idle,5,EDGE,"L80,R86,B47"
+Musron.png,1,Idle,6,EDGE,"L84,R82,B45"
+Musron.png,1,Idle,7,EDGE,"L79,R75,B46"
+Musron.png,1,Idle,8,EDGE,"L74,B44"
+Musron.png,2,Walk,1,EDGE,"R28,T49,B50"
+Musron.png,2,Walk,2,EDGE,"L27,R26,T48,B17"
+Musron.png,2,Walk,3,EDGE,"L25,R31,T48,B11"
+Musron.png,2,Walk,4,EDGE,"L30,R36,T45,B22"
+Musron.png,2,Walk,5,EDGE,"L35,R35,T48,B34"
+Musron.png,2,Walk,6,EDGE,"L34,R35,T46,B22"
+Musron.png,2,Walk,7,EDGE,"L35,R31,T46,B23"
+Musron.png,2,Walk,8,EDGE,"L30,T45,B31"
+Musron.png,3,Back,1,EDGE,"R15,T47,B46"
+Musron.png,3,Back,2,EDGE,"L12,R24,T15,B46"
+Musron.png,3,Back,3,EDGE,"L22,R31,T10,B43"
+Musron.png,3,Back,4,EDGE,"L29,R62,T15,B39"
+Musron.png,3,Back,5,EDGE,"L57,R69,T33,B43"
+Musron.png,3,Back,6,EDGE,"L66,R71,T21,B46"
+Musron.png,3,Back,7,EDGE,"L69,R51,T23,B44"
+Musron.png,3,Back,8,EDGE,"L47,T29,B42"
+Musron.png,4,Attack,1,EDGE,"T47,B48"
+Musron.png,4,Attack,2,EDGE,"T46,B46"
+Musron.png,4,Attack,3,EDGE,"R52,T43,B46"
+Musron.png,4,Attack,4,EDGE,"L49,R54,T35,B64"
+Musron.png,4,Attack,5,EDGE,"L55,R97,T44,B65"
+Musron.png,4,Attack,6,EDGE,"L98,R81,T46,B53"
+Musron.png,4,Attack,7,EDGE,"L79,R52,T45,B50"
+Musron.png,4,Attack,8,EDGE,"L49,T43,B47"
+Musron.png,5,Hurt,1,EDGE,"T49,B48"
+Musron.png,5,Hurt,2,EDGE,"T46,B48"
+Musron.png,5,Hurt,3,EDGE,"R9,T44,B40"
+Musron.png,5,Hurt,4,EDGE,"L3,R53,T59,B44"
+Musron.png,5,Hurt,5,EDGE,"L55,R18,T56,B46"
+Musron.png,5,Hurt,6,EDGE,"L16,R54,T50,B43"
+Musron.png,5,Hurt,7,EDGE,"L48,R23,T49,B43"
+Musron.png,5,Hurt,8,EDGE,"L13,T46,B43"
+Musron.png,6,Die,1,EDGE,"R44,T49"
+Musron.png,6,Die,2,EDGE,"L35,T48"
+Musron.png,6,Die,3,EDGE,T39
+Musron.png,6,Die,4,EDGE,T43
+Musron.png,6,Die,5,EDGE,T45
+Musron.png,6,Die,6,EDGE,"L3,T42"
+Musron.png,6,Die,7,EDGE,"R14,T43"
+Musron.png,6,Die,8,EDGE,"L16,T44"
+Musron.png,1,Idle,2,STRAY,382px fragment at the border
+Musron.png,1,Idle,3,STRAY,284px fragment at the border
+Musron.png,1,Idle,7,STRAY,394px fragment at the border
+Musron.png,1,Idle,8,STRAY,258px fragment at the border
+Musron.png,2,Walk,1,STRAY,166px fragment at the border
+Musron.png,2,Walk,2,STRAY,185px fragment at the border
+Musron.png,2,Walk,3,STRAY,181px fragment at the border
+Musron.png,2,Walk,4,STRAY,179px fragment at the border
+Musron.png,2,Walk,5,STRAY,192px fragment at the border
+Musron.png,2,Walk,6,STRAY,182px fragment at the border
+Musron.png,2,Walk,7,STRAY,180px fragment at the border
+Musron.png,2,Walk,8,STRAY,178px fragment at the border
+Musron.png,3,Back,1,STRAY,71px fragment at the border
+Musron.png,3,Back,2,STRAY,72px fragment at the border
+Musron.png,3,Back,3,STRAY,19px fragment at the border
+Musron.png,3,Back,4,STRAY,73px fragment at the border
+Musron.png,3,Back,5,STRAY,114px fragment at the border
+Musron.png,3,Back,6,STRAY,104px fragment at the border
+Musron.png,3,Back,7,STRAY,123px fragment at the border
+Musron.png,3,Back,8,STRAY,70px fragment at the border
+Musron.png,4,Attack,1,STRAY,127px fragment at the border
+Musron.png,4,Attack,2,STRAY,126px fragment at the border
+Musron.png,4,Attack,3,STRAY,90px fragment at the border
+Musron.png,4,Attack,4,STRAY,71px fragment at the border
+Musron.png,4,Attack,5,STRAY,43px fragment at the border
+Musron.png,4,Attack,6,STRAY,119px fragment at the border
+Musron.png,4,Attack,7,STRAY,95px fragment at the border
+Musron.png,4,Attack,8,STRAY,112px fragment at the border
+Musron.png,5,Hurt,1,STRAY,155px fragment at the border
+Musron.png,5,Hurt,2,STRAY,219px fragment at the border
+Musron.png,5,Hurt,3,STRAY,95px fragment at the border
+Musron.png,5,Hurt,4,STRAY,10px fragment at the border
+Musron.png,5,Hurt,5,STRAY,363px fragment at the border
+Musron.png,5,Hurt,6,STRAY,12px fragment at the border
+Musron.png,5,Hurt,7,STRAY,239px fragment at the border
+Musron.png,5,Hurt,8,STRAY,237px fragment at the border
+Musron.png,6,Die,1,STRAY,194px fragment at the border
+Musron.png,6,Die,2,STRAY,188px fragment at the border
+Musron.png,6,Die,3,STRAY,171px fragment at the border
+Musron.png,6,Die,4,STRAY,150px fragment at the border
+Musron.png,6,Die,5,STRAY,82px fragment at the border
+Musron.png,6,Die,6,STRAY,54px fragment at the border
+Musron.png,6,Die,7,STRAY,120px fragment at the border
+Musron.png,6,Die,8,STRAY,120px fragment at the border
+Musron.png,1,Idle,1,STATIC,Idle row wanders 7% of the cell horizontally
+Musron.png,3,Back,1,STATIC,Back row wanders 10% of the cell horizontally
+Generchino.png,1,Idle,1,EDGE,"R42,B37"
+Generchino.png,1,Idle,2,EDGE,"L42,R55,B35"
+Generchino.png,1,Idle,3,EDGE,"L55,R67,B28"
+Generchino.png,1,Idle,4,EDGE,"L67,R94,B32"
+Generchino.png,1,Idle,5,EDGE,"L95,R112,B28"
+Generchino.png,1,Idle,6,EDGE,"L111,R91,B23"
+Generchino.png,1,Idle,7,EDGE,"L91,R65,B29"
+Generchino.png,1,Idle,8,EDGE,"L70,B33"
+Generchino.png,2,Walk,1,EDGE,"T39,B10"
+Generchino.png,2,Walk,2,EDGE,"R45,T33,B12"
+Generchino.png,2,Walk,3,EDGE,"L44,R71,T30,B7"
+Generchino.png,2,Walk,4,EDGE,"L64,R94,T28,B9"
+Generchino.png,2,Walk,5,EDGE,"L92,R87,T25,B4"
+Generchino.png,2,Walk,6,EDGE,"L90,R59,T20,B4"
+Generchino.png,2,Walk,7,EDGE,"L62,R55,T30,B6"
+Generchino.png,2,Walk,8,EDGE,"L55,T32,B8"
+Generchino.png,3,Back,1,EDGE,"T9,B8"
+Generchino.png,3,Back,2,EDGE,"R41,T10,B14"
+Generchino.png,3,Back,3,EDGE,"L40,R53,T8,B15"
+Generchino.png,3,Back,4,EDGE,"L52,R102,T8"
+Generchino.png,3,Back,5,EDGE,"L100,R116,T5"
+Generchino.png,3,Back,6,EDGE,"L116,R75,T4"
+Generchino.png,3,Back,7,EDGE,"L78,R52,T7,B6"
+Generchino.png,3,Back,8,EDGE,"L55,T9"
+Generchino.png,4,Attack,1,EDGE,"R16,T11,B25"
+Generchino.png,4,Attack,2,EDGE,"L17,R49,T14,B19"
+Generchino.png,4,Attack,3,EDGE,"L49,R64,T16,B25"
+Generchino.png,4,Attack,4,EDGE,"L63,R65,B16"
+Generchino.png,4,Attack,5,EDGE,"L64,R86,B9"
+Generchino.png,4,Attack,6,EDGE,"L82,R90"
+Generchino.png,4,Attack,7,EDGE,"L97,R25,T5,B9"
+Generchino.png,4,Attack,8,EDGE,"L25,B12"
+Generchino.png,5,Hurt,1,EDGE,"R8,T30,B11"
+Generchino.png,5,Hurt,2,EDGE,"L7,R55,T21,B9"
+Generchino.png,5,Hurt,3,EDGE,"L53,R67,T27,B6"
+Generchino.png,5,Hurt,4,EDGE,"L68,R62,T24"
+Generchino.png,5,Hurt,5,EDGE,"L61,R99,T8"
+Generchino.png,5,Hurt,6,EDGE,"L98,R98"
+Generchino.png,5,Hurt,7,EDGE,"L96,R54,T10"
+Generchino.png,5,Hurt,8,EDGE,"L55,T10"
+Generchino.png,6,Die,1,EDGE,T12
+Generchino.png,6,Die,2,EDGE,"R41,T5"
+Generchino.png,6,Die,3,EDGE,"L41,R53,T5"
+Generchino.png,6,Die,4,EDGE,"L53,R108"
+Generchino.png,6,Die,5,EDGE,"L109,R76"
+Generchino.png,6,Die,6,EDGE,"L75,R56"
+Generchino.png,6,Die,7,EDGE,"L56,R47"
+Generchino.png,6,Die,8,EDGE,L48
+Generchino.png,1,Idle,2,STRAY,380px fragment at the border
+Generchino.png,1,Idle,4,STRAY,1px fragment at the border
+Generchino.png,1,Idle,6,STRAY,3px fragment at the border
+Generchino.png,1,Idle,7,STRAY,5px fragment at the border
+Generchino.png,2,Walk,1,STRAY,9px fragment at the border
+Generchino.png,2,Walk,2,STRAY,35px fragment at the border
+Generchino.png,2,Walk,3,STRAY,47px fragment at the border
+Generchino.png,2,Walk,4,STRAY,11px fragment at the border
+Generchino.png,2,Walk,5,STRAY,11px fragment at the border
+Generchino.png,2,Walk,6,STRAY,36px fragment at the border
+Generchino.png,2,Walk,7,STRAY,32px fragment at the border
+Generchino.png,2,Walk,8,STRAY,33px fragment at the border
+Generchino.png,3,Back,3,STRAY,253px fragment at the border
+Generchino.png,3,Back,6,STRAY,5px fragment at the border
+Generchino.png,3,Back,7,STRAY,16px fragment at the border
+Generchino.png,4,Attack,2,STRAY,213px fragment at the border
+Generchino.png,4,Attack,4,STRAY,22px fragment at the border
+Generchino.png,4,Attack,5,STRAY,100px fragment at the border
+Generchino.png,4,Attack,6,STRAY,16px fragment at the border
+Generchino.png,4,Attack,7,STRAY,75px fragment at the border
+Generchino.png,4,Attack,8,STRAY,104px fragment at the border
+Generchino.png,5,Hurt,1,STRAY,111px fragment at the border
+Generchino.png,5,Hurt,2,STRAY,8px fragment at the border
+Generchino.png,5,Hurt,3,STRAY,318px fragment at the border
+Generchino.png,5,Hurt,7,STRAY,3px fragment at the border
+Generchino.png,6,Die,1,STRAY,211px fragment at the border
+Generchino.png,6,Die,3,STRAY,374px fragment at the border
+Generchino.png,6,Die,7,STRAY,50px fragment at the border
+Generchino.png,1,Idle,5,JITTER,off the row's smooth path by x +14.7% y -0.2% of the cell
+Generchino.png,1,Idle,6,JITTER,off the row's smooth path by x -14.8% y +0.2% of the cell
+Generchino.png,1,Idle,6,STATIC,Idle row wanders 53% of the cell horizontally
+Generchino.png,2,Walk,5,JITTER,off the row's smooth path by x +15.3% y +0.6% of the cell
+Generchino.png,2,Walk,6,JITTER,off the row's smooth path by x -15.7% y -0.8% of the cell
+Generchino.png,3,Back,5,JITTER,off the row's smooth path by x +16.2% y +0.4% of the cell
+Generchino.png,3,Back,6,JITTER,off the row's smooth path by x -16.4% y -0.6% of the cell
+Generchino.png,3,Back,6,STATIC,Back row wanders 59% of the cell horizontally
+Generchino.png,4,Attack,3,JITTER,off the row's smooth path by x +5.8% y +4.1% of the cell
+Generchino.png,4,Attack,5,JITTER,off the row's smooth path by x -8.6% y -2.5% of the cell
+Generchino.png,5,Hurt,5,JITTER,off the row's smooth path by x +15.8% y +0.2% of the cell
+Generchino.png,5,Hurt,6,JITTER,off the row's smooth path by x -15.8% y -0.4% of the cell
+Generchino.png,6,Die,5,JITTER,off the row's smooth path by x +14.0% y -0.2% of the cell
+Generchino.png,6,Die,6,JITTER,off the row's smooth path by x -15.4% y -0.2% of the cell
+Fatronu.png,1,Idle,1,EDGE,"R34,B51"
+Fatronu.png,1,Idle,2,EDGE,"L26,R48,B42"
+Fatronu.png,1,Idle,3,EDGE,"L40,R53,B33"
+Fatronu.png,1,Idle,4,EDGE,"L50,R65"
+Fatronu.png,1,Idle,5,EDGE,"L63,R63"
+Fatronu.png,1,Idle,6,EDGE,"L51,R62"
+Fatronu.png,1,Idle,7,EDGE,"L50,R49,B30"
+Fatronu.png,1,Idle,8,EDGE,"L45,R43"
+Fatronu.png,1,Idle,9,EDGE,"L38,R21"
+Fatronu.png,1,Idle,10,EDGE,L11
+Fatronu.png,2,Walk,1,EDGE,"R6,T41"
+Fatronu.png,2,Walk,2,EDGE,"R50,T34"
+Fatronu.png,2,Walk,3,EDGE,"L45,R67"
+Fatronu.png,2,Walk,4,EDGE,"L61,R72"
+Fatronu.png,2,Walk,5,EDGE,"L71,R73"
+Fatronu.png,2,Walk,6,EDGE,"L71,R71"
+Fatronu.png,2,Walk,7,EDGE,"L70,R74,T25"
+Fatronu.png,2,Walk,8,EDGE,"L68,R64"
+Fatronu.png,2,Walk,9,EDGE,"L59,R36"
+Fatronu.png,2,Walk,10,EDGE,L31
+Fatronu.png,3,Back,2,EDGE,R17
+Fatronu.png,3,Back,3,EDGE,"L6,R29"
+Fatronu.png,3,Back,4,EDGE,"L25,R38"
+Fatronu.png,3,Back,5,EDGE,"L33,R36"
+Fatronu.png,3,Back,6,EDGE,"L31,R34"
+Fatronu.png,3,Back,7,EDGE,"L30,R26"
+Fatronu.png,3,Back,8,EDGE,L20
+Fatronu.png,4,Attack,1,EDGE,R11
+Fatronu.png,4,Attack,2,EDGE,R12
+Fatronu.png,4,Attack,6,EDGE,R8
+Fatronu.png,4,Attack,7,EDGE,R18
+Fatronu.png,4,Attack,8,EDGE,"L9,R17"
+Fatronu.png,4,Attack,9,EDGE,L10
+Fatronu.png,5,Hurt,1,EDGE,R14
+Fatronu.png,5,Hurt,2,EDGE,R34
+Fatronu.png,5,Hurt,3,EDGE,"L22,R48"
+Fatronu.png,5,Hurt,4,EDGE,"L44,R48"
+Fatronu.png,5,Hurt,5,EDGE,"L45,R50"
+Fatronu.png,5,Hurt,6,EDGE,"L48,R50"
+Fatronu.png,5,Hurt,7,EDGE,"L46,R47"
+Fatronu.png,5,Hurt,8,EDGE,"L44,R40"
+Fatronu.png,5,Hurt,9,EDGE,L25
+Fatronu.png,6,Die,1,EDGE,R31
+Fatronu.png,6,Die,2,EDGE,"L14,R42"
+Fatronu.png,6,Die,3,EDGE,"L40,R41"
+Fatronu.png,6,Die,4,EDGE,"L37,R33"
+Fatronu.png,6,Die,5,EDGE,L27
+Fatronu.png,6,Die,8,EDGE,R7
+Fatronu.png,1,Idle,4,STRAY,174px fragment at the border
+Fatronu.png,1,Idle,5,STRAY,241px fragment at the border
+Fatronu.png,1,Idle,6,STRAY,183px fragment at the border
+Fatronu.png,1,Idle,7,STRAY,177px fragment at the border
+Fatronu.png,1,Idle,8,STRAY,132px fragment at the border
+Fatronu.png,1,Idle,9,STRAY,64px fragment at the border
+Fatronu.png,1,Idle,10,STRAY,11px fragment at the border
+Fatronu.png,2,Walk,1,STRAY,73px fragment at the border
+Fatronu.png,2,Walk,2,STRAY,40px fragment at the border
+Fatronu.png,2,Walk,3,STRAY,93px fragment at the border
+Fatronu.png,2,Walk,4,STRAY,241px fragment at the border
+Fatronu.png,2,Walk,7,STRAY,56px fragment at the border
+Fatronu.png,2,Walk,10,STRAY,38px fragment at the border
+Fatronu.png,3,Back,4,STRAY,58px fragment at the border
+Fatronu.png,3,Back,5,STRAY,73px fragment at the border
+Fatronu.png,3,Back,6,STRAY,71px fragment at the border
+Fatronu.png,3,Back,7,STRAY,84px fragment at the border
+Fatronu.png,3,Back,8,STRAY,29px fragment at the border
+Fatronu.png,5,Hurt,4,STRAY,158px fragment at the border
+Fatronu.png,5,Hurt,5,STRAY,152px fragment at the border
+Fatronu.png,5,Hurt,6,STRAY,170px fragment at the border
+Fatronu.png,5,Hurt,7,STRAY,153px fragment at the border
+Fatronu.png,5,Hurt,8,STRAY,147px fragment at the border
+Fatronu.png,5,Hurt,9,STRAY,58px fragment at the border
+Fatronu.png,6,Die,2,STRAY,14px fragment at the border
+Batzone.png,1,Idle,1,EDGE,R12
+Batzone.png,1,Idle,2,EDGE,"L11,R20"
+Batzone.png,1,Idle,3,EDGE,"L19,R23"
+Batzone.png,1,Idle,4,EDGE,"L23,R21"
+Batzone.png,1,Idle,5,EDGE,"L19,R18"
+Batzone.png,1,Idle,6,EDGE,"L16,R13"
+Batzone.png,1,Idle,7,EDGE,"L11,R11"
+Batzone.png,1,Idle,8,EDGE,L10
+Batzone.png,2,Walk,1,EDGE,R7
+Batzone.png,2,Walk,2,EDGE,"L5,R18"
+Batzone.png,2,Walk,3,EDGE,"L16,R21"
+Batzone.png,2,Walk,4,EDGE,"L19,R22"
+Batzone.png,2,Walk,5,EDGE,"L20,R19"
+Batzone.png,2,Walk,6,EDGE,"L18,R24"
+Batzone.png,2,Walk,7,EDGE,"L23,R21"
+Batzone.png,2,Walk,8,EDGE,L19
+Batzone.png,3,Back,1,EDGE,R15
+Batzone.png,3,Back,2,EDGE,"L14,R18"
+Batzone.png,3,Back,3,EDGE,"L15,R9"
+Batzone.png,3,Back,4,EDGE,"L7,R7"
+Batzone.png,3,Back,5,EDGE,"L5,R9"
+Batzone.png,3,Back,6,EDGE,"L7,R4"
+Batzone.png,4,Attack,1,EDGE,R6
+Batzone.png,4,Attack,3,EDGE,R19
+Batzone.png,4,Attack,4,EDGE,"L13,R30"
+Batzone.png,4,Attack,5,EDGE,"L20,R40"
+Batzone.png,4,Attack,6,EDGE,"L38,R33"
+Batzone.png,4,Attack,7,EDGE,"L29,R29"
+Batzone.png,4,Attack,8,EDGE,L27
+Batzone.png,6,Die,2,EDGE,R4
+Batzone.png,6,Die,3,EDGE,"L11,R12"
+Batzone.png,6,Die,4,EDGE,"L13,R7"
+Batzone.png,6,Die,5,EDGE,L9
+Batzone.png,6,Die,8,EDGE,L3
+Batzone.png,1,Idle,4,STRAY,108px fragment at the border
+Batzone.png,1,Idle,5,STRAY,60px fragment at the border
+Batzone.png,1,Idle,6,STRAY,65px fragment at the border
+Batzone.png,1,Idle,7,STRAY,43px fragment at the border
+Batzone.png,2,Walk,2,STRAY,8px fragment at the border
+Batzone.png,2,Walk,3,STRAY,48px fragment at the border
+Batzone.png,2,Walk,4,STRAY,46px fragment at the border
+Batzone.png,2,Walk,5,STRAY,74px fragment at the border
+Batzone.png,2,Walk,6,STRAY,58px fragment at the border
+Batzone.png,2,Walk,7,STRAY,97px fragment at the border
+Batzone.png,2,Walk,8,STRAY,43px fragment at the border
+Batzone.png,3,Back,3,STRAY,25px fragment at the border
+Batzone.png,4,Attack,4,STRAY,13px fragment at the border
+Batzone.png,4,Attack,5,STRAY,32px fragment at the border
+Batzone.png,4,Attack,7,STRAY,76px fragment at the border
+Batzone.png,4,Attack,8,STRAY,62px fragment at the border
+Batzone.png,6,Die,2,STRAY,4px fragment at the border
+Batzone.png,6,Die,3,STRAY,60px fragment at the border
+Batzone.png,6,Die,4,STRAY,12px fragment at the border
+Batzone.png,6,Die,7,STRAY,2px fragment at the border
+Sudee.png,1,Idle,1,EDGE,R24
+Sudee.png,1,Idle,2,EDGE,"L21,R10"
+Sudee.png,1,Idle,3,EDGE,"L6,R5"
+Sudee.png,2,Walk,1,EDGE,R15
+Sudee.png,2,Walk,2,EDGE,"L12,R18"
+Sudee.png,2,Walk,3,EDGE,"L18,R13"
+Sudee.png,2,Walk,4,EDGE,"L12,R5"
+Sudee.png,2,Walk,5,EDGE,L3
+Sudee.png,2,Walk,6,EDGE,L4
+Sudee.png,6,Die,2,EDGE,"L8,R25"
+Sudee.png,6,Die,3,EDGE,"L26,R27"
+Sudee.png,6,Die,4,EDGE,"L28,R30"
+Sudee.png,6,Die,5,EDGE,"L32,R28"
+Sudee.png,6,Die,6,EDGE,"L29,R18"
+Sudee.png,6,Die,7,EDGE,"L21,R4"
+Sudee.png,6,Die,8,EDGE,L5
+Sudee.png,1,Idle,2,STRAY,42px fragment at the border
+Sudee.png,1,Idle,3,STRAY,10px fragment at the border
+Sudee.png,2,Walk,2,STRAY,30px fragment at the border
+Sudee.png,2,Walk,3,STRAY,42px fragment at the border
+Sudee.png,2,Walk,4,STRAY,18px fragment at the border
+Sudee.png,4,Attack,4,STRAY,1px fragment at the border
+Sudee.png,4,Attack,5,STRAY,44px fragment at the border
+Sudee.png,6,Die,1,STRAY,1px fragment at the border
+Sudee.png,6,Die,2,STRAY,17px fragment at the border
+Sudee.png,6,Die,3,STRAY,1px fragment at the border
+Sudee.png,6,Die,4,STRAY,8px fragment at the border
+Sudee.png,6,Die,5,STRAY,23px fragment at the border
+Sudee.png,6,Die,6,STRAY,39px fragment at the border
+Sudee.png,6,Die,7,STRAY,5px fragment at the border
+Sudee.png,1,Idle,8,STATIC,Idle row wanders 14% of the cell horizontally
+Sudee.png,3,Back,1,STATIC,Back row wanders 9% of the cell horizontally
+Winde.png,1,Idle,1,EDGE,R26
+Winde.png,1,Idle,2,EDGE,"L17,R23"
+Winde.png,1,Idle,3,EDGE,L27
+Winde.png,2,Walk,2,EDGE,R11
+Winde.png,2,Walk,3,EDGE,"L5,R15"
+Winde.png,2,Walk,4,EDGE,"L14,R18"
+Winde.png,2,Walk,5,EDGE,"L15,R18,B12"
+Winde.png,2,Walk,6,EDGE,"L15,R20,B12"
+Winde.png,2,Walk,7,EDGE,"L19,R20,B14"
+Winde.png,2,Walk,8,EDGE,"L14,B13"
+Winde.png,3,Back,5,EDGE,T17
+Winde.png,3,Back,6,EDGE,T19
+Winde.png,3,Back,7,EDGE,T22
+Winde.png,3,Back,8,EDGE,T20
+Winde.png,4,Attack,3,EDGE,R4
+Winde.png,4,Attack,4,EDGE,L9
+Winde.png,4,Attack,5,EDGE,"L6,R26"
+Winde.png,4,Attack,6,EDGE,"L26,R42"
+Winde.png,4,Attack,7,EDGE,"L41,R11"
+Winde.png,4,Attack,8,EDGE,L10
+Winde.png,6,Die,3,EDGE,R8
+Winde.png,6,Die,4,EDGE,"L10,R11"
+Winde.png,6,Die,5,EDGE,"L14,R4"
+Winde.png,6,Die,6,EDGE,L6
+Winde.png,1,Idle,2,STRAY,25px fragment at the border
+Winde.png,1,Idle,3,STRAY,96px fragment at the border
+Winde.png,2,Walk,3,STRAY,9px fragment at the border
+Winde.png,2,Walk,4,STRAY,18px fragment at the border
+Winde.png,2,Walk,5,STRAY,28px fragment at the border
+Winde.png,2,Walk,6,STRAY,27px fragment at the border
+Winde.png,2,Walk,7,STRAY,39px fragment at the border
+Winde.png,2,Walk,8,STRAY,27px fragment at the border
+Winde.png,4,Attack,3,STRAY,4px fragment at the border
+Winde.png,4,Attack,6,STRAY,78px fragment at the border
+Winde.png,4,Attack,7,STRAY,307px fragment at the border
+Winde.png,4,Attack,8,STRAY,16px fragment at the border
+Winde.png,6,Die,3,STRAY,8px fragment at the border
+Winde.png,6,Die,4,STRAY,34px fragment at the border
+Winde.png,6,Die,5,STRAY,4px fragment at the border
+Winde.png,1,Idle,8,STATIC,Idle row wanders 7% of the cell horizontally
+Pobat.png,1,Idle,1,EDGE,R9
+Pobat.png,1,Idle,2,EDGE,L7
+Pobat.png,1,Idle,8,EDGE,R4
+Pobat.png,1,Idle,9,EDGE,L7
+Pobat.png,1,Idle,10,EDGE,L7
+Pobat.png,4,Attack,9,EDGE,B5
+Pobat.png,4,Attack,10,EDGE,B5
+Pobat.png,5,Hurt,1,EDGE,T3
+Pobat.png,5,Hurt,2,EDGE,T4
+Pobat.png,5,Hurt,8,EDGE,T5
+Pobat.png,5,Hurt,9,EDGE,T10
+Pobat.png,5,Hurt,10,EDGE,T10
+Pobat.png,6,Die,1,EDGE,T4
+Pobat.png,6,Die,2,EDGE,T4
+Pobat.png,1,Idle,2,STRAY,17px fragment at the border
+Pobat.png,1,Idle,8,STRAY,9px fragment at the border
+Pobat.png,4,Attack,1,STRAY,1px fragment at the border
+Pobat.png,4,Attack,8,STRAY,1px fragment at the border
+Pobat.png,4,Attack,9,STRAY,3px fragment at the border
+Pobat.png,4,Attack,10,STRAY,3px fragment at the border
+Pobat.png,5,Hurt,1,STRAY,39px fragment at the border
+Pobat.png,5,Hurt,2,STRAY,111px fragment at the border
+Pobat.png,1,Idle,2,STATIC,Idle row wanders 13% of the cell horizontally
+Pobat.png,3,Back,2,STATIC,Back row wanders 10% of the cell horizontally
+Pobat.png,4,Attack,5,JITTER,off the row's smooth path by x -2.3% y -5.7% of the cell
+Pobat.png,4,Attack,6,JITTER,off the row's smooth path by x +3.4% y +8.8% of the cell
+Pobat.png,4,Attack,7,JITTER,off the row's smooth path by x -3.2% y -3.9% of the cell
+Fongiga.png,6,Die,9,EDGE,L4
+Fongiga.png,2,Walk,3,JITTER,off the row's smooth path by x -0.1% y +3.9% of the cell
+Fongiga.png,2,Walk,4,JITTER,off the row's smooth path by x +0.1% y +4.3% of the cell
+Fongiga.png,2,Walk,5,JITTER,off the row's smooth path by x +0.1% y -3.5% of the cell
+Fongiga.png,3,Back,3,JITTER,off the row's smooth path by x +0.6% y +4.9% of the cell
+Fongiga.png,3,Back,4,JITTER,off the row's smooth path by x -0.7% y -5.5% of the cell
+Fongiga.png,3,Back,5,JITTER,off the row's smooth path by x +0.2% y -3.7% of the cell
+Fongiga.png,3,Back,6,JITTER,off the row's smooth path by x -0.1% y +4.3% of the cell
+Fongiga.png,3,Back,7,JITTER,off the row's smooth path by x +0.1% y +4.9% of the cell
+Fongiga.png,3,Back,8,JITTER,off the row's smooth path by x -0.1% y -5.7% of the cell
+Fongiga.png,3,Back,10,JITTER,off the row's smooth path by x +0.0% y +4.1% of the cell
+Fongiga.png,4,Attack,8,JITTER,off the row's smooth path by x +0.6% y +4.3% of the cell
+Fongiga.png,4,Attack,9,JITTER,off the row's smooth path by x -0.4% y -3.7% of the cell
+Fongiga.png,5,Hurt,2,JITTER,off the row's smooth path by x +0.7% y -5.7% of the cell
+Fongiga.png,5,Hurt,3,JITTER,off the row's smooth path by x +0.1% y +4.9% of the cell
+Fongiga.png,5,Hurt,4,JITTER,off the row's smooth path by x -0.7% y +4.3% of the cell
+Fongiga.png,5,Hurt,5,JITTER,off the row's smooth path by x +0.4% y -4.7% of the cell
+Fongiga.png,6,Die,8,JITTER,off the row's smooth path by x -0.4% y +3.7% of the cell
+Balando.png,1,Idle,4,EDGE,B31
+Balando.png,1,Idle,5,EDGE,B29
+Balando.png,1,Idle,6,EDGE,"R4,B21"
+Balando.png,1,Idle,7,EDGE,B17
+Balando.png,1,Idle,8,EDGE,B20
+Balando.png,2,Walk,1,EDGE,R11
+Balando.png,2,Walk,4,EDGE,T26
+Balando.png,2,Walk,5,EDGE,"T27,B17"
+Balando.png,2,Walk,6,EDGE,"R30,T15,B37"
+Balando.png,2,Walk,7,EDGE,"L30,T11"
+Balando.png,6,Die,3,EDGE,R3
+Balando.png,6,Die,4,EDGE,"L7,R7"
+Balando.png,6,Die,5,EDGE,"L12,R9"
+Balando.png,6,Die,6,EDGE,"L17,R27"
+Balando.png,6,Die,7,EDGE,"L24,R10"
+Balando.png,6,Die,8,EDGE,"L3,R6"
+Balando.png,2,Walk,1,STRAY,2px fragment at the border
+Balando.png,2,Walk,4,STRAY,92px fragment at the border
+Balando.png,2,Walk,5,STRAY,93px fragment at the border
+Balando.png,2,Walk,6,STRAY,10px fragment at the border
+Balando.png,2,Walk,7,STRAY,7px fragment at the border
+Balando.png,3,Back,6,STRAY,1px fragment at the border
+Balando.png,6,Die,3,STRAY,3px fragment at the border
+Balando.png,6,Die,4,STRAY,3px fragment at the border
+Balando.png,6,Die,5,STRAY,9px fragment at the border
+Balando.png,6,Die,6,STRAY,47px fragment at the border
+Balando.png,6,Die,7,STRAY,4px fragment at the border
+Balando.png,3,Back,4,STATIC,Back row wanders 8% of the cell horizontally
+Knisir.png,1,Idle,1,EDGE,"R19,B55"
+Knisir.png,1,Idle,2,EDGE,"L10,B12"
+Knisir.png,1,Idle,7,EDGE,B36
+Knisir.png,1,Idle,8,EDGE,B52
+Knisir.png,2,Walk,1,EDGE,T21
+Knisir.png,2,Walk,2,EDGE,T9
+Knisir.png,2,Walk,7,EDGE,T11
+Knisir.png,2,Walk,8,EDGE,T24
+Knisir.png,4,Attack,6,EDGE,R14
+Knisir.png,4,Attack,7,EDGE,B4
+Knisir.png,5,Hurt,5,EDGE,R3
+Knisir.png,6,Die,3,EDGE,R11
+Knisir.png,6,Die,4,EDGE,"L14,R5"
+Knisir.png,6,Die,5,EDGE,L7
+Knisir.png,6,Die,6,EDGE,L4
+Knisir.png,1,Idle,2,STRAY,10px fragment at the border
+Knisir.png,2,Walk,1,STRAY,16px fragment at the border
+Knisir.png,2,Walk,2,STRAY,9px fragment at the border
+Knisir.png,2,Walk,7,STRAY,16px fragment at the border
+Knisir.png,2,Walk,8,STRAY,24px fragment at the border
+Knisir.png,5,Hurt,5,STRAY,3px fragment at the border
+Knisir.png,5,Hurt,6,STRAY,1px fragment at the border
+Knisir.png,5,Hurt,7,STRAY,2px fragment at the border
+Knisir.png,6,Die,3,STRAY,19px fragment at the border
+Knisir.png,6,Die,4,STRAY,8px fragment at the border
+Knisir.png,5,Hurt,5,JITTER,off the row's smooth path by x +1.1% y -4.5% of the cell
+Muscham.png,1,Idle,1,EDGE,B4
+Muscham.png,1,Idle,2,EDGE,B4
+Muscham.png,1,Idle,3,EDGE,B4
+Muscham.png,1,Idle,4,EDGE,B5
+Muscham.png,1,Idle,5,EDGE,B3
+Muscham.png,1,Idle,6,EDGE,B5
+Muscham.png,1,Idle,7,EDGE,B4
+Muscham.png,1,Idle,8,EDGE,B5
+Muscham.png,2,Walk,1,EDGE,B7
+Muscham.png,2,Walk,2,EDGE,B9
+Muscham.png,2,Walk,3,EDGE,B8
+Muscham.png,2,Walk,4,EDGE,B14
+Muscham.png,2,Walk,5,EDGE,B12
+Muscham.png,2,Walk,6,EDGE,B13
+Muscham.png,2,Walk,7,EDGE,B6
+Muscham.png,2,Walk,8,EDGE,B10
+Muscham.png,3,Back,1,EDGE,T3
+Muscham.png,3,Back,2,EDGE,T5
+Muscham.png,3,Back,3,EDGE,T3
+Muscham.png,3,Back,4,EDGE,T6
+Muscham.png,3,Back,5,EDGE,T7
+Muscham.png,3,Back,6,EDGE,T8
+Muscham.png,3,Back,7,EDGE,T4
+Muscham.png,3,Back,8,EDGE,T6
+Muscham.png,4,Attack,3,EDGE,R13
+Muscham.png,4,Attack,4,EDGE,R8
+Muscham.png,5,Hurt,2,EDGE,R18
+Muscham.png,5,Hurt,3,EDGE,"L14,R13"
+Muscham.png,5,Hurt,4,EDGE,"L8,R45"
+Muscham.png,5,Hurt,5,EDGE,L37
+Muscham.png,3,Back,1,STRAY,3px fragment at the border
+Muscham.png,3,Back,2,STRAY,5px fragment at the border
+Muscham.png,3,Back,3,STRAY,3px fragment at the border
+Muscham.png,3,Back,4,STRAY,6px fragment at the border
+Muscham.png,3,Back,5,STRAY,7px fragment at the border
+Muscham.png,3,Back,6,STRAY,8px fragment at the border
+Muscham.png,3,Back,7,STRAY,4px fragment at the border
+Muscham.png,3,Back,8,STRAY,6px fragment at the border
+Muscham.png,5,Hurt,3,STRAY,22px fragment at the border
+Muscham.png,5,Hurt,4,STRAY,195px fragment at the border
+Muscham.png,5,Hurt,5,STRAY,192px fragment at the border
+Puwafisher.png,2,Walk,1,EDGE,R4
+Puwafisher.png,2,Walk,2,EDGE,"L6,R7"
+Puwafisher.png,2,Walk,3,EDGE,"L5,R5"
+Puwafisher.png,2,Walk,4,EDGE,"L9,R14"
+Puwafisher.png,2,Walk,5,EDGE,"L12,R21"
+Puwafisher.png,2,Walk,6,EDGE,"L25,R18"
+Puwafisher.png,2,Walk,7,EDGE,"L18,R15"
+Puwafisher.png,2,Walk,8,EDGE,L14
+Puwafisher.png,4,Attack,1,EDGE,B8
+Puwafisher.png,4,Attack,2,EDGE,B5
+Puwafisher.png,4,Attack,3,EDGE,R18
+Puwafisher.png,4,Attack,4,EDGE,"L23,R17"
+Puwafisher.png,4,Attack,5,EDGE,"L21,R37"
+Puwafisher.png,4,Attack,6,EDGE,"L36,R7"
+Puwafisher.png,5,Hurt,4,EDGE,L4
+Puwafisher.png,6,Die,1,EDGE,R3
+Puwafisher.png,6,Die,2,EDGE,"L5,R9"
+Puwafisher.png,6,Die,3,EDGE,"L9,R33"
+Puwafisher.png,6,Die,4,EDGE,"L37,R38"
+Puwafisher.png,6,Die,5,EDGE,"L40,R27"
+Puwafisher.png,6,Die,6,EDGE,"L30,R26"
+Puwafisher.png,6,Die,7,EDGE,"L29,R19"
+Puwafisher.png,6,Die,8,EDGE,L22
+Puwafisher.png,2,Walk,1,STRAY,4px fragment at the border
+Puwafisher.png,2,Walk,2,STRAY,46px fragment at the border
+Puwafisher.png,2,Walk,3,STRAY,94px fragment at the border
+Puwafisher.png,4,Attack,3,STRAY,54px fragment at the border
+Puwafisher.png,5,Hurt,3,STRAY,2px fragment at the border
+Puwafisher.png,6,Die,1,STRAY,4px fragment at the border
+Puwafisher.png,6,Die,2,STRAY,22px fragment at the border
+Puwafisher.png,6,Die,4,STRAY,234px fragment at the border
+Puwafisher.png,6,Die,5,STRAY,57px fragment at the border
+Puwafisher.png,6,Die,6,STRAY,61px fragment at the border
+Puwafisher.png,6,Die,7,STRAY,25px fragment at the border
+Gravlet.png,2,Walk,2,EDGE,T3
+Gravlet.png,2,Walk,3,EDGE,T5
+Gravlet.png,2,Walk,4,EDGE,T6
+Gravlet.png,2,Walk,6,EDGE,T6
+Gravlet.png,2,Walk,7,EDGE,T7
+Gravlet.png,2,Walk,8,EDGE,T7
+Gravlet.png,3,Back,6,EDGE,T3
+Gravlet.png,4,Attack,1,EDGE,T3
+Gravlet.png,4,Attack,2,EDGE,B12
+Gravlet.png,4,Attack,5,EDGE,R4
+Gravlet.png,6,Die,6,EDGE,R7
+Gravlet.png,6,Die,7,EDGE,L4
+Gravlet.png,2,Walk,2,STRAY,3px fragment at the border
+Gravlet.png,2,Walk,3,STRAY,3px fragment at the border
+Gravlet.png,2,Walk,4,STRAY,3px fragment at the border
+Gravlet.png,2,Walk,5,STRAY,1px fragment at the border
+Gravlet.png,2,Walk,6,STRAY,6px fragment at the border
+Gravlet.png,2,Walk,7,STRAY,7px fragment at the border
+Gravlet.png,2,Walk,8,STRAY,7px fragment at the border
+Gravlet.png,4,Attack,1,STRAY,3px fragment at the border
+Gravlet.png,4,Attack,2,STRAY,16px fragment at the border
+Gravlet.png,6,Die,7,STRAY,4px fragment at the border
+Starbird.png,1,Idle,1,EDGE,R6
+Starbird.png,1,Idle,2,EDGE,"L3,R3"
+Starbird.png,1,Idle,2,STRAY,3px fragment at the border
+Starbird.png,1,Idle,5,STATIC,Idle row wanders 8% of the cell horizontally
+Starbird.png,2,Walk,4,JITTER,off the row's smooth path by x +0.4% y -6.6% of the cell
+Starbird.png,2,Walk,5,JITTER,off the row's smooth path by x -2.5% y +3.5% of the cell
+Starbird.png,3,Back,5,STATIC,Back row wanders 10% of the cell horizontally
+Starbird.png,4,Attack,3,JITTER,off the row's smooth path by x +0.3% y +3.9% of the cell
+Starbird.png,4,Attack,4,JITTER,off the row's smooth path by x +0.1% y -4.1% of the cell
+Starbird.png,4,Attack,5,JITTER,off the row's smooth path by x +0.5% y -3.5% of the cell
+Starbird.png,4,Attack,6,JITTER,off the row's smooth path by x -1.3% y +3.7% of the cell
+Starbird.png,5,Hurt,1,JITTER,off the row's smooth path by x -0.6% y +5.1% of the cell
+Starbird.png,5,Hurt,2,JITTER,off the row's smooth path by x +0.8% y -10.0% of the cell
+Starbird.png,5,Hurt,3,JITTER,off the row's smooth path by x -1.5% y +5.1% of the cell
+Benzard.png,1,Idle,1,EDGE,R7
+Benzard.png,2,Walk,1,EDGE,R5
+Benzard.png,3,Back,1,EDGE,R26
+Benzard.png,3,Back,2,EDGE,"L19,R32"
+Benzard.png,3,Back,3,EDGE,"L30,R28"
+Benzard.png,3,Back,4,EDGE,"L27,R13"
+Benzard.png,3,Back,5,EDGE,"L12,R10"
+Benzard.png,3,Back,6,EDGE,"L9,R12"
+Benzard.png,3,Back,7,EDGE,L6
+Benzard.png,4,Attack,1,EDGE,R6
+Benzard.png,4,Attack,2,EDGE,L3
+Benzard.png,4,Attack,6,EDGE,R6
+Benzard.png,6,Die,5,EDGE,"L11,R6"
+Benzard.png,6,Die,6,EDGE,L8
+Benzard.png,3,Back,2,STRAY,91px fragment at the border
+Benzard.png,3,Back,3,STRAY,338px fragment at the border
+Benzard.png,3,Back,4,STRAY,178px fragment at the border
+Benzard.png,3,Back,5,STRAY,49px fragment at the border
+Benzard.png,3,Back,6,STRAY,31px fragment at the border
+Benzard.png,3,Back,7,STRAY,3px fragment at the border
+Benzard.png,4,Attack,2,STRAY,3px fragment at the border
+Benzard.png,6,Die,4,STRAY,2px fragment at the border
+Benzard.png,3,Back,8,STATIC,Back row wanders 9% of the cell horizontally
+Dustmole.png,1,Idle,1,EDGE,R10
+Dustmole.png,4,Attack,5,EDGE,R11
+Dustmole.png,4,Attack,6,EDGE,L5
+Dustmole.png,6,Die,1,EDGE,R9
+Dustmole.png,6,Die,2,EDGE,L4
+Dustmole.png,6,Die,3,EDGE,R10
+Dustmole.png,6,Die,4,EDGE,"L11,R6"
+Dustmole.png,6,Die,5,EDGE,L11
+Dustmole.png,6,Die,6,EDGE,L4
+Dustmole.png,6,Die,7,EDGE,L6
+Dustmole.png,6,Die,8,EDGE,L6
+Dustmole.png,1,Idle,1,STRAY,10px fragment at the border
+Dustmole.png,4,Attack,5,STRAY,4px fragment at the border
+Dustmole.png,4,Attack,6,STRAY,6px fragment at the border
+Dustmole.png,6,Die,1,STRAY,9px fragment at the border
+Dustmole.png,6,Die,2,STRAY,4px fragment at the border
+Dustmole.png,6,Die,3,STRAY,10px fragment at the border
+Dustmole.png,6,Die,4,STRAY,3px fragment at the border
+Dustmole.png,1,Idle,1,STATIC,Idle row wanders 11% of the cell horizontally
+Shetron.png,2,Walk,6,EDGE,"L3,R3"
+Shetron.png,2,Walk,7,EDGE,"L9,R9"
+Shetron.png,2,Walk,8,EDGE,L10
+Shetron.png,4,Attack,6,EDGE,"R28,B18"
+Shetron.png,4,Attack,7,EDGE,L19
+Shetron.png,5,Hurt,1,EDGE,R4
+Shetron.png,5,Hurt,6,EDGE,T18
+Shetron.png,2,Walk,5,STRAY,1px fragment at the border
+Shetron.png,2,Walk,6,STRAY,3px fragment at the border
+Shetron.png,2,Walk,7,STRAY,23px fragment at the border
+Shetron.png,4,Attack,7,STRAY,30px fragment at the border
+Shetron.png,5,Hurt,1,STRAY,98px fragment at the border
+Shetron.png,5,Hurt,6,STRAY,35px fragment at the border
+Shetron.png,1,Idle,1,STATIC,Idle row wanders 11% of the cell horizontally
+Shetron.png,3,Back,1,STATIC,Back row wanders 11% of the cell horizontally
+Feltgold.png,1,Idle,5,EDGE,R6
+Feltgold.png,1,Idle,6,EDGE,R7
+Feltgold.png,1,Idle,7,EDGE,R7
+Feltgold.png,1,Idle,8,EDGE,L5
+Feltgold.png,4,Attack,1,EDGE,R84
+Feltgold.png,4,Attack,2,EDGE,"L80,R52"
+Feltgold.png,4,Attack,3,EDGE,"L50,R44"
+Feltgold.png,4,Attack,4,EDGE,"L19,R37"
+Feltgold.png,4,Attack,5,EDGE,"L31,R43"
+Feltgold.png,4,Attack,6,EDGE,L36
+Feltgold.png,5,Hurt,4,EDGE,R16
+Feltgold.png,5,Hurt,5,EDGE,"L13,R11"
+Feltgold.png,5,Hurt,6,EDGE,L9
+Feltgold.png,6,Die,7,EDGE,R6
+Feltgold.png,6,Die,8,EDGE,L3
+Feltgold.png,1,Idle,8,STRAY,5px fragment at the border
+Feltgold.png,4,Attack,3,STRAY,271px fragment at the border
+Feltgold.png,4,Attack,4,STRAY,44px fragment at the border
+Feltgold.png,4,Attack,5,STRAY,67px fragment at the border
+Feltgold.png,4,Attack,6,STRAY,99px fragment at the border
+Feltgold.png,5,Hurt,5,STRAY,70px fragment at the border
+Feltgold.png,5,Hurt,6,STRAY,22px fragment at the border
+Feltgold.png,6,Die,8,STRAY,5px fragment at the border
+Freejin.png,2,Walk,2,EDGE,B14
+Freejin.png,2,Walk,3,EDGE,B14
+Freejin.png,2,Walk,4,EDGE,B11
+Freejin.png,2,Walk,5,EDGE,B9
+Freejin.png,2,Walk,6,EDGE,R15
+Freejin.png,2,Walk,7,EDGE,"L10,R20"
+Freejin.png,2,Walk,8,EDGE,L15
+Freejin.png,3,Back,1,EDGE,T7
+Freejin.png,3,Back,2,EDGE,T17
+Freejin.png,3,Back,3,EDGE,T19
+Freejin.png,3,Back,4,EDGE,T15
+Freejin.png,3,Back,5,EDGE,T15
+Freejin.png,4,Attack,5,EDGE,R16
+Freejin.png,4,Attack,6,EDGE,"L3,R44"
+Freejin.png,4,Attack,7,EDGE,L44
+Freejin.png,6,Die,7,EDGE,R3
+Freejin.png,2,Walk,2,STRAY,23px fragment at the border
+Freejin.png,2,Walk,3,STRAY,23px fragment at the border
+Freejin.png,2,Walk,4,STRAY,16px fragment at the border
+Freejin.png,2,Walk,5,STRAY,9px fragment at the border
+Freejin.png,2,Walk,7,STRAY,10px fragment at the border
+Freejin.png,2,Walk,8,STRAY,15px fragment at the border
+Freejin.png,4,Attack,6,STRAY,3px fragment at the border
+Freejin.png,4,Attack,7,STRAY,370px fragment at the border
+TumbSte.png,2,Walk,5,EDGE,R6
+TumbSte.png,2,Walk,6,EDGE,"L9,R27"
+TumbSte.png,2,Walk,7,EDGE,"L27,R26"
+TumbSte.png,2,Walk,8,EDGE,L26
+TumbSte.png,4,Attack,7,EDGE,R31
+TumbSte.png,4,Attack,8,EDGE,L28
+TumbSte.png,6,Die,4,EDGE,R13
+TumbSte.png,6,Die,5,EDGE,"L12,R20"
+TumbSte.png,6,Die,6,EDGE,"L18,R18"
+TumbSte.png,6,Die,7,EDGE,L17
+TumbSte.png,2,Walk,5,STRAY,6px fragment at the border
+TumbSte.png,2,Walk,6,STRAY,162px fragment at the border
+TumbSte.png,2,Walk,7,STRAY,117px fragment at the border
+TumbSte.png,4,Attack,8,STRAY,293px fragment at the border
+TumbSte.png,6,Die,4,STRAY,265px fragment at the border
+TumbSte.png,6,Die,5,STRAY,394px fragment at the border
+TumbSte.png,6,Die,6,STRAY,231px fragment at the border
+Vilabi.png,2,Walk,4,EDGE,R3
+Vilabi.png,2,Walk,5,EDGE,"L3,R4"
+Vilabi.png,2,Walk,6,EDGE,"L4,R4"
+Vilabi.png,2,Walk,7,EDGE,"L5,R7"
+Vilabi.png,2,Walk,8,EDGE,L8
+Vilabi.png,4,Attack,5,EDGE,R17
+Vilabi.png,4,Attack,6,EDGE,"L10,R10,T5"
+Vilabi.png,4,Attack,8,EDGE,T3
+Vilabi.png,2,Walk,4,STRAY,7px fragment at the border
+Vilabi.png,2,Walk,5,STRAY,6px fragment at the border
+Vilabi.png,2,Walk,6,STRAY,10px fragment at the border
+Vilabi.png,2,Walk,7,STRAY,24px fragment at the border
+Vilabi.png,4,Attack,3,STRAY,1px fragment at the border
+Vilabi.png,4,Attack,6,STRAY,5px fragment at the border
+Vilabi.png,4,Attack,8,STRAY,3px fragment at the border
+Hoaboo.png,1,Idle,1,EDGE,R39
+Hoaboo.png,1,Idle,2,EDGE,"L35,R31"
+Hoaboo.png,1,Idle,3,EDGE,L26
+Hoaboo.png,6,Die,6,EDGE,R15
+Hoaboo.png,6,Die,7,EDGE,L12
+Hoaboo.png,1,Idle,2,STRAY,16px fragment at the border
+Hoaboo.png,1,Idle,3,STRAY,88px fragment at the border
+Hoaboo.png,6,Die,7,STRAY,30px fragment at the border
+Hoaboo.png,1,Idle,2,STATIC,Idle row wanders 14% of the cell horizontally
+Hoaboo.png,3,Back,1,STATIC,Back row wanders 7% of the cell horizontally
+Hoaboo.png,6,Die,7,JITTER,off the row's smooth path by x -1.2% y +8.4% of the cell
+Hoaboo.png,6,Die,8,JITTER,off the row's smooth path by x +0.6% y -8.2% of the cell
+Wapupet.png,4,Attack,5,EDGE,R6
+Wapupet.png,4,Attack,6,EDGE,L9
+Wapupet.png,6,Die,4,EDGE,"L5,R22"
+Wapupet.png,6,Die,5,EDGE,"L22,R31"
+Wapupet.png,6,Die,6,EDGE,"L34,R24"
+Wapupet.png,6,Die,7,EDGE,"L26,R25"
+Wapupet.png,6,Die,8,EDGE,L27
+Wapupet.png,4,Attack,5,STRAY,8px fragment at the border
+Wapupet.png,6,Die,4,STRAY,79px fragment at the border
+Wapupet.png,6,Die,5,STRAY,29px fragment at the border
+Wapupet.png,6,Die,6,STRAY,40px fragment at the border
+Wapupet.png,6,Die,7,STRAY,75px fragment at the border
+Wapupet.png,1,Idle,8,STATIC,Idle row wanders 9% of the cell horizontally
+Mitomaze.png,1,Idle,1,EDGE,L4
+Mitomaze.png,1,Idle,3,EDGE,R9
+Mitomaze.png,1,Idle,4,EDGE,R9
+Mitomaze.png,1,Idle,5,EDGE,R5
+Mitomaze.png,1,Idle,6,EDGE,R9
+Mitomaze.png,3,Back,1,EDGE,R30
+Mitomaze.png,3,Back,2,EDGE,"L28,R32"
+Mitomaze.png,3,Back,3,EDGE,"L31,R30"
+Mitomaze.png,3,Back,4,EDGE,"L27,R19"
+Mitomaze.png,3,Back,5,EDGE,L7
+Mitomaze.png,4,Attack,6,EDGE,R4
+Mitomaze.png,3,Back,2,STRAY,41px fragment at the border
+Mitomaze.png,3,Back,3,STRAY,61px fragment at the border
+Mitomaze.png,3,Back,4,STRAY,32px fragment at the border
+Mitomaze.png,3,Back,5,STRAY,8px fragment at the border
+Mitomaze.png,3,Back,8,STATIC,Back row wanders 15% of the cell horizontally
+Spookle.png,1,Idle,1,EDGE,R14
+Spookle.png,1,Idle,2,EDGE,"L12,R12"
+Spookle.png,1,Idle,3,EDGE,L9
+Spookle.png,3,Back,1,EDGE,R5
+Spookle.png,3,Back,2,EDGE,R8
+Spookle.png,3,Back,3,EDGE,L3
+Spookle.png,1,Idle,2,STRAY,28px fragment at the border
+Spookle.png,1,Idle,3,STRAY,11px fragment at the border
+Spookle.png,3,Back,3,STRAY,3px fragment at the border
+Spookle.png,1,Idle,8,STATIC,Idle row wanders 10% of the cell horizontally
+Spookle.png,4,Attack,4,JITTER,off the row's smooth path by x -0.3% y -5.5% of the cell
+Spookle.png,6,Die,5,JITTER,off the row's smooth path by x +0.6% y -5.1% of the cell
+Clamper.png,2,Walk,4,EDGE,R13
+Clamper.png,2,Walk,5,EDGE,"L6,R14"
+Clamper.png,2,Walk,6,EDGE,"L6,R11"
+Clamper.png,4,Attack,3,EDGE,R9
+Clamper.png,4,Attack,4,EDGE,L15
+Clamper.png,5,Hurt,5,EDGE,R19
+Clamper.png,5,Hurt,6,EDGE,"L22,R18"
+Clamper.png,5,Hurt,7,EDGE,L21
+Clamper.png,6,Die,6,EDGE,L6
+Clamper.png,2,Walk,5,STRAY,10px fragment at the border
+Clamper.png,2,Walk,6,STRAY,9px fragment at the border
+Clamper.png,4,Attack,3,STRAY,9px fragment at the border
+Clamper.png,5,Hurt,5,STRAY,41px fragment at the border
+Clamper.png,5,Hurt,6,STRAY,35px fragment at the border
+Elfan.png,4,Attack,3,EDGE,R21
+Elfan.png,4,Attack,4,EDGE,"L16,R29"
+Elfan.png,4,Attack,5,EDGE,"L23,R60"
+Elfan.png,4,Attack,6,EDGE,"L56,R48"
+Elfan.png,4,Attack,7,EDGE,L48
+Elfan.png,5,Hurt,2,EDGE,R6
+Elfan.png,5,Hurt,3,EDGE,L5
+Elfan.png,6,Die,4,EDGE,R8
+Elfan.png,6,Die,5,EDGE,L8
+Elfan.png,4,Attack,5,STRAY,27px fragment at the border
+Elfan.png,4,Attack,7,STRAY,327px fragment at the border
+Elfan.png,5,Hurt,3,STRAY,5px fragment at the border
+Elfan.png,6,Die,4,STRAY,45px fragment at the border
+Elfan.png,6,Die,5,STRAY,27px fragment at the border
+Shoguchino.png,4,Attack,3,EDGE,R14
+Shoguchino.png,4,Attack,4,EDGE,"L14,R9"
+Shoguchino.png,4,Attack,5,EDGE,L12
+Shoguchino.png,4,Attack,6,EDGE,R9
+Shoguchino.png,6,Die,3,EDGE,R14
+Shoguchino.png,6,Die,4,EDGE,"L16,R13"
+Shoguchino.png,6,Die,5,EDGE,"L13,R8"
+Shoguchino.png,6,Die,6,EDGE,L14
+Shoguchino.png,4,Attack,3,STRAY,6px fragment at the border
+Shoguchino.png,4,Attack,4,STRAY,55px fragment at the border
+Shoguchino.png,6,Die,3,STRAY,19px fragment at the border
+Shoguchino.png,6,Die,4,STRAY,62px fragment at the border
+Shoguchino.png,6,Die,5,STRAY,8px fragment at the border
+Tomboyar.png,2,Walk,1,EDGE,T3
+Tomboyar.png,2,Walk,3,EDGE,L5
+Tomboyar.png,2,Walk,4,EDGE,R14
+Tomboyar.png,2,Walk,5,EDGE,"L15,R11"
+Tomboyar.png,2,Walk,6,EDGE,"L12,R11"
+Tomboyar.png,2,Walk,7,EDGE,L12
+Tomboyar.png,4,Attack,5,EDGE,L3
+Tomboyar.png,4,Attack,6,EDGE,"L9,R11"
+Tomboyar.png,4,Attack,7,EDGE,L9
+Tomboyar.png,5,Hurt,1,EDGE,T3
+Tomboyar.png,1,Idle,1,STRAY,2px fragment at the border
+Tomboyar.png,2,Walk,4,STRAY,103px fragment at the border
+Tomboyar.png,2,Walk,5,STRAY,110px fragment at the border
+Tomboyar.png,2,Walk,6,STRAY,53px fragment at the border
+Tomboyar.png,4,Attack,7,STRAY,9px fragment at the border
+Sodibula.png,2,Walk,5,EDGE,R6
+Sodibula.png,2,Walk,6,EDGE,"L5,R5"
+Sodibula.png,2,Walk,7,EDGE,L3
+Sodibula.png,4,Attack,5,EDGE,R5
+Sodibula.png,4,Attack,6,EDGE,R25
+Sodibula.png,4,Attack,7,EDGE,L23
+Sodibula.png,2,Walk,6,STRAY,10px fragment at the border
+Sodibula.png,2,Walk,7,STRAY,3px fragment at the border
+Sodibula.png,2,Walk,8,STRAY,1px fragment at the border
+Sodibula.png,4,Attack,7,STRAY,64px fragment at the border
+Starboo.png,1,Idle,6,EDGE,R12
+Starboo.png,4,Attack,5,EDGE,R17
+Starboo.png,4,Attack,6,EDGE,L8
+Starboo.png,5,Hurt,2,EDGE,R6
+Starboo.png,5,Hurt,3,EDGE,L4
+Starboo.png,3,Back,7,STRAY,1px fragment at the border
+Starboo.png,5,Hurt,2,STRAY,139px fragment at the border
+Starboo.png,5,Hurt,3,STRAY,5px fragment at the border
+Starboo.png,4,Attack,6,JITTER,off the row's smooth path by x +0.2% y +3.9% of the cell
+Starboo.png,6,Die,7,JITTER,off the row's smooth path by x +1.1% y +11.3% of the cell
+Starboo.png,6,Die,8,JITTER,off the row's smooth path by x -0.7% y -11.3% of the cell
+Sufomi.png,2,Walk,6,EDGE,L7
+Sufomi.png,3,Back,6,EDGE,B30
+Sufomi.png,4,Attack,6,EDGE,"R3,T37"
+Sufomi.png,2,Walk,6,STRAY,116px fragment at the border
+Sufomi.png,1,Idle,4,STATIC,Idle row wanders 9% of the cell horizontally
+Sufomi.png,3,Back,6,JITTER,off the row's smooth path by x +1.9% y +3.5% of the cell
+Sufomi.png,3,Back,6,STATIC,Back row wanders 10% of the cell horizontally
+Sufomi.png,4,Attack,7,JITTER,off the row's smooth path by x -1.6% y +3.5% of the cell
+Sufomi.png,4,Attack,8,JITTER,off the row's smooth path by x +0.4% y -3.7% of the cell
+Wyveshock.png,1,Idle,3,EDGE,R15
+Wyveshock.png,4,Attack,3,EDGE,R3
+Wyveshock.png,4,Attack,4,EDGE,"L4,R3"
+Wyveshock.png,4,Attack,5,EDGE,L4
+Wyveshock.png,5,Hurt,2,EDGE,L3
+Wyveshock.png,2,Walk,5,STRAY,3px fragment at the border
+Wyveshock.png,4,Attack,2,STRAY,1px fragment at the border
+Wyveshock.png,4,Attack,3,STRAY,9px fragment at the border
+Wyveshock.png,4,Attack,4,STRAY,7px fragment at the border
+Wyveshock.png,4,Attack,5,STRAY,1px fragment at the border
+Wyveshock.png,5,Hurt,1,STRAY,2px fragment at the border
+Canolafly.png,4,Attack,2,EDGE,R5
+Canolafly.png,4,Attack,3,EDGE,"L6,R6"
+Canolafly.png,4,Attack,4,EDGE,"L7,R6"
+Canolafly.png,4,Attack,5,EDGE,L6
+Canolafly.png,4,Attack,6,EDGE,R10
+Canolafly.png,4,Attack,7,EDGE,R34
+Canolafly.png,4,Attack,8,EDGE,L33
+Canolafly.png,6,Die,5,EDGE,L5
+Canolafly.png,4,Attack,2,STRAY,8px fragment at the border
+Canolafly.png,4,Attack,3,STRAY,43px fragment at the border
+Canolafly.png,4,Attack,4,STRAY,20px fragment at the border
+Canolafly.png,4,Attack,8,STRAY,27px fragment at the border
+Generti.png,2,Walk,1,EDGE,R11
+Generti.png,2,Walk,2,EDGE,"L9,R8"
+Generti.png,2,Walk,3,EDGE,"L7,R7"
+Generti.png,2,Walk,4,EDGE,"L6,R6"
+Generti.png,2,Walk,5,EDGE,"L5,R5"
+Generti.png,2,Walk,6,EDGE,L4
+Generti.png,4,Attack,4,EDGE,R20
+Generti.png,4,Attack,5,EDGE,L7
+Generti.png,4,Attack,7,EDGE,R3
+Generti.png,6,Die,4,EDGE,"L6,R8"
+Generti.png,6,Die,5,EDGE,L14
+Generti.png,6,Die,6,EDGE,"L10,R6"
+Generti.png,6,Die,7,EDGE,"L7,R3"
+Generti.png,2,Walk,3,STRAY,30px fragment at the border
+Generti.png,2,Walk,4,STRAY,22px fragment at the border
+Generti.png,2,Walk,5,STRAY,16px fragment at the border
+Generti.png,2,Walk,6,STRAY,9px fragment at the border
+Herquin.png,1,Idle,1,EDGE,R10
+Herquin.png,4,Attack,5,EDGE,R11
+Herquin.png,4,Attack,6,EDGE,L7
+Herquin.png,5,Hurt,2,EDGE,R20
+Herquin.png,5,Hurt,3,EDGE,"L17,R13"
+Herquin.png,5,Hurt,4,EDGE,L9
+Herquin.png,5,Hurt,6,EDGE,"L6,R8"
+Herquin.png,5,Hurt,7,EDGE,L3
+Herquin.png,6,Die,1,EDGE,R9
+Herquin.png,6,Die,6,EDGE,L8
+Herquin.png,6,Die,7,EDGE,L7
+Herquin.png,6,Die,8,EDGE,L5
+Herquin.png,4,Attack,6,STRAY,7px fragment at the border
+Herquin.png,5,Hurt,3,STRAY,41px fragment at the border
+Herquin.png,5,Hurt,4,STRAY,9px fragment at the border
+Herquin.png,5,Hurt,7,STRAY,7px fragment at the border
+Paospy.png,1,Idle,6,EDGE,R3
+Paospy.png,2,Walk,3,EDGE,R14
+Paospy.png,2,Walk,4,EDGE,R8
+Paospy.png,2,Walk,5,EDGE,R13
+Paospy.png,2,Walk,6,EDGE,R34
+Paospy.png,2,Walk,7,EDGE,"L28,R17"
+Paospy.png,3,Back,3,EDGE,T4
+Paospy.png,4,Attack,4,EDGE,R4
+Paospy.png,4,Attack,6,EDGE,R20
+Paospy.png,4,Attack,7,EDGE,L18
+Paospy.png,1,Idle,6,STRAY,95px fragment at the border
+Paospy.png,2,Walk,7,STRAY,7px fragment at the border
+Paospy.png,2,Walk,8,STRAY,2px fragment at the border
+Paospy.png,4,Attack,7,STRAY,50px fragment at the border
+Plus.png,4,Attack,6,EDGE,R23
+Plus.png,4,Attack,7,EDGE,L17
+Plus.png,4,Attack,7,STRAY,17px fragment at the border
+Plus.png,2,Walk,2,JITTER,off the row's smooth path by x -0.1% y +5.1% of the cell
+Plus.png,2,Walk,3,JITTER,off the row's smooth path by x +0.9% y -7.2% of the cell
+Plus.png,2,Walk,4,JITTER,off the row's smooth path by x -0.9% y +3.9% of the cell
+Plus.png,5,Hurt,3,JITTER,off the row's smooth path by x -2.4% y -6.4% of the cell
+Plus.png,5,Hurt,4,JITTER,off the row's smooth path by x +3.1% y +6.4% of the cell
+Plus.png,5,Hurt,5,JITTER,off the row's smooth path by x -2.2% y -6.1% of the cell
+Sirbug.png,1,Idle,1,EDGE,R22
+Sirbug.png,4,Attack,5,EDGE,R36
+Sirbug.png,4,Attack,6,EDGE,"L35,R29"
+Sirbug.png,4,Attack,7,EDGE,L28
+Sirbug.png,5,Hurt,3,EDGE,R4
+Sirbug.png,6,Die,4,EDGE,R5
+Sirbug.png,6,Die,5,EDGE,R3
+Sirbug.png,6,Die,6,EDGE,R16
+Sirbug.png,6,Die,7,EDGE,"L12,R9"
+Sirbug.png,6,Die,8,EDGE,L7
+Sirbug.png,4,Attack,6,STRAY,153px fragment at the border
+Sirbug.png,4,Attack,7,STRAY,137px fragment at the border
+Sirbug.png,5,Hurt,3,STRAY,89px fragment at the border
+Sirbug.png,5,Hurt,4,STRAY,57px fragment at the border
+Audee.png,4,Attack,5,EDGE,R30
+Audee.png,4,Attack,6,EDGE,"L30,R17"
+Audee.png,4,Attack,7,EDGE,L10
+Audee.png,6,Die,5,EDGE,R4
+Audee.png,6,Die,6,EDGE,"L4,R4"
+Audee.png,6,Die,7,EDGE,"L5,R12"
+Audee.png,6,Die,8,EDGE,L13
+Audee.png,4,Attack,7,STRAY,10px fragment at the border
+Audee.png,6,Die,5,STRAY,5px fragment at the border
+Audee.png,6,Die,6,STRAY,7px fragment at the border
+Audee.png,6,Die,7,STRAY,22px fragment at the border
+Hegrou.png,4,Attack,3,EDGE,L3
+Hegrou.png,4,Attack,4,EDGE,L3
+Hegrou.png,4,Attack,5,EDGE,L4
+Hegrou.png,6,Die,3,EDGE,R7
+Hegrou.png,6,Die,4,EDGE,"L8,R3"
+Hegrou.png,6,Die,5,EDGE,L4
+Hegrou.png,6,Die,6,EDGE,L3
+Hegrou.png,4,Attack,2,STRAY,1px fragment at the border
+Hegrou.png,4,Attack,3,STRAY,1px fragment at the border
+Hegrou.png,6,Die,3,STRAY,12px fragment at the border
+Hegrou.png,6,Die,4,STRAY,3px fragment at the border
+Starwing.png,4,Attack,4,EDGE,R12
+Starwing.png,4,Attack,6,EDGE,R16
+Starwing.png,4,Attack,7,EDGE,L11
+Starwing.png,6,Die,3,EDGE,R4
+Starwing.png,6,Die,4,EDGE,L5
+Starwing.png,6,Die,5,EDGE,L3
+Starwing.png,6,Die,7,EDGE,L15
+Starwing.png,4,Attack,5,STRAY,1px fragment at the border
+Starwing.png,4,Attack,7,STRAY,11px fragment at the border
+Starwing.png,6,Die,3,STRAY,12px fragment at the border
+Starwing.png,6,Die,4,STRAY,1px fragment at the border
+Tede.png,4,Attack,1,EDGE,B8
+Tede.png,4,Attack,4,EDGE,"L6,R6"
+Tede.png,4,Attack,5,EDGE,L9
+Tede.png,4,Attack,8,EDGE,B6
+Tede.png,5,Hurt,4,EDGE,L8
+Tede.png,4,Attack,4,STRAY,6px fragment at the border
+Tede.png,4,Attack,5,STRAY,108px fragment at the border
+Tede.png,4,Attack,6,STRAY,154px fragment at the border
+Tede.png,5,Hurt,4,STRAY,55px fragment at the border
+Tede.png,5,Hurt,4,JITTER,off the row's smooth path by x -0.5% y -5.7% of the cell
+Rookun.png,4,Attack,3,EDGE,R13
+Rookun.png,4,Attack,4,EDGE,L19
+Rookun.png,5,Hurt,3,EDGE,"L3,R16"
+Rookun.png,5,Hurt,4,EDGE,L15
+Rookun.png,6,Die,5,EDGE,L8
+Rookun.png,4,Attack,3,STRAY,13px fragment at the border
+Rookun.png,5,Hurt,3,STRAY,202px fragment at the border
+Rookun.png,5,Hurt,4,STRAY,72px fragment at the border
+Samuchino.png,4,Attack,1,EDGE,B14
+Samuchino.png,4,Attack,2,EDGE,B6
+Samuchino.png,4,Attack,3,EDGE,B5
+Samuchino.png,4,Attack,4,EDGE,B5
+Samuchino.png,4,Attack,5,EDGE,B12
+Samuchino.png,4,Attack,6,EDGE,"R3,B6"
+Samuchino.png,4,Attack,7,EDGE,"L5,B8"
+Samuchino.png,4,Attack,8,EDGE,B7
+Samuchino.png,6,Die,5,EDGE,R9
+Samuchino.png,4,Attack,6,STRAY,3px fragment at the border
+Samuchino.png,4,Attack,7,STRAY,4px fragment at the border
+Samuchino.png,6,Die,5,STRAY,16px fragment at the border
+Trin.png,1,Idle,1,EDGE,R11
+Trin.png,1,Idle,7,EDGE,R8
+Trin.png,1,Idle,8,EDGE,R7
+Trin.png,2,Walk,7,EDGE,R12
+Trin.png,4,Attack,2,EDGE,R6
+Trin.png,4,Attack,3,EDGE,L12
+Trin.png,4,Attack,5,EDGE,R15
+Trin.png,4,Attack,6,EDGE,"L3,R58"
+Trin.png,4,Attack,7,EDGE,L54
+Trin.png,4,Attack,2,STRAY,6px fragment at the border
+Trin.png,4,Attack,6,STRAY,69px fragment at the border
+Trin.png,4,Attack,7,STRAY,7px fragment at the border
+Wawibu.png,1,Idle,1,EDGE,R9
+Wawibu.png,1,Idle,2,EDGE,R19
+Wawibu.png,1,Idle,3,EDGE,L16
+Wawibu.png,2,Walk,6,EDGE,R22
+Wawibu.png,2,Walk,7,EDGE,"L11,R10"
+Wawibu.png,4,Attack,7,EDGE,R6
+Wawibu.png,4,Attack,8,EDGE,L3
+Wawibu.png,6,Die,6,EDGE,R7
+Wawibu.png,6,Die,7,EDGE,"L4,R9"
+Wawibu.png,6,Die,8,EDGE,L4
+Wawibu.png,2,Walk,7,STRAY,11px fragment at the border
+Wawibu.png,4,Attack,8,STRAY,4px fragment at the border
+Wawibu.png,6,Die,8,STRAY,2px fragment at the border
+Diviwo.png,2,Walk,4,EDGE,R8
+Diviwo.png,2,Walk,5,EDGE,"L8,R7"
+Diviwo.png,2,Walk,6,EDGE,L7
+Diviwo.png,2,Walk,4,STRAY,81px fragment at the border
+Diviwo.png,2,Walk,5,STRAY,102px fragment at the border
+Diviwo.png,5,Hurt,1,JITTER,off the row's smooth path by x -0.5% y +5.7% of the cell
+Diviwo.png,5,Hurt,2,JITTER,off the row's smooth path by x +1.2% y -11.3% of the cell
+Diviwo.png,5,Hurt,3,JITTER,off the row's smooth path by x -0.4% y +5.7% of the cell
+Drillmon.png,4,Attack,6,EDGE,R5
+Drillmon.png,5,Hurt,1,EDGE,R6
+Drillmon.png,5,Hurt,2,EDGE,"L4,R17"
+Drillmon.png,5,Hurt,3,EDGE,L21
+Drillmon.png,5,Hurt,4,EDGE,L12
+Drillmon.png,6,Die,7,EDGE,R6
+Drillmon.png,6,Die,8,EDGE,L3
+Drillmon.png,5,Hurt,2,STRAY,3px fragment at the border
+Drillmon.png,6,Die,8,STRAY,3px fragment at the border
+Drillmon.png,2,Walk,5,JITTER,off the row's smooth path by x +1.0% y -4.3% of the cell
+Herasir.png,4,Attack,4,EDGE,L7
+Herasir.png,4,Attack,5,EDGE,"L3,R24"
+Herasir.png,4,Attack,6,EDGE,L20
+Herasir.png,6,Die,7,EDGE,L4
+Herasir.png,6,Die,8,EDGE,L3
+Herasir.png,4,Attack,6,STRAY,47px fragment at the border
+Herasir.png,6,Die,6,STRAY,1px fragment at the border
+Herasir.png,6,Die,7,STRAY,1px fragment at the border
+Herasir.png,2,Walk,4,JITTER,off the row's smooth path by x +0.2% y -3.5% of the cell
+Matre.png,6,Die,4,EDGE,R3
+Matre.png,6,Die,5,EDGE,L4
+Matre.png,6,Die,6,EDGE,R3
+Matre.png,6,Die,7,EDGE,"L3,R5"
+Matre.png,6,Die,8,EDGE,L5
+Matre.png,6,Die,4,STRAY,11px fragment at the border
+Matre.png,6,Die,5,STRAY,2px fragment at the border
+Matre.png,6,Die,6,STRAY,9px fragment at the border
+Matre.png,6,Die,7,STRAY,35px fragment at the border
+Miti.png,6,Die,4,EDGE,R14
+Miti.png,6,Die,5,EDGE,"L14,R13"
+Miti.png,6,Die,6,EDGE,"L13,R12"
+Miti.png,6,Die,7,EDGE,"L12,R13"
+Miti.png,6,Die,8,EDGE,L13
+Miti.png,6,Die,4,STRAY,64px fragment at the border
+Miti.png,6,Die,5,STRAY,120px fragment at the border
+Miti.png,6,Die,6,STRAY,92px fragment at the border
+Miti.png,6,Die,7,STRAY,64px fragment at the border
+Multima.png,2,Walk,5,EDGE,"L12,R14"
+Multima.png,2,Walk,6,EDGE,L15
+Multima.png,4,Attack,3,EDGE,R16
+Multima.png,4,Attack,4,EDGE,L17
+Multima.png,4,Attack,5,EDGE,T16
+Multima.png,2,Walk,4,STRAY,389px fragment at the border
+Multima.png,2,Walk,5,STRAY,33px fragment at the border
+Multima.png,2,Walk,6,STRAY,308px fragment at the border
+Multima.png,4,Attack,3,STRAY,39px fragment at the border
+Solvi.png,1,Idle,1,EDGE,B11
+Solvi.png,1,Idle,2,EDGE,B12
+Solvi.png,1,Idle,3,EDGE,B10
+Solvi.png,1,Idle,4,EDGE,B9
+Solvi.png,1,Idle,5,EDGE,B10
+Solvi.png,1,Idle,6,EDGE,B12
+Solvi.png,1,Idle,7,EDGE,B11
+Solvi.png,1,Idle,8,EDGE,B8
+Solvi.png,3,Back,1,EDGE,B12
+Solvi.png,3,Back,2,EDGE,B10
+Solvi.png,3,Back,3,EDGE,B11
+Solvi.png,3,Back,4,EDGE,B11
+Solvi.png,3,Back,5,EDGE,B10
+Solvi.png,3,Back,6,EDGE,B9
+Solvi.png,4,Attack,5,EDGE,R31
+Solvi.png,4,Attack,6,EDGE,"L26,R13"
+Solvi.png,4,Attack,7,EDGE,R9
+Gadgetoto.png,2,Walk,3,EDGE,R5
+Gadgetoto.png,2,Walk,4,EDGE,L7
+Gadgetoto.png,4,Attack,6,EDGE,R16
+Gadgetoto.png,4,Attack,7,EDGE,L13
+Gadgetoto.png,6,Die,7,EDGE,R7
+Gadgetoto.png,6,Die,8,EDGE,L14
+Gadgetoto.png,2,Walk,3,STRAY,5px fragment at the border
+Gadgetoto.png,4,Attack,7,STRAY,20px fragment at the border
+Gadgetoto.png,6,Die,7,STRAY,7px fragment at the border
+Minitus.png,4,Attack,5,EDGE,R11
+Minitus.png,4,Attack,6,EDGE,"L11,R6"
+Minitus.png,4,Attack,7,EDGE,R27
+Minitus.png,4,Attack,8,EDGE,L19
+Minitus.png,4,Attack,5,STRAY,30px fragment at the border
+Minitus.png,4,Attack,6,STRAY,64px fragment at the border
+Minitus.png,4,Attack,8,STRAY,78px fragment at the border
+Minitus.png,5,Hurt,2,STRAY,59px fragment at the border
+Giner.png,4,Attack,4,EDGE,R11
+Giner.png,4,Attack,5,EDGE,R38
+Giner.png,4,Attack,6,EDGE,"L35,R38"
+Giner.png,4,Attack,7,EDGE,"L36,R8"
+Giner.png,6,Die,5,EDGE,R16
+Giner.png,6,Die,6,EDGE,"L13,R18"
+Giner.png,6,Die,7,EDGE,L15
+Giner.png,6,Die,6,STRAY,20px fragment at the border
+Giner.png,6,Die,7,STRAY,32px fragment at the border
+Shoemo.png,2,Walk,6,EDGE,L4
+Shoemo.png,2,Walk,7,EDGE,L6
+Shoemo.png,6,Die,5,EDGE,"L6,R3"
+Shoemo.png,6,Die,6,EDGE,"L4,R6"
+Shoemo.png,6,Die,7,EDGE,L8
+Shoemo.png,2,Walk,6,STRAY,394px fragment at the border
+Shoemo.png,6,Die,5,STRAY,3px fragment at the border
+Shoemo.png,6,Die,6,STRAY,9px fragment at the border
+Spreeng.png,4,Attack,4,EDGE,R18
+Spreeng.png,4,Attack,5,EDGE,"L10,R33"
+Spreeng.png,4,Attack,6,EDGE,"L31,R52"
+Spreeng.png,4,Attack,7,EDGE,"L52,R19"
+Spreeng.png,4,Attack,8,EDGE,L16
+Spreeng.png,4,Attack,5,STRAY,26px fragment at the border
+Spreeng.png,4,Attack,6,STRAY,116px fragment at the border
+Spreeng.png,4,Attack,8,STRAY,135px fragment at the border
+Tombayar.png,1,Idle,4,EDGE,R6
+Tombayar.png,1,Idle,5,EDGE,L10
+Tombayar.png,6,Die,7,EDGE,R9
+Tombayar.png,6,Die,8,EDGE,L3
+Tombayar.png,1,Idle,4,STRAY,6px fragment at the border
+Tombayar.png,3,Back,2,STRAY,1px fragment at the border
+Tombayar.png,1,Idle,5,STATIC,Idle row wanders 8% of the cell horizontally
+Batofat.png,4,Attack,6,EDGE,R11
+Batofat.png,4,Attack,7,EDGE,"L16,R5"
+Batofat.png,4,Attack,8,EDGE,L10
+Batofat.png,5,Hurt,4,EDGE,T5
+Batofat.png,4,Attack,7,STRAY,115px fragment at the border
+Batofat.png,4,Attack,8,STRAY,96px fragment at the border
+Batofat.png,5,Hurt,4,STRAY,5px fragment at the border
+Bishopan.png,2,Walk,4,JITTER,off the row's smooth path by x +0.9% y -3.9% of the cell
+Bishopan.png,2,Walk,5,JITTER,off the row's smooth path by x -1.5% y +3.8% of the cell
+Bishopan.png,4,Attack,7,JITTER,off the row's smooth path by x -4.5% y +0.0% of the cell
+Bishopan.png,6,Die,7,JITTER,off the row's smooth path by x -2.2% y +7.8% of the cell
+Bishopan.png,6,Die,8,JITTER,off the row's smooth path by x +2.4% y -8.0% of the cell
+Commantre.png,4,Attack,4,STRAY,11px fragment at the border
+Commantre.png,2,Walk,3,JITTER,off the row's smooth path by x -0.2% y +6.1% of the cell
+Commantre.png,2,Walk,4,JITTER,off the row's smooth path by x -0.0% y -4.1% of the cell
+Commantre.png,2,Walk,5,JITTER,off the row's smooth path by x +0.6% y -4.9% of the cell
+Commantre.png,2,Walk,6,JITTER,off the row's smooth path by x -0.4% y +4.3% of the cell
+Eacheft.png,4,Attack,4,EDGE,R29
+Eacheft.png,4,Attack,5,EDGE,L31
+Eacheft.png,4,Attack,6,EDGE,R30
+Eacheft.png,4,Attack,7,EDGE,L22
+Eacheft.png,5,Hurt,2,EDGE,R5
+Eacheft.png,5,Hurt,3,EDGE,"L11,R14"
+Eacheft.png,5,Hurt,4,EDGE,"L14,R13"
+Eacheft.png,5,Hurt,5,EDGE,L15
+Flaminga.png,2,Walk,6,EDGE,R4
+Flaminga.png,2,Walk,7,EDGE,L3
+Flaminga.png,4,Attack,5,EDGE,R17
+Flaminga.png,4,Attack,6,EDGE,R4
+Flaminga.png,5,Hurt,1,EDGE,R8
+Flaminga.png,5,Hurt,2,EDGE,L6
+Flaminga.png,2,Walk,7,STRAY,5px fragment at the border
+Flaminga.png,5,Hurt,2,STRAY,13px fragment at the border
+Foxi.png,4,Attack,5,EDGE,L3
+Foxi.png,6,Die,3,EDGE,L8
+Foxi.png,6,Die,5,EDGE,L3
+Foxi.png,6,Die,6,EDGE,L7
+Foxi.png,6,Die,7,EDGE,L10
+Foxi.png,6,Die,8,EDGE,L9
+Foxi.png,4,Attack,5,STRAY,36px fragment at the border
+Foxi.png,6,Die,6,STRAY,1px fragment at the border
+Glucovi.png,1,Idle,1,EDGE,R11
+Glucovi.png,1,Idle,2,EDGE,"L9,R4"
+Glucovi.png,1,Idle,4,EDGE,R7
+Glucovi.png,1,Idle,5,EDGE,"L6,R6"
+Glucovi.png,1,Idle,6,EDGE,"R28,B4"
+Glucovi.png,1,Idle,7,EDGE,"L26,R11,B3"
+Glucovi.png,1,Idle,8,EDGE,R11
+Glucovi.png,4,Attack,4,EDGE,L4
+Glucovi.png,5,Hurt,3,EDGE,R8
+Glucovi.png,5,Hurt,4,EDGE,L5
+Glucovi.png,6,Die,2,EDGE,L6
+Glucovi.png,6,Die,3,EDGE,R5
+Glucovi.png,6,Die,4,EDGE,"L6,R5"
+Glucovi.png,6,Die,5,EDGE,L6
+Glucovi.png,6,Die,8,EDGE,L3
+Havitron.png,4,Attack,4,EDGE,R24
+Havitron.png,4,Attack,5,EDGE,R22
+Havitron.png,4,Attack,6,EDGE,"L7,R29"
+Havitron.png,4,Attack,7,EDGE,L22
+Havitron.png,4,Attack,6,STRAY,7px fragment at the border
+Havitron.png,4,Attack,7,STRAY,31px fragment at the border
+Havitron.png,2,Walk,4,JITTER,off the row's smooth path by x -0.1% y -3.5% of the cell
+Irelia.png,3,Back,2,EDGE,R4
+Irelia.png,3,Back,3,EDGE,R3
+Irelia.png,4,Attack,6,EDGE,R41
+Irelia.png,4,Attack,7,EDGE,L41
+Mustar.png,3,Back,3,EDGE,B13
+Mustar.png,3,Back,4,EDGE,B7
+Mustar.png,4,Attack,3,EDGE,T9
+Mustar.png,4,Attack,6,EDGE,R13
+Mustar.png,5,Hurt,4,EDGE,R19
+Mustar.png,5,Hurt,5,EDGE,L18
+Mustar.png,4,Attack,3,STRAY,9px fragment at the border
+Mustar.png,5,Hurt,5,STRAY,98px fragment at the border
+Baboocian.png,1,Idle,1,STATIC,Idle row wanders 10% of the cell horizontally
+Baboocian.png,3,Back,1,STATIC,Back row wanders 9% of the cell horizontally
+Minus.png,2,Walk,6,EDGE,R16
+Minus.png,2,Walk,7,EDGE,L10
+Minus.png,4,Attack,6,EDGE,L13
+Minus.png,2,Walk,7,STRAY,10px fragment at the border
+Minus.png,2,Walk,4,JITTER,off the row's smooth path by x -1.2% y +4.7% of the cell
+Minus.png,2,Walk,5,JITTER,off the row's smooth path by x +1.5% y -6.4% of the cell
+Spycha.png,4,Attack,4,EDGE,R3
+Spycha.png,4,Attack,5,EDGE,R7
+Spycha.png,4,Attack,6,EDGE,R31
+Spycha.png,4,Attack,7,EDGE,L25
+Spycha.png,5,Hurt,4,EDGE,R3
+Spycha.png,4,Attack,6,STRAY,1px fragment at the border
+Spycha.png,4,Attack,7,STRAY,19px fragment at the border
+Aquavi.png,4,Attack,5,EDGE,R4
+Aquavi.png,4,Attack,6,EDGE,R34
+Aquavi.png,4,Attack,7,EDGE,L22
+Aquavi.png,6,Die,3,EDGE,L7
+Aquavi.png,6,Die,4,EDGE,L14
+Aquavi.png,6,Die,5,EDGE,L6
+Aquavi.png,4,Attack,7,STRAY,5px fragment at the border
+Bita.png,4,Attack,1,EDGE,L5
+Bita.png,6,Die,1,EDGE,L5
+Bita.png,6,Die,2,EDGE,R8
+Bita.png,6,Die,8,EDGE,R4
+Bita.png,6,Die,1,STRAY,158px fragment at the border
+Bita.png,6,Die,2,STRAY,8px fragment at the border
+Buptus.png,1,Idle,5,STATIC,Idle row wanders 7% of the cell horizontally
+Buptus.png,3,Back,5,STATIC,Back row wanders 7% of the cell horizontally
+Buptus.png,5,Hurt,5,JITTER,off the row's smooth path by x -2.3% y -4.1% of the cell
+Chita.png,1,Idle,4,EDGE,T3
+Chita.png,4,Attack,5,EDGE,R8
+Chita.png,4,Attack,6,EDGE,L3
+Chita.png,4,Attack,6,STRAY,3px fragment at the border
+Chita.png,1,Idle,8,STATIC,Idle row wanders 10% of the cell horizontally
+Eggelec.png,6,Die,1,EDGE,B30
+Eggelec.png,6,Die,2,EDGE,B15
+Eggelec.png,6,Die,5,EDGE,B32
+Eggelec.png,6,Die,6,EDGE,B7
+Eggelec.png,6,Die,7,EDGE,B64
+Eggelec.png,6,Die,8,EDGE,B60
+Eggelec.png,3,Back,1,STRAY,2px fragment at the border
+Icolf.png,3,Back,8,EDGE,L9
+Icolf.png,3,Back,8,STRAY,7px fragment at the border
+Icolf.png,6,Die,7,STRAY,1px fragment at the border
+Icolf.png,3,Back,1,STATIC,Back row wanders 8% of the cell horizontally
+Kimboo.png,2,Walk,4,EDGE,R23
+Kimboo.png,2,Walk,5,EDGE,L9
+Kimboo.png,2,Walk,5,STRAY,9px fragment at the border
+Kimboo.png,4,Attack,5,STRAY,10px fragment at the border
+Kimboo.png,6,Die,8,JITTER,off the row's smooth path by x -0.3% y -4.7% of the cell
+Starsky.png,2,Walk,3,EDGE,R3
+Starsky.png,2,Walk,4,EDGE,R4
+Starsky.png,2,Walk,5,EDGE,"L5,R4"
+Starsky.png,2,Walk,6,EDGE,L7
+Starsky.png,2,Walk,7,EDGE,L3
+Starsky.png,2,Walk,8,EDGE,L3
+Starsky.png,4,Attack,4,EDGE,L3
+Starsky.png,6,Die,7,EDGE,"L6,R4"
+Cubice.png,4,Attack,5,EDGE,R30
+Cubice.png,4,Attack,6,EDGE,"L21,R28"
+Cubice.png,4,Attack,7,EDGE,L26
+Cubice.png,4,Attack,6,STRAY,42px fragment at the border
+Cubice.png,4,Attack,7,STRAY,62px fragment at the border
+Frostpup.png,2,Walk,5,JITTER,off the row's smooth path by x +2.2% y -4.5% of the cell
+Frostpup.png,2,Walk,6,JITTER,off the row's smooth path by x -2.4% y +3.7% of the cell
+Frostpup.png,3,Back,8,STATIC,Back row wanders 8% of the cell horizontally
+Glaciolf.png,3,Back,3,EDGE,T8
+Glaciolf.png,2,Walk,3,JITTER,off the row's smooth path by x -0.1% y +5.5% of the cell
+Glaciolf.png,2,Walk,4,JITTER,off the row's smooth path by x +0.4% y -10.5% of the cell
+Glaciolf.png,2,Walk,5,JITTER,off the row's smooth path by x -0.7% y +5.5% of the cell
+Impark.png,5,Hurt,2,STRAY,54px fragment at the border
+Impark.png,5,Hurt,3,STRAY,1px fragment at the border
+Impark.png,1,Idle,1,STATIC,Idle row wanders 12% of the cell horizontally
+Impba.png,6,Die,3,EDGE,R7
+Impba.png,6,Die,4,EDGE,"L8,R3"
+Impba.png,6,Die,5,EDGE,L4
+Impba.png,6,Die,3,STRAY,16px fragment at the border
+Impba.png,6,Die,4,STRAY,5px fragment at the border
+Pawni.png,4,Attack,4,EDGE,R24
+Pawni.png,4,Attack,5,EDGE,L22
+Pawni.png,4,Attack,5,STRAY,59px fragment at the border
+Wavi.png,4,Attack,2,EDGE,R7
+Wavi.png,4,Attack,3,EDGE,L8
+Wavi.png,4,Attack,2,STRAY,7px fragment at the border
+Wavi.png,1,Idle,8,STATIC,Idle row wanders 8% of the cell horizontally
+Brussi.png,4,Attack,5,EDGE,R8
+Brussi.png,4,Attack,6,EDGE,L12
+Brussi.png,4,Attack,5,STRAY,8px fragment at the border
+Brussi.png,4,Attack,6,STRAY,219px fragment at the border
+Duona.png,1,Idle,1,STATIC,Idle row wanders 8% of the cell horizontally
+Duona.png,3,Back,8,STATIC,Back row wanders 8% of the cell horizontally
+Growly.png,1,Idle,8,STATIC,Idle row wanders 10% of the cell horizontally
+Growly.png,3,Back,1,STATIC,Back row wanders 10% of the cell horizontally
+Kingti.png,4,Attack,6,EDGE,R9
+Kingti.png,6,Die,4,EDGE,L5
+Kingti.png,6,Die,5,EDGE,R7
+Kingti.png,6,Die,6,EDGE,L6
+Kingti.png,6,Die,6,STRAY,16px fragment at the border
+Knarit.png,6,Die,4,EDGE,R6
+Knarit.png,6,Die,5,EDGE,L7
+Knarit.png,6,Die,4,STRAY,11px fragment at the border
+Knarit.png,2,Walk,4,JITTER,off the row's smooth path by x +0.9% y -4.3% of the cell
+Rockpup.png,5,Hurt,3,EDGE,B10
+Rockpup.png,3,Back,8,STATIC,Back row wanders 9% of the cell horizontally
+Rockpup.png,5,Hurt,6,JITTER,off the row's smooth path by x +4.1% y +0.4% of the cell
+Songorio.png,3,Back,1,STATIC,Back row wanders 12% of the cell horizontally
+Sparkbat.png,3,Back,1,EDGE,T3
+Sparkbat.png,3,Back,2,EDGE,T3
+Sparkbat.png,2,Walk,1,STRAY,1px fragment at the border
+Sparkbat.png,2,Walk,2,STRAY,1px fragment at the border
+Tenaringo.png,4,Attack,5,EDGE,R4
+Tenaringo.png,4,Attack,6,EDGE,R17
+Tenaringo.png,4,Attack,7,EDGE,R25
+Tenaringo.png,4,Attack,8,EDGE,L37
+Tenaringo.png,4,Attack,8,STRAY,223px fragment at the border
+Titronu.png,1,Idle,2,STATIC,Idle row wanders 10% of the cell horizontally
+Titronu.png,3,Back,2,STATIC,Back row wanders 13% of the cell horizontally
+Bomboo.png,4,Attack,5,EDGE,"R18,B6"
+Bomboo.png,4,Attack,6,EDGE,R30
+Bomboo.png,4,Attack,7,EDGE,"L24,B11"
+Bomboo.png,4,Attack,7,STRAY,29px fragment at the border
+Boomizu.png,1,Idle,2,JITTER,off the row's smooth path by x +4.4% y +0.4% of the cell
+Boomizu.png,1,Idle,2,STATIC,Idle row wanders 14% of the cell horizontally
+Draculat.png,1,Idle,4,EDGE,R3
+Draculat.png,3,Back,3,EDGE,T3
+Draculat.png,1,Idle,7,STATIC,Idle row wanders 8% of the cell horizontally
+Impower.png,4,Attack,3,EDGE,R3
+Impower.png,4,Attack,4,EDGE,R7
+Impower.png,4,Attack,5,EDGE,R4
+Impower.png,6,Die,3,JITTER,off the row's smooth path by x -4.2% y -0.6% of the cell
+Ramborio.png,6,Die,4,EDGE,B15
+Ramborio.png,6,Die,4,STRAY,100px fragment at the border
+Ramborio.png,6,Die,3,JITTER,off the row's smooth path by x +1.7% y -4.7% of the cell
+Starrock.png,4,Attack,5,EDGE,R4
+Starrock.png,4,Attack,6,EDGE,R27
+Starrock.png,4,Attack,7,EDGE,L17
+Starrock.png,4,Attack,7,STRAY,17px fragment at the border
+Tombog.png,2,Walk,2,EDGE,R8
+Tombog.png,2,Walk,3,EDGE,L13
+Tombog.png,4,Attack,5,EDGE,"L4,R13"
+Tombog.png,2,Walk,2,STRAY,8px fragment at the border
+Wamabu.png,4,Attack,2,EDGE,R5
+Wamabu.png,4,Attack,3,EDGE,L5
+Wamabu.png,4,Attack,6,EDGE,R5
+Wamabu.png,4,Attack,2,STRAY,8px fragment at the border
+Wamantis.png,1,Idle,2,EDGE,R5
+Wamantis.png,1,Idle,3,EDGE,R3
+Wamantis.png,1,Idle,5,EDGE,R7
+Wamantis.png,1,Idle,7,EDGE,R6
+Wamantis.png,4,Attack,6,EDGE,R19
+Cato.png,5,Hurt,8,EDGE,B8
+Cato.png,1,Idle,5,STATIC,Idle row wanders 7% of the cell horizontally
+Huthachila.png,6,Die,2,JITTER,off the row's smooth path by x +0.1% y +3.6% of the cell
+Huthachila.png,6,Die,3,JITTER,off the row's smooth path by x -0.0% y -4.7% of the cell
+Icequin.png,2,Walk,6,EDGE,L7
+Icequin.png,2,Walk,7,EDGE,L7
+Icequin.png,4,Attack,6,EDGE,R12
+Icequin.png,4,Attack,7,EDGE,R27
+Maxquin.png,2,Walk,1,EDGE,R4
+Maxquin.png,2,Walk,2,EDGE,L6
+Maxquin.png,2,Walk,1,STRAY,9px fragment at the border
+Qena.png,2,Walk,5,JITTER,off the row's smooth path by x -0.8% y +3.5% of the cell
+Qena.png,2,Walk,6,JITTER,off the row's smooth path by x +0.3% y -3.5% of the cell
+Rockhorn.png,4,Attack,7,EDGE,L10
+Rockhorn.png,6,Die,7,EDGE,L8
+Rockhorn.png,4,Attack,7,STRAY,17px fragment at the border
+Rockzard.png,2,Walk,6,EDGE,R3
+Rockzard.png,3,Back,5,STATIC,Back row wanders 8% of the cell horizontally
+So.png,4,Attack,6,EDGE,R4
+Soting.png,4,Attack,2,EDGE,R13
+Soting.png,4,Attack,3,EDGE,L10
+Soting.png,4,Attack,3,STRAY,15px fragment at the border
+Stumix.png,5,Hurt,2,EDGE,R8
+Stumix.png,5,Hurt,3,EDGE,L5
+Stumix.png,5,Hurt,3,STRAY,5px fragment at the border
+Tete.png,4,Attack,7,EDGE,R17
+Tete.png,4,Attack,8,EDGE,L16
+Tete.png,4,Attack,8,STRAY,43px fragment at the border
+VF3.png,4,Attack,4,EDGE,R20
+VF3.png,4,Attack,5,EDGE,R22
+VF3.png,4,Attack,6,JITTER,off the row's smooth path by x +1.9% y +5.3% of the cell
+Coon.png,1,Idle,2,STATIC,Idle row wanders 9% of the cell horizontally
+Diamord.png,1,Idle,6,STATIC,Idle row wanders 7% of the cell horizontally
+Giong.png,2,Walk,2,EDGE,B8
+Giong.png,3,Back,5,EDGE,B4
+Giong.png,6,Die,4,EDGE,R5
+Hedarm.png,1,Idle,3,EDGE,B4
+Hedarm.png,1,Idle,6,EDGE,B3
+Hedarm.png,1,Idle,7,EDGE,B4
+Pillartem.png,4,Attack,5,EDGE,B4
+Pillartem.png,4,Attack,6,STRAY,1px fragment at the border
+Rot.png,6,Die,1,EDGE,T8
+Rot.png,6,Die,1,STRAY,8px fragment at the border
+Shoeshi.png,2,Walk,4,EDGE,R7
+Shoeshi.png,2,Walk,5,EDGE,R3
+Shoeshi.png,4,Attack,5,EDGE,L3
+Trelong.png,3,Back,1,STATIC,Back row wanders 10% of the cell horizontally
+Zerohog.png,1,Idle,5,EDGE,R7
+Zerohog.png,1,Idle,6,EDGE,R6
+Zerohog.png,4,Attack,7,EDGE,R5
+Bach.png,5,Hurt,4,JITTER,off the row's smooth path by x +2.4% y -5.1% of the cell
+Bambi.png,6,Die,7,JITTER,off the row's smooth path by x +0.8% y +3.7% of the cell
+Driworm.png,4,Attack,5,EDGE,B24
+Driworm.png,4,Attack,6,EDGE,B9
+Kingess.png,4,Attack,6,STRAY,12px fragment at the border
+VFcraft.png,6,Die,3,JITTER,off the row's smooth path by x -0.1% y +4.1% of the cell
+Xiclospy.png,4,Attack,7,JITTER,off the row's smooth path by x -4.2% y +0.4% of the cell
+Bubblo.png,4,Attack,7,EDGE,R7
+Elemenape.png,4,Attack,5,EDGE,R7
+Havi.png,4,Attack,7,EDGE,L19
+Ivy.png,6,Die,7,EDGE,L6
+Lionard.png,4,Attack,6,EDGE,R3
+Neogre.png,4,Attack,8,EDGE,R3
+Rocketo.png,4,Attack,6,EDGE,R14
+Zonnarya.png,4,Attack,8,EDGE,R18
+Zonzonroa.png,4,Attack,5,EDGE,R10
