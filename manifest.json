@@ -262,9 +262,9 @@
   },
   "Icon/Gacha.png": {
    "h": 1024,
-   "sha256": "784c7708ab95c15078605dd550f41dc3c6a7715abdb4edd3c70cafaf25e448c6",
-   "size": 1575193,
-   "v": "784c7708",
+   "sha256": "628ad3b1e0cb3cb4e2b6262ee96ce5a4bd5a6ccef78091ba275ce5e9c109c449",
+   "size": 1062889,
+   "v": "628ad3b1",
    "w": 1536
   },
   "Icon/Icon001.png": {
@@ -514,9 +514,9 @@
   },
   "Minimon/Batzone.png": {
    "h": 1536,
-   "sha256": "dbaa196f7a66090e3b29a57a06bc6a52bd0ca9782feed7008b3f58d968bb0867",
-   "size": 2994251,
-   "v": "dbaa196f",
+   "sha256": "c4f71fa3c38ac0460e288b785b4dfbc91794e57a77b684a0665c5abb27717db6",
+   "size": 4698214,
+   "v": "c4f71fa3",
    "w": 2048
   },
   "Minimon/Benzard.png": {
