@@ -458,17 +458,17 @@
   },
   "Minimon/Aquavi.png": {
    "h": 1536,
-   "sha256": "1d357402c87c0aea54dd2672343a33a8c6c0d48ad81071fde95fe70494b04d26",
-   "size": 2622905,
-   "v": "1d357402",
+   "sha256": "3209247e2f19b4f1d2394f596f39449a8edf4dc44206e97b502c2d0f7fc912ee",
+   "size": 3002454,
+   "v": "3209247e",
    "w": 2048
   },
   "Minimon/Audee.png": {
-   "h": 1086,
-   "sha256": "341aecbe6caf53eab6382e9fe5686bb433acfca8f7bd6b8815f29145c64270ce",
-   "size": 2531454,
-   "v": "341aecbe",
-   "w": 1448
+   "h": 1536,
+   "sha256": "dcb7601a09a108b917f12f93abc91380bfa85646e4c43a0f528ada394c68f381",
+   "size": 5233563,
+   "v": "dcb7601a",
+   "w": 2048
   },
   "Minimon/BDrake.png": {
    "h": 1536,
@@ -745,10 +745,10 @@
   },
   "Minimon/Efansia.png": {
    "h": 1536,
-   "sha256": "26da23b5993eb9cf7397152074edee6bd4cb08ce08fd4cb56b39d2c47939914b",
-   "size": 2405492,
-   "v": "26da23b5",
-   "w": 2560
+   "sha256": "5c8a582939be592bf1e935a0f38a3b85503b21329c561c1202604c43d8e9721d",
+   "size": 2202460,
+   "v": "5c8a5829",
+   "w": 2048
   },
   "Minimon/Eggelec.png": {
    "h": 1536,
@@ -1277,9 +1277,9 @@
   },
   "Minimon/Paospy.png": {
    "h": 1536,
-   "sha256": "acecf48c4874b8893e323913819b3d66e9c26443b8cd209b802ae75570451943",
-   "size": 2528397,
-   "v": "acecf48c",
+   "sha256": "8ed6d1d167c490abff938673eb3dde02898cca68bb0766bb872def784fbe4d0e",
+   "size": 2956582,
+   "v": "8ed6d1d1",
    "w": 2048
   },
   "Minimon/Pawni.png": {
