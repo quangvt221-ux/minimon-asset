@@ -325,9 +325,9 @@
   },
   "Icon/Icon009.png": {
    "h": 1280,
-   "sha256": "a39dddfdd38c31a63b27085edd9f35643630f115d83ccaa6063136d71e8058aa",
-   "size": 1910412,
-   "v": "a39dddfd",
+   "sha256": "4d6f85a3b33cc9d7d7cc346a4a5836307b1ddf5000e96b766dfdc8d2ac4948eb",
+   "size": 1911996,
+   "v": "4d6f85a3",
    "w": 1280
   },
   "Icon/IconA1.png": {
@@ -1452,9 +1452,9 @@
   },
   "Minimon/So.png": {
    "h": 1536,
-   "sha256": "e1a9fa5258d92d881ba98b8f436a0eb0437667190347ccad5fa3d85f0f318201",
-   "size": 2985419,
-   "v": "e1a9fa52",
+   "sha256": "3b8fcf4ce5e724f97fbe4ffe7c771ae2a95e854db53dce3242c4488519b3428a",
+   "size": 2560060,
+   "v": "3b8fcf4c",
    "w": 2048
   },
   "Minimon/Sodibula.png": {
