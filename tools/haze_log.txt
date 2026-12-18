@@ -1,0 +1,229 @@
+haze_tool.py started | python 3.14.7
+CLEAN: 204 sheets in D:\Code\minimon-asset\Minimon; fog threshold 3.0% of pixels
+
+[  1/204] Ageutro.png            fog   0.0%  ok           2.73 ->  2.73 MB  
+[  2/204] Aquavi.png             fog   0.1%  ok           3.00 ->  3.00 MB  
+[  3/204] Audee.png              fog   0.3%  ok           5.23 ->  5.23 MB  
+[  4/204] Baboocian.png          fog   3.2%  CLEANED      2.97 ->  2.97 MB  fog 3.2% -> 1.1%  (colour>=175, alpha<=136)
+[  5/204] Bach.png               fog   1.9%  ok           2.47 ->  2.47 MB  
+[  6/204] Balando.png            fog   0.0%  ok           1.92 ->  1.92 MB  
+[  7/204] Bambi.png              fog   0.8%  ok           2.85 ->  2.85 MB  
+[  8/204] Batofat.png            fog   5.6%  CLEANED      2.63 ->  2.58 MB  fog 5.6% -> 0.8%  (colour>=100, alpha<=204)
+[  9/204] Batzone.png            fog   2.8%  ok           4.70 ->  4.70 MB  
+[ 10/204] BDrake.png             fog   0.0%  ok           2.99 ->  2.99 MB  
+[ 11/204] Benzard.png            fog   0.3%  ok           2.92 ->  2.92 MB  
+[ 12/204] Bishopan.png           fog   0.0%  ok           2.83 ->  2.83 MB  
+[ 13/204] Bita.png               fog   0.4%  ok           2.64 ->  2.64 MB  
+[ 14/204] Blackmark.png          fog   0.0%  ok           2.93 ->  2.93 MB  
+[ 15/204] Bomboo.png             fog   1.3%  ok           2.98 ->  2.98 MB  
+[ 16/204] Boomizu.png            fog   0.0%  ok           2.11 ->  2.11 MB  
+[ 17/204] Brussi.png             fog   0.0%  ok           2.85 ->  2.85 MB  
+[ 18/204] Bubblo.png             fog   0.0%  ok           2.59 ->  2.59 MB  
+[ 19/204] Buggi.png              fog   0.0%  ok           2.40 ->  2.40 MB  
+[ 20/204] Buptus.png             fog   0.0%  ok           2.72 ->  2.72 MB  
+[ 21/204] Buttavi.png            fog   0.0%  ok           2.37 ->  2.37 MB  
+[ 22/204] Canolafly.png          fog   0.0%  ok           2.63 ->  2.63 MB  
+[ 23/204] Cato.png               fog   0.0%  ok           2.74 ->  2.74 MB  
+[ 24/204] Chita.png              fog   0.0%  ok           2.65 ->  2.65 MB  
+[ 25/204] Clamper.png            fog   0.0%  ok           2.96 ->  2.96 MB  
+[ 26/204] Commantre.png          fog   0.0%  ok           2.90 ->  2.90 MB  
+[ 27/204] Coon.png               fog   0.0%  ok           2.67 ->  2.67 MB  
+[ 28/204] Cubice.png             fog   1.1%  ok           2.46 ->  2.46 MB  
+[ 29/204] Dbone.png              fog   0.0%  ok           2.60 ->  2.60 MB  
+[ 30/204] Dee.png                fog   0.4%  ok           2.33 ->  2.33 MB  
+[ 31/204] Diamord.png            fog   0.2%  ok           2.87 ->  2.87 MB  
+[ 32/204] Diviwo.png             fog   1.3%  ok           2.83 ->  2.83 MB  
+[ 33/204] Djiking.png            fog   2.2%  ok           2.94 ->  2.94 MB  
+[ 34/204] Draculat.png           fog   0.0%  ok           2.54 ->  2.54 MB  
+[ 35/204] Dravi.png              fog   1.1%  ok           2.85 ->  2.85 MB  
+[ 36/204] Drillmon.png           fog   0.0%  ok           2.54 ->  2.54 MB  
+[ 37/204] Driworm.png            fog   0.4%  ok           0.52 ->  0.52 MB  
+[ 38/204] Duona.png              fog   0.1%  ok           3.00 ->  3.00 MB  
+[ 39/204] Dustmole.png           fog   0.0%  ok           2.89 ->  2.89 MB  
+[ 40/204] Eacheft.png            fog  52.0%  CLEANED      2.89 ->  2.33 MB  fog 52.0% -> 5.6%  (colour>=155, alpha<=144)
+[ 41/204] Echotaro.png           fog   0.0%  ok           2.62 ->  2.62 MB  
+[ 42/204] Ecliptix.png           fog   0.0%  ok           2.55 ->  2.55 MB  
+[ 43/204] Efansia.png            fog   0.0%  ok           2.20 ->  2.20 MB  
+[ 44/204] Eggelec.png            fog   0.2%  ok           2.83 ->  2.83 MB  
+[ 45/204] Elefira.png            fog   0.5%  ok           2.81 ->  2.81 MB  
+[ 46/204] Elemenape.png          fog   0.1%  ok           2.96 ->  2.96 MB  
+[ 47/204] Elfan.png              fog   0.0%  ok           2.91 ->  2.91 MB  
+[ 48/204] Fantasia.png           fog   0.4%  ok           2.97 ->  2.97 MB  
+[ 49/204] Fatronu.png            fog  16.4%  CLEANED      3.21 ->  3.20 MB  fog 16.4% -> 2.6%  (colour>=99, alpha<=172)
+[ 50/204] Fazymizu.png           fog   0.1%  ok           2.79 ->  2.79 MB  
+[ 51/204] Feltgold.png           fog   0.0%  ok           2.62 ->  2.62 MB  
+[ 52/204] Flaminga.png           fog   0.3%  ok           2.61 ->  2.61 MB  
+[ 53/204] FonCanon.png           fog   0.1%  ok           2.59 ->  2.59 MB  
+[ 54/204] Fongiga.png            fog   0.5%  ok           2.64 ->  2.64 MB  
+[ 55/204] Foxi.png               fog   0.0%  ok           2.90 ->  2.90 MB  
+[ 56/204] Freejin.png            fog   4.5%  CLEANED      2.76 ->  2.80 MB  fog 4.5% -> 0.6%  (colour>=93, alpha<=220)
+[ 57/204] Frostpup.png           fog   0.4%  ok           2.79 ->  2.79 MB  
+[ 58/204] Gadgetoto.png          fog   0.0%  ok           2.98 ->  2.98 MB  
+[ 59/204] Galanu.png             fog   0.1%  ok           2.96 ->  2.96 MB  
+[ 60/204] Generchino.png         fog   1.9%  ok           5.12 ->  5.12 MB  
+[ 61/204] Generti.png            fog   0.0%  ok           2.43 ->  2.43 MB  
+[ 62/204] Giner.png              fog   1.3%  ok           2.53 ->  2.53 MB  
+[ 63/204] Giong.png              fog   0.0%  ok           2.98 ->  2.98 MB  
+[ 64/204] Glaciolf.png           fog   1.4%  ok           2.49 ->  2.49 MB  
+[ 65/204] Glucovi.png            fog  50.1%  CLEANED      2.75 ->  2.21 MB  fog 50.1% -> 5.9%  (colour>=175, alpha<=136)
+[ 66/204] Gravlet.png            fog   0.0%  ok           2.76 ->  2.76 MB  
+[ 67/204] Greedy.png             fog   0.1%  ok           2.67 ->  2.67 MB  
+[ 68/204] Growly.png             fog   0.0%  ok           2.38 ->  2.38 MB  
+[ 69/204] Gundamato.png          fog   0.6%  ok           2.47 ->  2.47 MB  
+[ 70/204] Halode.png             fog  29.8%  CLEANED      2.71 ->  2.32 MB  fog 29.8% -> 3.5%  (colour>=99, alpha<=124)
+[ 71/204] Havi.png               fog   0.0%  ok           0.44 ->  0.44 MB  
+[ 72/204] Havimetal.png          fog   0.0%  ok           2.60 ->  2.60 MB  
+[ 73/204] Havimoon.png           fog   0.0%  ok           2.10 ->  2.10 MB  
+[ 74/204] Havitron.png           fog   0.3%  ok           2.91 ->  2.91 MB  
+[ 75/204] Hedarm.png             fog   7.2%  CLEANED      2.91 ->  2.99 MB  fog 7.2% -> 1.3%  (colour>=90, alpha<=144)
+[ 76/204] Hegrou.png             fog   0.0%  ok           2.47 ->  2.47 MB  
+[ 77/204] Herasir.png            fog   0.0%  ok           2.94 ->  2.94 MB  
+[ 78/204] Herquin.png            fog   0.0%  ok           2.79 ->  2.79 MB  
+[ 79/204] Hoaboo.png             fog   0.7%  ok           2.69 ->  2.69 MB  
+[ 80/204] Huthachila.png         fog   0.0%  ok           2.87 ->  2.87 MB  
+[ 81/204] Iceflake.png           fog   3.0%  ok           2.97 ->  2.97 MB  
+[ 82/204] Icequin.png            fog   0.8%  ok           2.79 ->  2.79 MB  
+[ 83/204] Icolf.png              fog   0.0%  ok           2.53 ->  2.53 MB  
+[ 84/204] Impark.png             fog   1.2%  ok           2.70 ->  2.70 MB  
+[ 85/204] Impba.png              fog   0.3%  ok           2.62 ->  2.62 MB  
+[ 86/204] Impower.png            fog   1.1%  ok           2.62 ->  2.62 MB  
+[ 87/204] Irelia.png             fog  47.9%  CLEANED      3.66 ->  2.71 MB  fog 47.9% -> 6.1%  (colour>=147, alpha<=140)
+[ 88/204] Ivy.png                fog   0.0%  ok           2.30 ->  2.30 MB  
+[ 89/204] Kimboo.png             fog   0.7%  ok           2.85 ->  2.85 MB  
+[ 90/204] Kingess.png            fog   0.1%  ok           2.98 ->  2.98 MB  
+[ 91/204] Kingti.png             fog   0.2%  ok           2.84 ->  2.84 MB  
+[ 92/204] Knarit.png             fog   0.2%  ok           2.76 ->  2.76 MB  
+[ 93/204] Knisir.png             fog   0.0%  ok           2.86 ->  2.86 MB  
+[ 94/204] Labi.png               fog   1.6%  ok           2.50 ->  2.50 MB  
+[ 95/204] Leafkit.png            fog   0.0%  ok           2.84 ->  2.84 MB  
+[ 96/204] Lilo.png               fog   0.1%  ok           2.77 ->  2.77 MB  
+[ 97/204] Lionard.png            fog   0.2%  ok           2.46 ->  2.46 MB  
+[ 98/204] Logavi.png             fog   0.0%  ok           2.70 ->  2.70 MB  
+[ 99/204] Manglong.png           fog   0.1%  ok           2.59 ->  2.59 MB  
+[100/204] Mateyo.png             fog   0.1%  ok           2.56 ->  2.56 MB  
+[101/204] Matre.png              fog   0.0%  ok           2.63 ->  2.63 MB  
+[102/204] Maxquin.png            fog   0.0%  ok           2.71 ->  2.71 MB  
+[103/204] Mechawood.png          fog   0.0%  ok           2.94 ->  2.94 MB  
+[104/204] Mianti.png             fog   0.0%  ok           2.78 ->  2.78 MB  
+[105/204] Midjin.png             fog   0.3%  ok           2.93 ->  2.93 MB  
+[106/204] Minitus.png            fog   0.1%  ok           2.66 ->  2.66 MB  
+[107/204] Minus.png              fog   0.2%  ok           2.46 ->  2.46 MB  
+[108/204] Miti.png               fog   0.0%  ok           2.85 ->  2.85 MB  
+[109/204] Mitomaze.png           fog   0.0%  ok           2.86 ->  2.86 MB  
+[110/204] Mothivi.png            fog   0.3%  ok           2.65 ->  2.65 MB  
+[111/204] MrTronu.png            fog   3.3%  CLEANED      2.67 ->  2.81 MB  fog 3.3% -> 0.8%  (colour>=90, alpha<=220)
+[112/204] Multima.png            fog   0.0%  ok           2.86 ->  2.86 MB  
+[113/204] Muscham.png            fog   0.0%  ok           2.45 ->  2.45 MB  
+[114/204] Musron.png             fog   0.0%  ok           4.40 ->  4.40 MB  
+[115/204] Mustar.png             fog   0.0%  ok           2.59 ->  2.59 MB  
+[116/204] Neogre.png             fog   0.0%  ok           2.96 ->  2.96 MB  
+[117/204] Nimoja.png             fog   0.0%  ok           2.93 ->  2.93 MB  
+[118/204] Nudo.png               fog   1.2%  ok           2.91 ->  2.91 MB  
+[119/204] Paospy.png             fog   0.5%  ok           2.96 ->  2.96 MB  
+[120/204] Pawni.png              fog   0.4%  ok           2.71 ->  2.71 MB  
+[121/204] Pikazard.png           fog   0.0%  ok           2.57 ->  2.57 MB  
+[122/204] Pillartem.png          fog   0.0%  ok           2.96 ->  2.96 MB  
+[123/204] Plus.png               fog   2.0%  ok           2.77 ->  2.77 MB  
+[124/204] Pobat.png              fog   0.0%  ok           2.51 ->  2.51 MB  
+[125/204] Puwafisher.png         fog   0.0%  ok           2.89 ->  2.89 MB  
+[126/204] Puwalong.png           fog   1.6%  ok           2.70 ->  2.70 MB  
+[127/204] Pyrovi.png             fog   0.0%  ok           2.62 ->  2.62 MB  
+[128/204] Qena.png               fog   0.3%  ok           2.83 ->  2.83 MB  
+[129/204] Ramborio.png           fog   0.3%  ok           2.65 ->  2.65 MB  
+[130/204] Rocketo.png            fog   0.2%  ok           2.52 ->  2.52 MB  
+[131/204] Rockhorn.png           fog   0.0%  ok           3.00 ->  3.00 MB  
+[132/204] Rockpup.png            fog   0.0%  ok           2.88 ->  2.88 MB  
+[133/204] Rockstorm.png          fog   0.0%  ok           2.87 ->  2.87 MB  
+[134/204] Rockzard.png           fog   0.2%  ok           2.77 ->  2.77 MB  
+[135/204] Rookun.png             fog  26.6%  CLEANED      2.45 ->  2.15 MB  fog 26.6% -> 1.7%  (colour>=123, alpha<=120)
+[136/204] Rot.png                fog   0.0%  ok           2.73 ->  2.73 MB  
+[137/204] Samuchino.png          fog   0.3%  ok           2.97 ->  2.97 MB  
+[138/204] Sandkit.png            fog   0.1%  ok           2.18 ->  2.18 MB  
+[139/204] Shetron.png            fog   0.3%  ok           2.52 ->  2.52 MB  
+[140/204] Shoemo.png             fog   0.1%  ok           2.47 ->  2.47 MB  
+[141/204] Shoeshi.png            fog   1.5%  ok           2.57 ->  2.57 MB  
+[142/204] Shoguchino.png         fog   0.0%  ok           2.91 ->  2.91 MB  
+[143/204] Sirbug.png             fog   0.1%  ok           2.60 ->  2.60 MB  
+[144/204] So.png                 fog   0.0%  ok           2.56 ->  2.56 MB  
+[145/204] Sodibula.png           fog   1.8%  ok           2.97 ->  2.97 MB  
+[146/204] Solvi.png              fog  32.3%  CLEANED      2.96 ->  2.62 MB  fog 32.3% -> 4.8%  (colour>=163, alpha<=156)
+[147/204] Songorio.png           fog  10.6%  CLEANED      2.48 ->  2.38 MB  fog 10.6% -> 1.0%  (colour>=155, alpha<=120)
+[148/204] Soti.png               fog   0.0%  ok           2.79 ->  2.79 MB  
+[149/204] Soting.png             fog   0.1%  ok           3.10 ->  3.10 MB  
+[150/204] Soufon.png             fog   0.0%  ok           2.92 ->  2.92 MB  
+[151/204] Sparkbat.png           fog   3.4%  CLEANED      2.62 ->  2.63 MB  fog 3.4% -> 0.6%  (colour>=90, alpha<=204)
+[152/204] Spirilla.png           fog   0.0%  ok           2.65 ->  2.65 MB  
+[153/204] Spookle.png            fog   0.2%  ok           2.57 ->  2.57 MB  
+[154/204] Spreeng.png            fog   1.1%  ok           2.70 ->  2.70 MB  
+[155/204] Sproutle.png           fog   0.0%  ok           2.73 ->  2.73 MB  
+[156/204] Spycha.png             fog   0.0%  ok           2.44 ->  2.44 MB  
+[157/204] Starbird.png           fog   0.4%  ok           2.88 ->  2.88 MB  
+[158/204] Starboo.png            fog   1.3%  ok           2.65 ->  2.65 MB  
+[159/204] Starrock.png           fog   0.1%  ok           2.92 ->  2.92 MB  
+[160/204] Starsky.png            fog   0.5%  ok           2.94 ->  2.94 MB  
+[161/204] Starwing.png           fog   0.3%  ok           2.76 ->  2.76 MB  
+[162/204] Steelbone.png          fog   0.0%  ok           2.77 ->  2.77 MB  
+[163/204] Stumix.png             fog   0.0%  ok           2.88 ->  2.88 MB  
+[164/204] Sudee.png              fog   0.4%  ok           2.61 ->  2.61 MB  
+[165/204] Sufomi.png             fog   0.1%  ok           2.77 ->  2.77 MB  
+[166/204] Sushi.png              fog   0.0%  ok           2.22 ->  2.22 MB  
+[167/204] Tede.png               fog   0.1%  ok           2.76 ->  2.76 MB  
+[168/204] Teenfo.png             fog   0.0%  ok           2.61 ->  2.61 MB  
+[169/204] Tenaringo.png          fog   1.6%  ok           2.79 ->  2.79 MB  
+[170/204] Tete.png               fog   1.2%  ok           2.67 ->  2.67 MB  
+[171/204] Thuyng.png             fog   0.1%  ok           2.93 ->  2.93 MB  
+[172/204] Thy.png                fog   0.7%  ok           2.94 ->  2.94 MB  
+[173/204] Thyti.png              fog   0.1%  ok           2.66 ->  2.66 MB  
+[174/204] Tifavi.png             fog   0.6%  ok           2.54 ->  2.54 MB  
+[175/204] Titanock.png           fog   0.0%  ok           2.52 ->  2.52 MB  
+[176/204] Titronu.png            fog   0.0%  ok           2.85 ->  2.85 MB  
+[177/204] Tombayar.png           fog   0.1%  ok           2.79 ->  2.79 MB  
+[178/204] Tombog.png             fog   0.0%  ok           2.93 ->  2.93 MB  
+[179/204] Tomboyar.png           fog   0.0%  ok           2.65 ->  2.65 MB  
+[180/204] Trelong.png            fog   0.0%  ok           2.86 ->  2.86 MB  
+[181/204] Trin.png               fog   0.0%  ok           2.62 ->  2.62 MB  
+[182/204] Trio.png               fog   0.0%  ok           2.86 ->  2.86 MB  
+[183/204] TumbSte.png            fog   0.6%  ok           2.59 ->  2.59 MB  
+[184/204] VF3.png                fog   0.3%  ok           2.50 ->  2.50 MB  
+[185/204] VFcraft.png            fog   0.0%  ok           2.73 ->  2.73 MB  
+[186/204] VFrhino.png            fog   2.6%  ok           2.69 ->  2.69 MB  
+[187/204] Vilabi.png             fog   2.2%  ok           2.86 ->  2.86 MB  
+[188/204] Wamabu.png             fog   1.5%  ok           2.44 ->  2.44 MB  
+[189/204] Wamantis.png           fog   1.1%  ok           2.91 ->  2.91 MB  
+[190/204] Wapupet.png            fog   0.5%  ok           2.94 ->  2.94 MB  
+[191/204] Wavi.png               fog   0.1%  ok           2.95 ->  2.95 MB  
+[192/204] Wawibu.png             fog   0.9%  ok           2.68 ->  2.68 MB  
+[193/204] Wealrio.png            fog   0.6%  ok           2.80 ->  2.80 MB  
+[194/204] Winde.png              fog   2.7%  ok           2.51 ->  2.51 MB  
+[195/204] Woodvi.png             fog   0.0%  ok           2.90 ->  2.90 MB  
+[196/204] Wyveshock.png          fog   0.5%  ok           2.83 ->  2.83 MB  
+[197/204] Xiclospy.png           fog   0.0%  ok           2.55 ->  2.55 MB  
+[198/204] Yingyang.png           fog   0.0%  ok           2.79 ->  2.79 MB  
+[199/204] Youragon.png           fog   0.0%  ok           2.95 ->  2.95 MB  
+[200/204] Yvi.png                fog   0.4%  ok           2.76 ->  2.76 MB  
+[201/204] Zerohog.png            fog   0.7%  ok           2.64 ->  2.64 MB  
+[202/204] Zona.png               fog   0.5%  ok           2.98 ->  2.98 MB  
+[203/204] Zonnarya.png           fog   0.1%  ok           2.68 ->  2.68 MB  
+[204/204] Zonzonroa.png          fog   0.0%  ok           2.95 ->  2.95 MB  
+
+Done in 165s. Sheets with fog above 3.0%: 14 of 204
+Most fog:
+   52.0%  Eacheft.png
+   50.1%  Glucovi.png
+   47.9%  Irelia.png
+   32.3%  Solvi.png
+   29.8%  Halode.png
+   26.6%  Rookun.png
+   16.4%  Fatronu.png
+   10.6%  Songorio.png
+    7.2%  Hedarm.png
+    5.6%  Batofat.png
+    4.5%  Freejin.png
+    3.4%  Sparkbat.png
+    3.3%  MrTronu.png
+    3.2%  Baboocian.png
+    3.0%  Iceflake.png
+
+Report : D:\Code\minimon-asset\tools\haze_report.csv
+Preview: D:\Code\minimon-asset\tools\haze_preview
+exit code 0
