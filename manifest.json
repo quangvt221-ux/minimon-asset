@@ -1,5 +1,5 @@
 {
- "count": 305,
+ "count": 311,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -311,16 +311,16 @@
   },
   "Icon/Icon007.png": {
    "h": 1280,
-   "sha256": "d501e47418a1f183d2edffeeaac4ca230b07f7e5c803c29359054d5669cee024",
-   "size": 2988016,
-   "v": "d501e474",
+   "sha256": "87d7a0125efaa421b504a3b8f5df119e48756c5616277d7456cef69b0455bd77",
+   "size": 3528754,
+   "v": "87d7a012",
    "w": 1280
   },
   "Icon/Icon008.png": {
    "h": 1280,
-   "sha256": "4ce98f94b56444522a87970d5956dc88596a5e851e5c10bbb2243633427df712",
-   "size": 3861711,
-   "v": "4ce98f94",
+   "sha256": "89422d97614be6114a1505fd6ba29fe323604d21e425b05167c4c14e34211b80",
+   "size": 3988377,
+   "v": "89422d97",
    "w": 1280
   },
   "Icon/Icon009.png": {
@@ -505,6 +505,13 @@
    "v": "0402aa9e",
    "w": 2048
   },
+  "Minimon/Banice.png": {
+   "h": 1536,
+   "sha256": "df2c49658b67721cd1172e2211e82266cc7ac16a9b0e34ad55418147eef398a0",
+   "size": 3727582,
+   "v": "df2c4965",
+   "w": 2048
+  },
   "Minimon/Batofat.png": {
    "h": 1536,
    "sha256": "73057871622f00f12f7d0ac4feef63e1cba500f617e444d196ae2187baf1c0f9",
@@ -609,6 +616,20 @@
    "size": 2740704,
    "v": "1dc388ee",
    "w": 2560
+  },
+  "Minimon/Centug.png": {
+   "h": 1536,
+   "sha256": "f248fe013d367904b8723a4e5bef536ecb2c070ce2df8f2ac2c23627111ffc37",
+   "size": 4948564,
+   "v": "f248fe01",
+   "w": 2048
+  },
+  "Minimon/Centugon.png": {
+   "h": 1536,
+   "sha256": "f500d4f5516e7732beaab92e17fc716e4be61b954b540b9b38b66ce8a00f64b4",
+   "size": 4498216,
+   "v": "f500d4f5",
+   "w": 2048
   },
   "Minimon/Chita.png": {
    "h": 1536,
@@ -1224,6 +1245,13 @@
    "sha256": "03e83c6183e6572f4ed7e739fc121ea7ce6159d1e5f52ef24b0af93b01dcd23d",
    "size": 2807429,
    "v": "03e83c61",
+   "w": 2048
+  },
+  "Minimon/Mrsban.png": {
+   "h": 1536,
+   "sha256": "75aa3785bcd1e1122fc96953fead9a9626c7cf8570737efa86702136bfaaf5b7",
+   "size": 5383057,
+   "v": "75aa3785",
    "w": 2048
   },
   "Minimon/Multima.png": {
@@ -2120,6 +2148,20 @@
    "sha256": "42364dc287b58d0784fb37812fb5125fe285a3ee643e122ca675be1fa857eada",
    "size": 1093295,
    "v": "42364dc2",
+   "w": 768
+  },
+  "VFX/vfx003.png": {
+   "h": 384,
+   "sha256": "8dad3db02f7e2aee2cd9f63b76830e22f220ac220158b24ba2aa4c1fe5962d48",
+   "size": 575990,
+   "v": "8dad3db0",
+   "w": 768
+  },
+  "VFX/vfx004.png": {
+   "h": 512,
+   "sha256": "fefc5bf98b0008393b7befc6c76addd8b4c3f45bb167217d7fa6ff54cb376784",
+   "size": 348321,
+   "v": "fefc5bf9",
    "w": 768
   },
   "VFX/vfx_sheet.png": {
