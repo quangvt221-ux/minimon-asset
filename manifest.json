@@ -1,5 +1,5 @@
 {
- "count": 311,
+ "count": 312,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -276,9 +276,9 @@
   },
   "Icon/Icon002.png": {
    "h": 1280,
-   "sha256": "f37b2e4dae12ef720f4bb6521e4201d2bfd0cc727fe3293c2670f14a37d3a020",
-   "size": 3297950,
-   "v": "f37b2e4d",
+   "sha256": "b5fc6262ba39ba2b5341fbc51c0896ee2f3d87e7799aec52d8eca18d29f419fe",
+   "size": 3626274,
+   "v": "b5fc6262",
    "w": 1280
   },
   "Icon/Icon003.png": {
@@ -325,9 +325,9 @@
   },
   "Icon/Icon009.png": {
    "h": 1280,
-   "sha256": "4d6f85a3b33cc9d7d7cc346a4a5836307b1ddf5000e96b766dfdc8d2ac4948eb",
-   "size": 1911996,
-   "v": "4d6f85a3",
+   "sha256": "d7e78cac7d3906e01046243b11b7761641650076bcce36522077086204fbe15d",
+   "size": 2622876,
+   "v": "d7e78cac",
    "w": 1280
   },
   "Icon/IconA1.png": {
@@ -2163,6 +2163,13 @@
    "size": 394242,
    "v": "0e01f2c4",
    "w": 768
+  },
+  "VFX/vfx005.png": {
+   "h": 512,
+   "sha256": "3a4e5d76135397dcc287606dd6b6d1e3069efeff8968953c2ca00342ec52b5e5",
+   "size": 1132465,
+   "v": "3a4e5d76",
+   "w": 1536
   },
   "VFX/vfx_sheet.png": {
    "h": 835,
