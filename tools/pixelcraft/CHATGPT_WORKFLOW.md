@@ -10,7 +10,7 @@ This workflow supports two separate production tasks. The two tasks share charac
 - Draw on true alpha from the first pass; minimum 6px transparent safe margin per cell.
 - Preserve consistent proportions, silhouette, scale and ground anchor.
 - Produce six Minimon animation rows: Front Idle, Running Right, Back View, Attack Right, Hurt Right, Faint/Knockout.
-- Attack row is character-pose-only; no energy VFX unless requested.
+- **Mandatory Attack row:** show the character holding the instrument, swinging/striking with the instrument, and playing the instrument. Absolutely no energy beams, projectiles, energy waves, auras, magical effects or attack VFX. This overrides upstream generic attack prompts.
 - Produce a separate 128x128 RGBA avatar with gold rounded-square border.
 - Keep the 300x300 master unchanged. The Owner manually resizes it to 256x256 per frame for game import.
 
@@ -20,7 +20,7 @@ This workflow supports two separate production tasks. The two tasks share charac
 - Create same-named outputs in the existing `Pixcelmon/` directory.
 - Use the source sheet as the sole design and animation reference.
 - AI redraw every frame in true pixel art; never just resize, posterize, blur or pixel-filter the HD image.
-- Preserve 8x6 order, all 48 frame meanings, silhouette, identity, props, facing and animation progression.
+- Preserve 8x6 order, all 48 frame meanings, silhouette, identity, props, facing and animation progression. For the Attack row, use the approved/corrected instrument-only poses; never add energy or magical VFX.
 - Output exactly 64x64 per frame; canvas 512x384 PNG RGBA.
 - Draw on true alpha and keep at least 6px safe margin on every edge of every cell.
 - Do not change, overwrite or delete the HD source.
@@ -46,3 +46,4 @@ This workflow supports two separate production tasks. The two tasks share charac
 For new characters, provide the 2400x1800 master, separate avatar and QC report.
 For existing-sheet conversions, provide the 512x384 Pixel sheet and QC report, keeping the HD source untouched.
 If image generation or exact-file validation cannot be performed, state the limitation rather than claiming a pass.
+\n## Legacy sheets\n\nExisting spritesheets that already contain Attack-row energy effects are legacy assets. The Owner will repair them gradually. Do not modify or overwrite legacy files as part of batch conversion. All new sheets must obey the instrument-only Attack rule.\n
