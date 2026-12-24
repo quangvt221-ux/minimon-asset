@@ -29,3 +29,25 @@ Kho asset của game **Minimon**. **GitHub là bản chính**, Google Drive là 
 ## Quy ước tên
 Không dấu, không khoảng trắng; vật phẩm theo ID (`IT001.png`), sheet hiệu ứng theo mã (`F105_status2.png`).
 File `Field/Gemini_Generated_Image_taij5htaij5htaij.png` nên đổi tên mô tả (ví dụ `Field/<TenSan>.png`) và cập nhật chỗ đang dùng.
+
+
+## Minimon Pixel / HD Cartoon production
+
+The Minimon-specific NB3 Pixel Character Craft integration is documented in
+[`tools/pixelcraft/README.md`](tools/pixelcraft/README.md). It supports both True Pixel Art
+and HD Cartoon while preserving the Minimon output contract: 8x6 grid, 300x300 cells,
+2400x1800 RGBA sheet, 6px safe margins and a separate 128x128 avatar.
+
+- [ChatGPT production workflow](tools/pixelcraft/CHATGPT_WORKFLOW.md)
+- [Minimon production profile](tools/pixelcraft/minimon_profile.json)
+- [SpriteSheet QC validator](tools/pixelcraft/qc_sprite.py)
+- [Upstream dependency / license notes](tools/pixelcraft/UPSTREAM.md)
+
+Run QC locally with Python and Pillow:
+
+```bash
+python -m pip install Pillow
+python tools/pixelcraft/qc_sprite.py --sheet path/to/Character.png --avatar path/to/Character_avatar.png --report build/Character_qc.json
+```
+
+The NB3 upstream project is an external dependency; it is not copied into this repository.
