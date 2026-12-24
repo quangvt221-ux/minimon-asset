@@ -1,5 +1,5 @@
 {
- "count": 323,
+ "count": 324,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -626,9 +626,9 @@
   },
   "Minimon/Canolafly.png": {
    "h": 1536,
-   "sha256": "f3cc122983cf6ebb29d3a8dfad0840a9ef30d8c487f4e8d8791ac3f382bc7412",
-   "size": 2626018,
-   "v": "f3cc1229",
+   "sha256": "7877557bf0852bb253675d450abd7b4f07b88c99b9c941e002d00dccd258838c",
+   "size": 3369839,
+   "v": "7877557b",
    "w": 2048
   },
   "Minimon/Cato.png": {
@@ -1975,12 +1975,19 @@
    "v": "18e4e47b",
    "w": 2048
   },
-  "Minimon/chicken_pixel_2x_chunkier.png": {
+  "Pixcelmon/Bita.png": {
    "h": 1024,
    "sha256": "8642861b80e633212ef6314d6012cf9051471ba8e8f6d642d15f7ec040b0d921",
    "size": 755112,
    "v": "8642861b",
    "w": 1536
+  },
+  "Pixcelmon/Chita.png": {
+   "h": 1086,
+   "sha256": "44e8ec903a86c5492334f078d0785052dd424f092f902a2eb251dfc659d76d03",
+   "size": 2473569,
+   "v": "44e8ec90",
+   "w": 1448
   },
   "VFX/B1.png": {
    "h": 768,
