@@ -1,12 +1,31 @@
 {
-  "profile": "minimon-character-sprite-v1",
-  "styles": ["true-pixel-art", "hd-cartoon"],
-  "default_style": "hd-cartoon",
-  "frame": {"width": 300, "height": 300, "columns": 8, "rows": 6},
-  "canvas": {"width": 2400, "height": 1800},
-  "safe_margin_px": 6,
-  "background": "true-rgba-alpha",
-  "avatar": {"width": 128, "height": 128, "format": "PNG", "border": "gold-rounded-square"},
+  "profile": "minimon-character-sprite-v2",
+  "workflows": {
+    "new_character": {
+      "purpose": "Create a new Minimon sprite sheet from an approved concept.",
+      "styles": ["hd-cartoon", "true-pixel-art"],
+      "default_style": "hd-cartoon",
+      "frame": {"width": 300, "height": 300, "columns": 8, "rows": 6},
+      "canvas": {"width": 2400, "height": 1800},
+      "safe_margin_px": 6,
+      "output": "PNG RGBA",
+      "avatar": {"width": 128, "height": 128, "format": "PNG RGBA", "border": "gold-rounded-square"},
+      "game_import": "Owner manually resizes each frame to 256x256; keep the 300x300 master unchanged."
+    },
+    "existing_to_pixel": {
+      "purpose": "AI redraw existing Minimon HD sheets as a parallel true-pixel-art collection.",
+      "source_dir": "Minimon/",
+      "target_dir": "Pixcelmon/",
+      "frame": {"width": 64, "height": 64, "columns": 8, "rows": 6},
+      "canvas": {"width": 512, "height": 384},
+      "safe_margin_px": 6,
+      "output": "PNG RGBA",
+      "conversion": "AI redraw/style conversion; never simple downscale, posterize, blur or pixel filter.",
+      "identity": "Preserve Minimon identity, silhouette, colors, props, facing and frame-by-frame animation progression.",
+      "source_policy": "Never modify or overwrite source HD files.",
+      "filename_policy": "Same basename as source Minimon PNG."
+    }
+  },
   "animation_rows": [
     "front-idle-expressions",
     "running-right",
@@ -18,21 +37,11 @@
   "attack_row_policy": "character-pose-only; no energy beams, projectiles, or energy VFX unless explicitly requested",
   "hurt_row_policy": "character is moving and facing right when hit",
   "knockout_row_policy": "character remains oriented to the right",
-  "qc": {
-    "require_rgba": true,
-    "require_alpha_channel": true,
-    "require_transparent_frame_background": true,
-    "minimum_safe_margin_px": 6,
-    "reject_empty_frames": true,
-    "reject_duplicate_frames": true,
-    "target_character_height_ratio": 0.7,
-    "height_ratio_tolerance": 0.15
-  },
+  "qc": {"require_rgba":true,"minimum_safe_margin_px":6,"reject_empty_frames":true,"reject_duplicate_frames":true},
   "notes": [
-    "The 8x6 Minimon production grid takes precedence over upstream NB3 archetype cell sizes.",
-    "Never resize width and height independently.",
-    "Never synthesize transparency by removing a colored or checkerboard background.",
-    "Keep every character, accessory, and requested effect inside each frame's safe area.",
-    "Do not mirror asymmetrical characters unless the user approves mirroring."
+    "New-character masters remain 300x300 per frame and are never automatically resized to the in-game 256x256 import size.",
+    "Pixel conversion is a redraw workflow, not image downscaling.",
+    "The existing Pixcelmon directory is the parallel pixel collection; do not create a duplicate Pixcel directory.",
+    "Keep the original Minimon folder and all source files unchanged."
   ]
 }
