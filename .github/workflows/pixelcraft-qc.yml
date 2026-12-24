@@ -1,0 +1,49 @@
+name: Minimon Sprite QC
+
+on:
+  workflow_dispatch:
+    inputs:
+      sheet_path:
+        description: Repository-relative path to the 2400x1800 RGBA sprite sheet
+        required: true
+        type: string
+      avatar_path:
+        description: Optional repository-relative path to the 128x128 RGBA avatar
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  qc:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install QC dependency
+        run: python -m pip install Pillow
+      - name: Validate sprite sheet and avatar
+        env:
+          SHEET_PATH: ${{ inputs.sheet_path }}
+          AVATAR_PATH: ${{ inputs.avatar_path }}
+        shell: bash
+        run: |
+          test -f "$SHEET_PATH"
+          args=(--sheet "$SHEET_PATH" --report qc-report.json)
+          if [ -n "$AVATAR_PATH" ]; then
+            test -f "$AVATAR_PATH"
+            args+=(--avatar "$AVATAR_PATH")
+          fi
+          python tools/pixelcraft/qc_sprite.py "${args[@]}"
+      - name: Upload QC report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: minimon-sprite-qc-report
+          path: qc-report.json
+          if-no-files-found: ignore
