@@ -61,3 +61,7 @@ The NB3 integration supports both new-character creation and parallel Pixel Art 
 2. **Existing library conversion:** AI redraw each `Minimon/*.png` into a same-named `Pixcelmon/*.png`, True Pixel Art, 8x6, 64x64 per frame, 512x384 RGBA. Never overwrite the HD source.
 
 See [tools/pixelcraft/README.md](tools/pixelcraft/README.md), [profile](tools/pixelcraft/minimon_profile.json), [batch queue builder](tools/pixelcraft/prepare_pixel_batch.py) and [QC validator](tools/pixelcraft/qc_sprite.py).
+
+
+### Mandatory Attack animation rule
+All newly created Minimon spritesheets must show instrument actions in the Attack row only: holding the instrument, swinging/striking with it, and playing it. No energy beams, projectiles, energy waves, auras, magical effects or attack VFX are allowed. Existing legacy sheets with this issue are not bulk-modified; the Owner will repair them gradually.
