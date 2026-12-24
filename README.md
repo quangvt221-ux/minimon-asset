@@ -51,3 +51,13 @@ python tools/pixelcraft/qc_sprite.py --sheet path/to/Character.png --avatar path
 ```
 
 The NB3 upstream project is an external dependency; it is not copied into this repository.
+
+
+## Minimon Pixel Craft — two workflows
+
+The NB3 integration supports both new-character creation and parallel Pixel Art conversion of the existing library:
+
+1. **New characters:** HD Cartoon or True Pixel Art, 8x6, 300x300 per frame, 2400x1800 RGBA master. The owner manually resizes for 256x256 game import.
+2. **Existing library conversion:** AI redraw each `Minimon/*.png` into a same-named `Pixcelmon/*.png`, True Pixel Art, 8x6, 64x64 per frame, 512x384 RGBA. Never overwrite the HD source.
+
+See [tools/pixelcraft/README.md](tools/pixelcraft/README.md), [profile](tools/pixelcraft/minimon_profile.json), [batch queue builder](tools/pixelcraft/prepare_pixel_batch.py) and [QC validator](tools/pixelcraft/qc_sprite.py).
