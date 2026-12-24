@@ -86,7 +86,7 @@ def main():
             if bbox is None: raise SystemExit(f"Row {row}, frame {col+1} is empty.")
             if min(bbox[0],bbox[1],64-bbox[2],64-bbox[3])<6:
                 raise SystemExit(f"Row {row}, frame {col+1} violates 6px safe margin: {bbox}.")
-            sheet.paste(frame,(col*64,(row-1)*64),frame)
+            sheet.alpha_composite(frame,dest=(col*64,(row-1)*64))
     target=out/f"{a.name}_pixel_64.png"
     sheet.save(target)
     print(f"Created {target} (512x384 RGBA). Run Minimon QC with --profile pixel-64.")
