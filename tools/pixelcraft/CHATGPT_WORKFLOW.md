@@ -1,50 +1,48 @@
 # ChatGPT workflow — Minimon Pixel / HD Cartoon
 
-This workflow complements the local GitHub toolchain. ChatGPT is the creative production
-surface; this repository is the durable specification and technical QC source.
+This workflow supports two separate production tasks. The two tasks share character consistency rules and QC but have different output dimensions.
 
-## Intake
+## Workflow A — create a new character
 
-Confirm only missing essentials: concept/reference, selected style (Pixel Art or HD Cartoon),
-perspective, and requested animation scope. Do not restart onboarding when those choices
-are already clear in the conversation. Preserve approved concept traits and never silently
-reuse discarded image references.
+- Use an approved concept/reference.
+- Select HD Cartoon or True Pixel Art.
+- Output 8x6, each frame 300x300, canvas 2400x1800 PNG RGBA.
+- Draw on true alpha from the first pass; minimum 6px transparent safe margin per cell.
+- Preserve consistent proportions, silhouette, scale and ground anchor.
+- Produce six Minimon animation rows: Front Idle, Running Right, Back View, Attack Right, Hurt Right, Faint/Knockout.
+- Attack row is character-pose-only; no energy VFX unless requested.
+- Produce a separate 128x128 RGBA avatar with gold rounded-square border.
+- Keep the 300x300 master unchanged. The Owner manually resizes it to 256x256 per frame for game import.
 
-## Generation gate
+## Workflow B — convert existing Minimon HD sheets to Pixel Art
 
-For a new character, establish a clean design master first. Obtain approval before creating
-a large animation batch. For a major restyle or RESET, start from the newly approved
-concept/reference only; do not patch old spritesheets or feed rejected images as references.
+- Read source sheets from `Minimon/`.
+- Create same-named outputs in the existing `Pixcelmon/` directory.
+- Use the source sheet as the sole design and animation reference.
+- AI redraw every frame in true pixel art; never just resize, posterize, blur or pixel-filter the HD image.
+- Preserve 8x6 order, all 48 frame meanings, silhouette, identity, props, facing and animation progression.
+- Output exactly 64x64 per frame; canvas 512x384 PNG RGBA.
+- Draw on true alpha and keep at least 6px safe margin on every edge of every cell.
+- Do not change, overwrite or delete the HD source.
+- Do not rename files; same basename is required.
 
-## Fixed output
+## Shared review gate
 
-- 8x6 cells, each 300x300; final canvas 2400x1800.
-- True RGBA alpha, drawn on transparent canvas from the beginning.
-- Minimum 6px transparent margin on every cell edge.
-- Consistent proportions, silhouette, scale and ground anchor.
-- Separate 128x128 RGBA avatar with gold rounded-square border.
-- No grid lines, frame borders, checkerboard or visible guides in final sprite sheet.
-
-## Six animation rows
-
-1. Front Idle / Expressions.
-2. Running Right.
-3. Back View.
-4. Attack Right — character preparation, strike and recovery only; no energy effects unless requested.
-5. Hurt Right — hit while moving/facing right, recoil and recovery.
-6. Faint / Knockout — collapse and remain oriented right.
-
-Use all 8 columns as distinct meaningful frames. Do not pad a row with duplicates.
+1. Confirm concept/source and style.
+2. Generate a small pilot where feasible and get Owner approval.
+3. Process the full animation only after the pilot matches the reference.
+4. Inspect all 48 frames individually; check continuity, duplicates, drift, clipping and pixel clusters.
+5. Run the matching QC profile: `hd-new` or `pixel-64`.
+6. Fix all failures and rerun QC. Automated QC does not replace visual review.
 
 ## Pixel Art vs HD Cartoon
 
-- Pixel Art: deliberate pixel clusters, controlled palette, crisp pixel edges, no accidental
-  antialiasing or resampling blur.
-- HD Cartoon: clean raster linework, smooth controlled edges, painterly/high-resolution
-  shading; do not pixelate or force a low-resolution archetype.
-- Both styles share the same Minimon output dimensions and QC contract.
+- Pixel Art: deliberate pixel clusters, controlled palette, crisp pixel edges, no accidental antialiasing or resampling blur.
+- HD Cartoon: clean raster linework, smooth controlled edges, painterly/high-resolution shading; do not pixelate or force a low-resolution archetype.
+- Both styles share character identity rules but not the same frame-size profile.
 
 ## Handoff
 
-Provide the sheet, avatar, and QC report separately. If exact files cannot be created or
-measured in the current environment, state that limitation rather than claiming a pass.
+For new characters, provide the 2400x1800 master, separate avatar and QC report.
+For existing-sheet conversions, provide the 512x384 Pixel sheet and QC report, keeping the HD source untouched.
+If image generation or exact-file validation cannot be performed, state the limitation rather than claiming a pass.
