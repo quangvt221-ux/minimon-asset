@@ -4,11 +4,19 @@ on:
   workflow_dispatch:
     inputs:
       sheet_path:
-        description: Repository-relative path to the 2400x1800 RGBA sprite sheet
+        description: Repository-relative path to the sprite sheet
         required: true
         type: string
+      profile:
+        description: Minimon output profile
+        required: true
+        default: hd-new
+        type: choice
+        options:
+          - hd-new
+          - pixel-64
       avatar_path:
-        description: Optional repository-relative path to the 128x128 RGBA avatar
+        description: Optional 128x128 avatar path (normally for hd-new)
         required: false
         type: string
 
@@ -19,22 +27,20 @@ jobs:
   qc:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install QC dependency
-        run: python -m pip install Pillow
+      - run: python -m pip install Pillow
       - name: Validate sprite sheet and avatar
         env:
           SHEET_PATH: ${{ inputs.sheet_path }}
+          PROFILE: ${{ inputs.profile }}
           AVATAR_PATH: ${{ inputs.avatar_path }}
         shell: bash
         run: |
           test -f "$SHEET_PATH"
-          args=(--sheet "$SHEET_PATH" --report qc-report.json)
+          args=(--sheet "$SHEET_PATH" --profile "$PROFILE" --report qc-report.json)
           if [ -n "$AVATAR_PATH" ]; then
             test -f "$AVATAR_PATH"
             args+=(--avatar "$AVATAR_PATH")
