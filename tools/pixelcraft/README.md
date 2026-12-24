@@ -70,3 +70,4 @@ QC verifies file format/mode, exact canvas, 48 non-empty frames, duplicates, tru
 Use upstream `SKILL.md`, `references/prompt-templates.md`, the appropriate style starter and mannequin catalog for generation. Upstream's archetypes are not Minimon's final output contract; the Minimon cell sizes above take precedence.
 
 Nano Banana 3 generation itself runs in the connected image-generation surface / supported web relay. The local scripts prepare queues, assemble/check assets and do not claim to generate AI artwork offline.
+\n## Legacy attack-row cleanup\n\nSome existing HD spritesheets may contain energy VFX in the Attack row. The Owner will correct these gradually. Do not bulk-edit, auto-correct, overwrite or delete legacy spritesheets. Any newly generated spritesheet must comply with the mandatory instrument-only Attack rule from its first generation. Pixel conversions must preserve the approved/corrected source and must not introduce energy VFX.\n
