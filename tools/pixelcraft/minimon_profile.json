@@ -1,0 +1,79 @@
+{
+  "profile": "minimon-character-sprite-v2",
+  "workflows": {
+    "new_character": {
+      "purpose": "Create a new Minimon sprite sheet from an approved concept.",
+      "styles": [
+        "hd-cartoon",
+        "true-pixel-art"
+      ],
+      "default_style": "hd-cartoon",
+      "frame": {
+        "width": 300,
+        "height": 300,
+        "columns": 8,
+        "rows": 6
+      },
+      "canvas": {
+        "width": 2400,
+        "height": 1800
+      },
+      "safe_margin_px": 6,
+      "output": "PNG RGBA",
+      "avatar": {
+        "width": 128,
+        "height": 128,
+        "format": "PNG RGBA",
+        "border": "gold-rounded-square"
+      },
+      "game_import": "Owner manually resizes each frame to 256x256; keep the 300x300 master unchanged.",
+      "attack_row_policy": "instrument-only: hold the instrument, swing/strike with the instrument, and play the instrument; absolutely no energy beams, projectiles, energy waves, auras, attack VFX, or magical effects."
+    },
+    "existing_to_pixel": {
+      "purpose": "AI redraw existing Minimon HD sheets as a parallel true-pixel-art collection.",
+      "source_dir": "Minimon/",
+      "target_dir": "Pixcelmon/",
+      "frame": {
+        "width": 64,
+        "height": 64,
+        "columns": 8,
+        "rows": 6
+      },
+      "canvas": {
+        "width": 512,
+        "height": 384
+      },
+      "safe_margin_px": 6,
+      "output": "PNG RGBA",
+      "conversion": "AI redraw/style conversion; never simple downscale, posterize, blur or pixel filter.",
+      "identity": "Preserve Minimon identity, silhouette, colors, props, facing and frame-by-frame animation progression.",
+      "source_policy": "Never modify or overwrite source HD files.",
+      "filename_policy": "Same basename as source Minimon PNG.",
+      "attack_row_policy": "Preserve instrument-only attack poses from approved/corrected source: hold, swing/strike, and play the instrument. Do not add energy beams, projectiles, energy waves, auras, attack VFX, or magical effects."
+    }
+  },
+  "animation_rows": [
+    "front-idle-expressions",
+    "running-right",
+    "back-view",
+    "attack-right",
+    "hurt-right",
+    "faint-knockout"
+  ],
+  "attack_row_policy": "MANDATORY for all newly created Minimon spritesheets: show only holding the instrument, swinging/striking with the instrument, and playing the instrument. No energy beams, projectiles, energy waves, auras, magical effects, or any attack VFX. This rule overrides generic upstream attack templates.",
+  "hurt_row_policy": "character is moving and facing right when hit",
+  "knockout_row_policy": "character remains oriented to the right",
+  "qc": {
+    "require_rgba": true,
+    "minimum_safe_margin_px": 6,
+    "reject_empty_frames": true,
+    "reject_duplicate_frames": true
+  },
+  "notes": [
+    "New-character masters remain 300x300 per frame and are never automatically resized to the in-game 256x256 import size.",
+    "Pixel conversion is a redraw workflow, not image downscaling.",
+    "The existing Pixcelmon directory is the parallel pixel collection; do not create a duplicate Pixcel directory.",
+    "Keep the original Minimon folder and all source files unchanged.",
+    "Legacy HD spritesheets may contain attack-row energy VFX; the Owner will correct them gradually. Never auto-edit or overwrite legacy sheets. All future new sheets must comply with the instrument-only attack policy."
+  ]
+}\n
