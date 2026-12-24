@@ -65,3 +65,15 @@ See [tools/pixelcraft/README.md](tools/pixelcraft/README.md), [profile](tools/pi
 
 ### Mandatory Attack animation rule
 All newly created Minimon spritesheets must show instrument actions in the Attack row only: holding the instrument, swinging/striking with it, and playing it. No energy beams, projectiles, energy waves, auras, magical effects or attack VFX are allowed. Existing legacy sheets with this issue are not bulk-modified; the Owner will repair them gradually.
+
+
+## Zero-cost Windows NB3 workflow
+
+Windows 10/11 users can install the upstream NB3 tools and dependencies without a paid API:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools/pixelcraft/setup_windows.ps1
+.\.venv-nb3\Scripts\python.exe tools\pixelcraft\minimon_nb3_relay.py --source Minimon\Bambi.png --name Bambi --style pixel
+```
+
+The relay prepares six manual Gemini web prompts. After saving six 2x4 results, run the same command with `--assemble`; it invokes the upstream NB3 extractor and assembles a 512x384 RGBA Minimon 8x6 sheet. See [Zero-cost Windows guide](tools/pixelcraft/ZERO_COST_WINDOWS.md). Gemini free quotas and availability vary; no API or quota bypass is used.
