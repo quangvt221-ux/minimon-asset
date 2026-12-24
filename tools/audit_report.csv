@@ -1,0 +1,205 @@
+﻿file,score,size_MB,layout,far_haze_pct,semi_ratio,flags
+Musron.png,102,2.94,1448x1086 (8x6 of 181px),0.9,0.05,EDGE x48; STRAY x44; STATIC Idle/Back
+Generchino.png,94,2.61,1448x1086 (8x6 of 181px),0.0,0.18,EDGE x48; STRAY x28; JITTER Attack/Back/Die/Hurt/Idle/Walk; STATIC Idle/Back
+Fatronu.png,62,3.21,2560x1536 (10x6 of 256px),10.5,0.18,SIZE; EDGE x48; STRAY x25; HAZE 10.5%
+Batzone.png,48,2.99,2048x1536 (8x6 of 256px),0.0,0.2,EDGE x34; STRAY x20
+Sudee.png,42,2.61,1448x1086 (8x6 of 181px),0.0,0.26,EDGE x16; STRAY x14; STATIC Idle/Back
+Winde.png,41,2.51,1448x1086 (8x6 of 181px),0.1,0.23,EDGE x24; STRAY x15; STATIC Idle
+Pobat.png,36,2.51,2560x1536 (10x6 of 256px),0.0,0.08,EDGE x14; STRAY x8; JITTER Attack; STATIC Idle/Back
+Fongiga.png,35,2.64,2560x1536 (10x6 of 256px),0.2,0.18,EDGE x1; JITTER Attack/Back/Die/Hurt/Walk
+Balando.png,33,1.92,2048x1536 (8x6 of 256px),0.0,0.06,EDGE x16; STRAY x11; STATIC Back
+Knisir.png,30,2.86,2048x1536 (8x6 of 256px),0.0,0.08,EDGE x15; STRAY x10; JITTER Hurt
+Muscham.png,30,2.45,2048x1536 (8x6 of 256px),0.0,0.06,EDGE x30; STRAY x11
+Puwafisher.png,30,2.89,2048x1536 (8x6 of 256px),0.0,0.07,EDGE x23; STRAY x11
+Gravlet.png,28,2.76,2048x1536 (8x6 of 256px),0.0,0.06,EDGE x12; STRAY x10
+Starbird.png,28,2.88,2048x1536 (8x6 of 256px),0.0,0.13,EDGE x2; STRAY x1; JITTER Attack/Hurt/Walk; STATIC Idle/Back
+Benzard.png,27,2.92,2048x1536 (8x6 of 256px),0.0,0.13,EDGE x14; STRAY x8; STATIC Back
+Dustmole.png,25,2.89,2048x1536 (8x6 of 256px),0.0,0.04,EDGE x11; STRAY x7; STATIC Idle
+Shetron.png,25,2.52,2048x1536 (8x6 of 256px),0.0,0.16,EDGE x7; STRAY x6; STATIC Idle/Back
+Feltgold.png,24,2.62,2048x1536 (8x6 of 256px),0.1,0.08,EDGE x15; STRAY x8
+Freejin.png,24,2.76,2048x1536 (8x6 of 256px),0.1,0.21,EDGE x16; STRAY x8
+TumbSte.png,22,2.59,2048x1536 (8x6 of 256px),0.2,0.09,EDGE x10; STRAY x7
+Vilabi.png,22,2.86,2048x1536 (8x6 of 256px),0.0,0.29,EDGE x8; STRAY x7
+Hoaboo.png,21,2.69,2048x1536 (8x6 of 256px),0.0,0.13,EDGE x5; STRAY x3; JITTER Die; STATIC Idle/Back
+Wapupet.png,20,2.94,2048x1536 (8x6 of 256px),0.0,0.13,EDGE x7; STRAY x5; STATIC Idle
+Mitomaze.png,19,2.86,2048x1536 (8x6 of 256px),0.0,0.11,EDGE x11; STRAY x4; STATIC Back
+Spookle.png,19,2.57,2048x1536 (8x6 of 256px),0.0,0.15,EDGE x6; STRAY x3; JITTER Attack/Die; STATIC Idle
+Clamper.png,18,2.96,2048x1536 (8x6 of 256px),0.0,0.1,EDGE x9; STRAY x5
+Elfan.png,18,2.91,2048x1536 (8x6 of 256px),0.0,0.06,EDGE x9; STRAY x5
+Shoguchino.png,18,2.91,2048x1536 (8x6 of 256px),0.0,0.05,EDGE x8; STRAY x5
+Tomboyar.png,18,2.65,2048x1536 (8x6 of 256px),0.0,0.07,EDGE x10; STRAY x5
+Sodibula.png,17,2.97,1448x1086 (8x6 of 181px),11.5,0.18,EDGE x6; STRAY x4; HAZE 11.5%
+Starboo.png,17,2.65,2048x1536 (8x6 of 256px),0.0,0.14,EDGE x5; STRAY x3; JITTER Attack/Die
+Sufomi.png,17,2.77,2048x1536 (8x6 of 256px),0.1,0.12,EDGE x3; STRAY x1; JITTER Attack/Back; STATIC Idle/Back
+Wyveshock.png,17,2.83,2048x1536 (8x6 of 256px),0.1,0.18,EDGE x5; STRAY x6
+Canolafly.png,16,2.63,2048x1536 (8x6 of 256px),0.0,0.07,EDGE x8; STRAY x4
+Generti.png,16,2.43,2048x1536 (8x6 of 256px),0.0,0.05,EDGE x13; STRAY x4
+Herquin.png,16,2.79,2048x1536 (8x6 of 256px),0.0,0.07,EDGE x12; STRAY x4
+Paospy.png,16,2.53,2048x1536 (8x6 of 256px),0.1,0.07,EDGE x10; STRAY x4
+Plus.png,16,2.77,2048x1536 (8x6 of 256px),0.5,0.14,EDGE x2; STRAY x1; JITTER Hurt/Walk
+Sirbug.png,16,2.6,2048x1536 (8x6 of 256px),0.0,0.08,EDGE x10; STRAY x4
+Audee.png,15,2.53,1448x1086 (8x6 of 181px),0.0,0.32,EDGE x7; STRAY x4
+Hegrou.png,15,2.47,2048x1536 (8x6 of 256px),0.0,0.08,EDGE x7; STRAY x4
+Starwing.png,15,2.76,2048x1536 (8x6 of 256px),0.1,0.13,EDGE x7; STRAY x4
+Tede.png,15,2.76,2048x1536 (8x6 of 256px),0.0,0.11,EDGE x5; STRAY x4; JITTER Hurt
+Rookun.png,14,2.45,2048x1536 (8x6 of 256px),26.7,0.14,EDGE x5; STRAY x3; HAZE 26.7%
+Samuchino.png,14,2.97,2048x1536 (8x6 of 256px),0.0,0.12,EDGE x9; STRAY x3
+Trin.png,14,2.62,1448x1086 (8x6 of 181px),0.0,0.09,EDGE x9; STRAY x3
+Wawibu.png,14,2.68,2048x1536 (8x6 of 256px),0.5,0.16,EDGE x10; STRAY x3
+Diviwo.png,13,2.83,2048x1536 (8x6 of 256px),0.1,0.15,EDGE x3; STRAY x2; JITTER Hurt
+Drillmon.png,13,2.54,2048x1536 (8x6 of 256px),0.0,0.04,EDGE x7; STRAY x2; JITTER Walk
+Herasir.png,13,2.94,2048x1536 (8x6 of 256px),0.0,0.07,EDGE x5; STRAY x3; JITTER Walk
+Matre.png,13,2.63,2048x1536 (8x6 of 256px),0.0,0.18,EDGE x5; STRAY x4
+Miti.png,13,2.85,2048x1536 (8x6 of 256px),0.0,0.06,EDGE x5; STRAY x4
+Multima.png,13,2.86,2048x1536 (8x6 of 256px),0.2,0.14,EDGE x5; STRAY x4
+Solvi.png,13,2.96,2048x1536 (8x6 of 256px),26.0,0.46,EDGE x17; HAZE 26.0%; FOG-NEAR 0.46
+Gadgetoto.png,12,2.98,2048x1536 (8x6 of 256px),0.0,0.1,EDGE x6; STRAY x3
+Minitus.png,12,2.66,2048x1536 (8x6 of 256px),0.0,0.07,EDGE x4; STRAY x4
+Giner.png,11,2.53,2048x1536 (8x6 of 256px),0.0,0.15,EDGE x7; STRAY x2
+Shoemo.png,11,2.47,2048x1536 (8x6 of 256px),0.0,0.07,EDGE x5; STRAY x3
+Spreeng.png,11,2.7,2048x1536 (8x6 of 256px),0.1,0.2,EDGE x5; STRAY x3
+Tombayar.png,11,2.79,2048x1536 (8x6 of 256px),0.1,0.13,EDGE x4; STRAY x2; STATIC Idle
+Batofat.png,10,2.63,2048x1536 (8x6 of 256px),0.5,0.25,EDGE x4; STRAY x3
+Bishopan.png,10,2.83,2048x1536 (8x6 of 256px),0.0,0.1,JITTER Attack/Die/Walk
+Commantre.png,10,2.9,2048x1536 (8x6 of 256px),0.0,0.16,STRAY x1; JITTER Walk
+Eacheft.png,10,2.89,2048x1536 (8x6 of 256px),0.0,1.55,EDGE x8; FOG-NEAR 1.55
+Flaminga.png,10,2.61,2048x1536 (8x6 of 256px),0.0,0.14,EDGE x6; STRAY x2
+Foxi.png,10,2.9,2048x1536 (8x6 of 256px),0.0,0.1,EDGE x6; STRAY x2
+Glucovi.png,10,2.75,2048x1536 (8x6 of 256px),0.0,1.49,EDGE x15; FOG-NEAR 1.49
+Havitron.png,10,2.91,2048x1536 (8x6 of 256px),0.0,0.15,EDGE x4; STRAY x2; JITTER Walk
+Irelia.png,10,3.66,2048x1536 (8x6 of 256px),27.1,0.86,SIZE; EDGE x4; HAZE 27.1%; FOG-NEAR 0.86
+Mustar.png,10,2.59,2048x1536 (8x6 of 256px),0.0,0.05,EDGE x6; STRAY x2
+Baboocian.png,9,2.97,2048x1536 (8x6 of 256px),5.8,0.19,STATIC Idle/Back; HAZE 5.8%
+Minus.png,9,2.46,2048x1536 (8x6 of 256px),0.0,0.15,EDGE x3; STRAY x1; JITTER Walk
+Spycha.png,9,2.44,2048x1536 (8x6 of 256px),0.0,0.06,EDGE x5; STRAY x2
+Aquavi.png,8,2.62,2048x1536 (8x6 of 256px),0.0,0.15,EDGE x6; STRAY x1
+Bita.png,8,2.64,2048x1536 (8x6 of 256px),0.0,0.1,EDGE x4; STRAY x2
+Buptus.png,8,2.72,2048x1536 (8x6 of 256px),0.6,0.09,JITTER Hurt; STATIC Idle/Back
+Chita.png,8,2.65,2048x1536 (8x6 of 256px),0.0,0.11,EDGE x3; STRAY x1; STATIC Idle
+Eggelec.png,8,2.83,2048x1536 (8x6 of 256px),0.0,0.07,EDGE x6; STRAY x1
+Icolf.png,8,2.53,2048x1536 (8x6 of 256px),0.0,0.06,EDGE x1; STRAY x2; STATIC Back
+Kimboo.png,8,2.85,2048x1536 (8x6 of 256px),0.1,0.16,EDGE x2; STRAY x2; JITTER Die
+Starsky.png,8,2.94,2048x1536 (8x6 of 256px),0.1,0.12,EDGE x8
+Cubice.png,7,2.46,2048x1536 (8x6 of 256px),0.1,0.25,EDGE x3; STRAY x2
+Frostpup.png,7,2.79,2048x1536 (8x6 of 256px),0.0,0.09,JITTER Walk; STATIC Back
+Glaciolf.png,7,2.49,2048x1536 (8x6 of 256px),0.3,0.14,EDGE x1; JITTER Walk
+Impark.png,7,2.7,2048x1536 (8x6 of 256px),0.1,0.17,STRAY x2; STATIC Idle
+Impba.png,7,2.62,2048x1536 (8x6 of 256px),0.0,0.17,EDGE x3; STRAY x2
+Pawni.png,7,2.71,2048x1536 (8x6 of 256px),5.6,0.2,EDGE x2; STRAY x1; HAZE 5.6%
+Wavi.png,7,2.95,2048x1536 (8x6 of 256px),0.0,0.11,EDGE x2; STRAY x1; STATIC Idle
+Brussi.png,6,2.85,2048x1536 (8x6 of 256px),0.0,0.07,EDGE x2; STRAY x2
+Duona.png,6,3.0,2048x1536 (8x6 of 256px),0.0,0.12,STATIC Idle/Back
+Growly.png,6,2.38,2560x1536 (10x6 of 256px),0.1,0.06,STATIC Idle/Back
+Kingti.png,6,2.84,2048x1536 (8x6 of 256px),0.0,0.08,EDGE x4; STRAY x1
+Knarit.png,6,2.76,2048x1536 (8x6 of 256px),0.1,0.16,EDGE x2; STRAY x1; JITTER Walk
+Rockpup.png,6,2.88,2048x1536 (8x6 of 256px),0.0,0.05,EDGE x1; JITTER Hurt; STATIC Back
+Songorio.png,6,2.48,2048x1536 (8x6 of 256px),7.3,0.14,STATIC Back; HAZE 7.3%
+Sparkbat.png,6,2.62,2048x1536 (8x6 of 256px),0.1,0.23,EDGE x2; STRAY x2
+Tenaringo.png,6,2.79,2048x1536 (8x6 of 256px),0.1,0.21,EDGE x4; STRAY x1
+Titronu.png,6,2.85,2560x1536 (10x6 of 256px),0.0,0.06,STATIC Idle/Back
+Bomboo.png,5,2.98,2048x1536 (8x6 of 256px),0.0,0.23,EDGE x3; STRAY x1
+Boomizu.png,5,2.11,2048x1536 (8x6 of 256px),0.0,0.17,JITTER Idle; STATIC Idle
+Draculat.png,5,2.54,2048x1536 (8x6 of 256px),0.0,0.12,EDGE x2; STATIC Idle
+Impower.png,5,2.62,2048x1536 (8x6 of 256px),0.0,0.2,EDGE x3; JITTER Die
+Ramborio.png,5,2.65,2048x1536 (8x6 of 256px),0.0,0.11,EDGE x1; STRAY x1; JITTER Die
+Starrock.png,5,2.92,2048x1536 (8x6 of 256px),0.1,0.14,EDGE x3; STRAY x1
+Tombog.png,5,2.93,2048x1536 (8x6 of 256px),0.0,0.07,EDGE x3; STRAY x1
+Wamabu.png,5,2.44,2048x1536 (8x6 of 256px),0.3,0.2,EDGE x3; STRAY x1
+Wamantis.png,5,2.91,2048x1536 (8x6 of 256px),0.1,0.27,EDGE x5
+Cato.png,4,2.74,2560x1536 (10x6 of 256px),0.0,0.08,EDGE x1; STATIC Idle
+Huthachila.png,4,2.87,2048x1536 (8x6 of 256px),0.0,0.13,JITTER Die
+Icequin.png,4,2.79,2048x1536 (8x6 of 256px),0.1,0.11,EDGE x4
+Maxquin.png,4,2.71,2048x1536 (8x6 of 256px),0.0,0.06,EDGE x2; STRAY x1
+Qena.png,4,2.83,2048x1536 (8x6 of 256px),0.0,0.18,JITTER Walk
+Rockhorn.png,4,3.0,2048x1536 (8x6 of 256px),0.0,0.06,EDGE x2; STRAY x1
+Rockzard.png,4,2.77,2048x1536 (8x6 of 256px),0.0,0.16,EDGE x1; STATIC Back
+So.png,4,2.99,2048x1536 (8x6 of 256px),2.3,0.25,EDGE x1; HAZE 2.3%
+Soting.png,4,2.67,2048x1536 (8x6 of 256px),0.0,0.11,EDGE x2; STRAY x1
+Stumix.png,4,2.88,2048x1536 (8x6 of 256px),0.0,0.1,EDGE x2; STRAY x1
+Tete.png,4,2.67,1448x1086 (8x6 of 181px),0.3,0.32,EDGE x2; STRAY x1
+VF3.png,4,2.5,2048x1536 (8x6 of 256px),0.8,0.11,EDGE x2; JITTER Attack
+Coon.png,3,2.67,2560x1536 (10x6 of 256px),0.0,0.07,STATIC Idle
+Diamord.png,3,2.87,2048x1536 (8x6 of 256px),0.0,0.08,STATIC Idle
+Giong.png,3,2.98,2048x1536 (8x6 of 256px),0.0,0.1,EDGE x3
+Halode.png,3,2.71,1448x1086 (8x6 of 181px),29.9,0.45,HAZE 29.9%
+Hedarm.png,3,2.91,2048x1536 (8x6 of 256px),1.4,0.19,EDGE x3
+Pillartem.png,3,2.96,2048x1536 (8x6 of 256px),0.0,0.12,EDGE x1; STRAY x1
+Rot.png,3,2.73,2048x1536 (8x6 of 256px),0.0,0.08,EDGE x1; STRAY x1
+Shoeshi.png,3,2.57,2048x1536 (8x6 of 256px),1.2,0.07,EDGE x3
+Trelong.png,3,2.86,2048x1536 (8x6 of 256px),0.0,0.13,STATIC Back
+Zerohog.png,3,2.64,2048x1536 (8x6 of 256px),0.1,0.1,EDGE x3
+Bach.png,2,2.47,2048x1536 (8x6 of 256px),0.1,0.25,JITTER Hurt
+Bambi.png,2,2.85,2048x1536 (8x6 of 256px),0.0,0.17,JITTER Die
+Driworm.png,2,0.52,2048x1536 (8x6 of 256px),0.3,0.14,EDGE x2
+Kingess.png,2,2.98,2048x1536 (8x6 of 256px),0.0,0.1,STRAY x1
+VFcraft.png,2,2.73,2048x1536 (8x6 of 256px),0.0,0.07,JITTER Die
+Xiclospy.png,2,2.55,2048x1536 (8x6 of 256px),0.2,0.1,JITTER Attack
+Bubblo.png,1,2.59,2048x1536 (8x6 of 256px),0.0,0.11,EDGE x1
+Elemenape.png,1,2.96,2048x1536 (8x6 of 256px),0.0,0.09,EDGE x1
+Havi.png,1,0.44,2048x1536 (8x6 of 256px),0.0,0.09,EDGE x1
+Ivy.png,1,2.3,2048x1536 (8x6 of 256px),0.0,0.04,EDGE x1
+Lionard.png,1,2.46,2048x1536 (8x6 of 256px),0.0,0.11,EDGE x1
+Neogre.png,1,2.96,2048x1536 (8x6 of 256px),0.0,0.1,EDGE x1
+Rocketo.png,1,2.52,2048x1536 (8x6 of 256px),0.0,0.13,EDGE x1
+Zonnarya.png,1,2.68,2048x1536 (8x6 of 256px),0.0,0.12,EDGE x1
+Zonzonroa.png,1,2.95,2048x1536 (8x6 of 256px),0.0,0.08,EDGE x1
+Ageutro.png,0,2.73,2048x1536 (8x6 of 256px),0.0,0.09,
+BDrake.png,0,2.99,2048x1536 (8x6 of 256px),0.0,0.05,
+Blackmark.png,0,2.93,2048x1536 (8x6 of 256px),0.0,0.1,
+Buggi.png,0,2.4,2048x1536 (8x6 of 256px),0.0,0.11,
+Buttavi.png,0,2.37,2048x1536 (8x6 of 256px),0.0,0.11,
+Dbone.png,0,2.6,2048x1536 (8x6 of 256px),0.0,0.09,
+Dee.png,0,2.33,2048x1536 (8x6 of 256px),0.0,0.14,
+Djiking.png,0,2.94,2048x1536 (8x6 of 256px),0.0,0.19,
+Dravi.png,0,2.85,2048x1536 (8x6 of 256px),0.0,0.2,
+Echotaro.png,0,2.62,2048x1536 (8x6 of 256px),0.0,0.1,
+Ecliptix.png,0,2.55,2048x1536 (8x6 of 256px),0.0,0.18,
+Efansia.png,0,2.41,2560x1536 (10x6 of 256px),0.0,0.07,
+Elefira.png,0,2.81,2048x1536 (8x6 of 256px),0.2,0.17,
+Fantasia.png,0,2.97,2048x1536 (8x6 of 256px),0.0,0.11,
+Fazymizu.png,0,2.79,2048x1536 (8x6 of 256px),0.0,0.2,
+FonCanon.png,0,2.59,2560x1536 (10x6 of 256px),0.5,0.16,
+Galanu.png,0,2.96,2048x1536 (8x6 of 256px),0.0,0.11,
+Greedy.png,0,2.67,2048x1536 (8x6 of 256px),0.2,0.1,
+Gundamato.png,0,2.47,2048x1536 (8x6 of 256px),0.2,0.15,
+Havimetal.png,0,2.6,2048x1536 (8x6 of 256px),0.0,0.12,
+Havimoon.png,0,2.1,2048x1536 (8x6 of 256px),0.0,0.15,
+Iceflake.png,0,2.97,2048x1536 (8x6 of 256px),0.2,0.18,
+Labi.png,0,2.5,2048x1536 (8x6 of 256px),0.2,0.25,
+Leafkit.png,0,2.84,2048x1536 (8x6 of 256px),0.0,0.06,
+Lilo.png,0,2.77,2048x1536 (8x6 of 256px),0.0,0.09,
+Logavi.png,0,2.7,2048x1536 (8x6 of 256px),0.0,0.14,
+Manglong.png,0,2.59,2048x1536 (8x6 of 256px),0.1,0.12,
+Mateyo.png,0,2.56,2048x1536 (8x6 of 256px),0.0,0.08,
+Mechawood.png,0,2.94,2048x1536 (8x6 of 256px),0.0,0.17,
+Mianti.png,0,2.78,2048x1536 (8x6 of 256px),0.0,0.09,
+Midjin.png,0,2.93,2048x1536 (8x6 of 256px),0.0,0.13,
+Mothivi.png,0,2.65,2048x1536 (8x6 of 256px),0.0,0.17,
+MrTronu.png,0,2.67,2048x1536 (8x6 of 256px),0.0,0.28,
+Nimoja.png,0,2.93,2048x1536 (8x6 of 256px),0.0,0.06,
+Nudo.png,0,2.91,2048x1536 (8x6 of 256px),0.0,0.13,
+Pikazard.png,0,2.57,2048x1536 (8x6 of 256px),0.0,0.09,
+Puwalong.png,0,2.7,2048x1536 (8x6 of 256px),0.0,0.18,
+Pyrovi.png,0,2.62,2048x1536 (8x6 of 256px),0.0,0.06,
+Rockstorm.png,0,2.87,2048x1536 (8x6 of 256px),0.0,0.15,
+Sandkit.png,0,2.18,2048x1536 (8x6 of 256px),0.0,0.1,
+Soti.png,0,2.41,2048x1536 (8x6 of 256px),0.0,0.05,
+Soufon.png,0,2.92,2560x1536 (10x6 of 256px),0.0,0.13,
+Spirilla.png,0,2.65,2048x1536 (8x6 of 256px),0.0,0.14,
+Sproutle.png,0,2.73,2048x1536 (8x6 of 256px),0.0,0.04,
+Steelbone.png,0,2.77,2048x1536 (8x6 of 256px),0.0,0.09,
+Sushi.png,0,2.22,2048x1536 (8x6 of 256px),0.0,0.06,
+Teenfo.png,0,2.61,2048x1536 (8x6 of 256px),0.0,0.1,
+Thu.png,0,2.94,2048x1536 (8x6 of 256px),0.0,0.16,
+Thuti.png,0,2.66,2048x1536 (8x6 of 256px),0.0,0.13,
+Thuyng.png,0,2.62,2048x1536 (8x6 of 256px),0.0,0.13,
+Tifavi.png,0,2.54,2048x1536 (8x6 of 256px),0.0,0.15,
+Titanock.png,0,2.52,2048x1536 (8x6 of 256px),0.0,0.06,
+Trio.png,0,2.86,2048x1536 (8x6 of 256px),0.0,0.13,
+VFrhino.png,0,2.69,2048x1536 (8x6 of 256px),0.0,0.17,
+Wealrio.png,0,2.8,2048x1536 (8x6 of 256px),0.2,0.13,
+Woodvi.png,0,2.9,2048x1536 (8x6 of 256px),0.0,0.08,
+Yingyang.png,0,2.79,2048x1536 (8x6 of 256px),0.0,0.08,
+Youragon.png,0,2.95,2048x1536 (8x6 of 256px),0.0,0.13,
+Yvi.png,0,2.76,2048x1536 (8x6 of 256px),0.0,0.13,
+Zona.png,0,2.98,2048x1536 (8x6 of 256px),0.0,0.14,
