@@ -2081,11 +2081,11 @@
    "w": 768
   },
   "VFX/VFX_bind.png": {
-   "h": 724,
-   "sha256": "a6042534f451f3f0c9bde99bee3744779252d94e6f7ee7373235520133a38a7d",
-   "size": 1028396,
-   "v": "a6042534",
-   "w": 2172
+   "h": 512,
+   "sha256": "ea5f72d10b0b760eb8bdfdc593faa613fc533538ef09d2c168e07c8cab6c0ff0",
+   "size": 732422,
+   "v": "ea5f72d1",
+   "w": 3072
   },
   "VFX/VFX_burn.png": {
    "h": 512,
@@ -2096,9 +2096,9 @@
   },
   "VFX/VFX_fear.png": {
    "h": 512,
-   "sha256": "7f5e798f0f22f25629f75775e5db19b2e9d5da2d448b4c31770acea2f9318efb",
-   "size": 1633157,
-   "v": "7f5e798f",
+   "sha256": "75e3e71d7f0c4bca828cf3f12b183cf0813805fdd8406055f299c57a95ce61a4",
+   "size": 1349616,
+   "v": "75e3e71d",
    "w": 3072
   },
   "VFX/VFX_freeze.png": {
@@ -2117,9 +2117,9 @@
   },
   "VFX/VFX_poison.png": {
    "h": 512,
-   "sha256": "1518720f894c0ccec53ea0ba7318fb54f034a9cd9e4fb2c64be964c9fc22bf3e",
-   "size": 1188616,
-   "v": "1518720f",
+   "sha256": "6dbd92aa935152fb8181dca9e8b2cd56a80da656c21c7b9859253fdd41ec5f0b",
+   "size": 1251202,
+   "v": "6dbd92aa",
    "w": 3072
   },
   "VFX/VFX_shield.png": {
