@@ -262,10 +262,10 @@
   },
   "Icon/Gacha.png": {
    "h": 1024,
-   "sha256": "628ad3b1e0cb3cb4e2b6262ee96ce5a4bd5a6ccef78091ba275ce5e9c109c449",
-   "size": 1062889,
-   "v": "628ad3b1",
-   "w": 1536
+   "sha256": "0f134fbf315382b49966357a7f249eb18e5b6ccd80c55b992ce0522326517943",
+   "size": 1015832,
+   "v": "0f134fbf",
+   "w": 1024
   },
   "Icon/Icon001.png": {
    "h": 1280,
@@ -549,9 +549,9 @@
   },
   "Minimon/Bishopan.png": {
    "h": 1536,
-   "sha256": "753371bbe719a0365a333e2f7f81a72474b9822971bcf70d5581d7e4f58367e4",
-   "size": 2825818,
-   "v": "753371bb",
+   "sha256": "9a5f0c83c5d5d40d3e383ece391e16aa7670c8b1a2232da29f6b7284339ba4f0",
+   "size": 2520628,
+   "v": "9a5f0c83",
    "w": 2048
   },
   "Minimon/Bita.png": {
@@ -584,9 +584,9 @@
   },
   "Minimon/Boomizu.png": {
    "h": 1536,
-   "sha256": "cd757b0271120124c6ce07a642b7bdc96f18f12ce3326e1af218ebe2ccdfe434",
-   "size": 2105791,
-   "v": "cd757b02",
+   "sha256": "5149bf6bdd19f6dafddad76f9d6f73fe863ffc59c5189e5db35acf9aafc805b4",
+   "size": 1897630,
+   "v": "5149bf6b",
    "w": 2048
   },
   "Minimon/Brussi.png": {
@@ -752,9 +752,9 @@
   },
   "Minimon/Driworm.png": {
    "h": 1536,
-   "sha256": "c89dafe84b3f99b8ccb8fbaa3a072d95f3a877dcc59a48fee96e95fcf4be3425",
-   "size": 521620,
-   "v": "c89dafe8",
+   "sha256": "e248bf446c16b6ba706288f5b1090dbface1093979afe0e8ab24b2a42077845b",
+   "size": 1287992,
+   "v": "e248bf44",
    "w": 2048
   },
   "Minimon/Duona.png": {
@@ -969,10 +969,10 @@
   },
   "Minimon/Growly.png": {
    "h": 1536,
-   "sha256": "9e6ff59f3f11d1684a865c3eba3f0fd3c38366b1ec238bb2057bc66244acc726",
-   "size": 2379140,
-   "v": "9e6ff59f",
-   "w": 2560
+   "sha256": "ebd2530117d203469c6669667872b0032914f22f66fc55deb9046943840fb652",
+   "size": 2368447,
+   "v": "ebd25301",
+   "w": 2048
   },
   "Minimon/Gundamato.png": {
    "h": 1536,
@@ -990,9 +990,9 @@
   },
   "Minimon/Havi.png": {
    "h": 1536,
-   "sha256": "4306a5404dad11f2e02a4b10d4bd3b20f49fdab4da096c98a6c1e08aec355272",
-   "size": 435430,
-   "v": "4306a540",
+   "sha256": "deeb477cc714ebf3a1592ae848db64c9ce12fc31d8c2f6d1953413a5ef3adb5d",
+   "size": 1320539,
+   "v": "deeb477c",
    "w": 2048
   },
   "Minimon/Havimetal.png": {
@@ -1109,9 +1109,9 @@
   },
   "Minimon/Ivy.png": {
    "h": 1536,
-   "sha256": "23a201de98922ddecab6849955b71ef43645186c4716326ee98141967e833ec6",
-   "size": 2304365,
-   "v": "23a201de",
+   "sha256": "2eb8febbc5e55da0bdc5f6d05840e98a190987f014e64b2b13e0a5b730759183",
+   "size": 2140824,
+   "v": "2eb8febb",
    "w": 2048
   },
   "Minimon/Kimboo.png": {
@@ -1186,9 +1186,9 @@
   },
   "Minimon/Manglong.png": {
    "h": 1536,
-   "sha256": "411168db9d7264083d7f9de7d945a49cb7e10c1fb89e4e192da972260be0a2e9",
-   "size": 2587695,
-   "v": "411168db",
+   "sha256": "79b562c4f76e6c6ea4d0917c67f94a0cc2f38f8d1154b21371682b8241fab7b6",
+   "size": 2669503,
+   "v": "79b562c4",
    "w": 2048
   },
   "Minimon/Mateyo.png": {
@@ -1221,9 +1221,9 @@
   },
   "Minimon/Mianti.png": {
    "h": 1536,
-   "sha256": "0dc8705d6f3edf7ed8453ab91c00b34c4c84383e0b9c6f4d60057a33eb24268e",
-   "size": 2783114,
-   "v": "0dc8705d",
+   "sha256": "d609ab55a39f2d59bc9a714ea3be8d41cf04559a2df0c8fb59804d414cb386dd",
+   "size": 2513952,
+   "v": "d609ab55",
    "w": 2048
   },
   "Minimon/Midjin.png": {
@@ -1528,11 +1528,11 @@
    "w": 2048
   },
   "Minimon/Sodibula.png": {
-   "h": 1086,
-   "sha256": "996f18a700372f224d6014258e4699620602e2b44c02c851f99c562c0f8616ab",
-   "size": 2973780,
-   "v": "996f18a7",
-   "w": 1448
+   "h": 1536,
+   "sha256": "d85a09cf77fb0064d509bdd0eb15538349893a943ecab5a601d9369e2d9b478e",
+   "size": 5937939,
+   "v": "d85a09cf",
+   "w": 2048
   },
   "Minimon/Solvi.png": {
    "h": 1536,
@@ -1669,9 +1669,9 @@
   },
   "Minimon/Sufomi.png": {
    "h": 1536,
-   "sha256": "b46f6736717703cfe13dece1c1c8f57774f8eb3db69762ad6569799607629275",
-   "size": 2771675,
-   "v": "b46f6736",
+   "sha256": "1fbc6e57c6c8eb473404f440fd6a44511d3c5bed519a31dd262e4f5448856b1a",
+   "size": 2581176,
+   "v": "1fbc6e57",
    "w": 2048
   },
   "Minimon/Sushi.png": {
