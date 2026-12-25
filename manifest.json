@@ -1,5 +1,5 @@
 {
- "count": 324,
+ "count": 339,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -1975,6 +1975,13 @@
    "v": "18e4e47b",
    "w": 2048
   },
+  "Pixcelmon/Bambi.png": {
+   "h": 384,
+   "sha256": "8e75da328ec26604154e07c8c4f0dad8fbbc45018bb54ad3594157dd7702da70",
+   "size": 205168,
+   "v": "8e75da32",
+   "w": 512
+  },
   "Pixcelmon/Bita.png": {
    "h": 1024,
    "sha256": "8642861b80e633212ef6314d6012cf9051471ba8e8f6d642d15f7ec040b0d921",
@@ -2268,6 +2275,94 @@
    "size": 1649022,
    "v": "4753eac6",
    "w": 2304
+  },
+  "pixel_chars/Bambi/out/Bambi_pixel_64.png": {
+   "h": 384,
+   "sha256": "64cb926c2e36878f0fc2719565e174da74e448b3cae906c931a990a069d99594",
+   "size": 102735,
+   "v": "64cb926c",
+   "w": 512
+  },
+  "pixel_chars/Bambi/raw/row_01.png": {
+   "h": 864,
+   "sha256": "4b725e223fceede9a1614cae55da2f4705ad3c29c464b2fb6375837b0578740c",
+   "size": 565885,
+   "v": "4b725e22",
+   "w": 1152
+  },
+  "pixel_chars/Bambi/raw/row_02.png": {
+   "sha256": "1fc0b5abcfdcf9388ca2894c5fd6b314af1872d38d2d9f1fa2652bf03d3d1223",
+   "size": 997710,
+   "v": "1fc0b5ab"
+  },
+  "pixel_chars/Bambi/raw/row_03.png": {
+   "h": 1086,
+   "sha256": "ce85a683c423882bcdd546d691b2318a8cbf0ccdccefa0284cc71b262f89f644",
+   "size": 1609106,
+   "v": "ce85a683",
+   "w": 1448
+  },
+  "pixel_chars/Bambi/raw/row_04.png": {
+   "sha256": "17aa58c140d17cdf1c7460bc5dfd519b815475667429a861e751540c41464e72",
+   "size": 1009982,
+   "v": "17aa58c1"
+  },
+  "pixel_chars/Bambi/raw/row_05.png": {
+   "sha256": "e61acb5e78d245f14a160bb2f393644287df14e3d4fe3185ee30c48e63e70aa6",
+   "size": 998428,
+   "v": "e61acb5e"
+  },
+  "pixel_chars/Bambi/raw/row_06.png": {
+   "sha256": "1c5c0401fbe4729ce5a595866db3334aec54c2ead3bdeecb75dbc7a2a8c83477",
+   "size": 894430,
+   "v": "1c5c0401"
+  },
+  "pixel_chars/Bambi/relay_prompts.json": {
+   "sha256": "2cac666f92864bd23a6361357d2fb021a634814056a450da5d0b3a002649051c",
+   "size": 8889,
+   "v": "2cac666f"
+  },
+  "pixel_chars/Bambi/strips/row_01_8f.png": {
+   "h": 64,
+   "sha256": "8331375e0202b3b7ffdb8b1591864aa23499a4d6f78aed98e346449acc7a9a9e",
+   "size": 25167,
+   "v": "8331375e",
+   "w": 512
+  },
+  "pixel_chars/Bambi/strips/row_02_8f.png": {
+   "h": 64,
+   "sha256": "58981604dd5ca104078ddafe0d61803d3243cbe3001e2c2000880fa2c9f40331",
+   "size": 29470,
+   "v": "58981604",
+   "w": 512
+  },
+  "pixel_chars/Bambi/strips/row_03_8f.png": {
+   "h": 64,
+   "sha256": "1604db8aeaa1566452100127c89e8c4d4c8f293e7bec4f432da846733421d198",
+   "size": 21648,
+   "v": "1604db8a",
+   "w": 512
+  },
+  "pixel_chars/Bambi/strips/row_04_8f.png": {
+   "h": 64,
+   "sha256": "4b648f6448ad8c0a0dd45bcfe7308b5dc7fd87705db4f738ee819b070f9c6a09",
+   "size": 32119,
+   "v": "4b648f64",
+   "w": 512
+  },
+  "pixel_chars/Bambi/strips/row_05_8f.png": {
+   "h": 64,
+   "sha256": "07a20829abdf840127c701a42218dc1b0d53a03a8ca66f805657796d1dc6ecf8",
+   "size": 33498,
+   "v": "07a20829",
+   "w": 512
+  },
+  "pixel_chars/Bambi/strips/row_06_8f.png": {
+   "h": 64,
+   "sha256": "95feecff511c6c6905a3074fb362cf65e8ebea22af67ce38c6f9b1766bf490ae",
+   "size": 20171,
+   "v": "95feecff",
+   "w": 512
   }
  },
  "schema": 1
