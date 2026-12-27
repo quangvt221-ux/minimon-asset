@@ -1,5 +1,5 @@
 {
- "count": 339,
+ "count": 347,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -325,9 +325,9 @@
   },
   "Icon/Icon009.png": {
    "h": 1280,
-   "sha256": "d7e78cac7d3906e01046243b11b7761641650076bcce36522077086204fbe15d",
-   "size": 2622876,
-   "v": "d7e78cac",
+   "sha256": "77ba9ee4872c4c6cff02ccc29e00a89b8435eecb389f923df15db86eaab21ede",
+   "size": 3189121,
+   "v": "77ba9ee4",
    "w": 1280
   },
   "Icon/IconA1.png": {
@@ -610,6 +610,13 @@
    "v": "73862235",
    "w": 2048
   },
+  "Minimon/Bunyfrice.png": {
+   "h": 1536,
+   "sha256": "02894f96daf9db07659e9be4c9739d3d7144da556a962c2382af0bf8f469bfcf",
+   "size": 5426706,
+   "v": "02894f96",
+   "w": 2048
+  },
   "Minimon/Buptus.png": {
    "h": 1536,
    "sha256": "cc8faaed470fb2998c3f6edfe36fadc3232a6a04ec98ab49e4fd52ca492b3403",
@@ -890,6 +897,13 @@
    "v": "4f6365bd",
    "w": 2048
   },
+  "Minimon/Frostman.png": {
+   "h": 1536,
+   "sha256": "5b7ea2cd9e03d968723ac02ec844818c35e1befbd7a37510bfeec9c6912b7378",
+   "size": 6264923,
+   "v": "5b7ea2cd",
+   "w": 2048
+  },
   "Minimon/Frostpup.png": {
    "h": 1536,
    "sha256": "88060cb9d3fb66a059edaae80d4d5be87618dfe513950c09b4dbec19035097cf",
@@ -987,6 +1001,13 @@
    "size": 2322439,
    "v": "b8a87366",
    "w": 1448
+  },
+  "Minimon/Haricre.png": {
+   "h": 1536,
+   "sha256": "c84d63dd04d9aed97508d9bd3030d49e784a8774c3dd4101858d211caeadfe9f",
+   "size": 3502203,
+   "v": "c84d63dd",
+   "w": 2048
   },
   "Minimon/Havi.png": {
    "h": 1536,
@@ -1413,6 +1434,13 @@
    "sha256": "a5a42593d3df069098221f80b8ce088a3a6b9c32256cc5763e6e02cd9c4a2771",
    "size": 5174628,
    "v": "a5a42593",
+   "w": 2048
+  },
+  "Minimon/Raflae.png": {
+   "h": 1536,
+   "sha256": "31a1f5b1bbe377afca03cb4ffc8a8f1e2655b56e17071e59d066865a1cf316e8",
+   "size": 4900555,
+   "v": "31a1f5b1",
    "w": 2048
   },
   "Minimon/Ramborio.png": {
@@ -1989,12 +2017,40 @@
    "v": "8642861b",
    "w": 1536
   },
+  "Pixcelmon/Bunyfrice_p.png": {
+   "h": 1536,
+   "sha256": "ed08fa168549cc0ac4dcbe0097f0c08830a3bb71a3641d0485d008c5d0b2f7d6",
+   "size": 5185173,
+   "v": "ed08fa16",
+   "w": 2048
+  },
   "Pixcelmon/Chita.png": {
    "h": 1086,
    "sha256": "44e8ec903a86c5492334f078d0785052dd424f092f902a2eb251dfc659d76d03",
    "size": 2473569,
    "v": "44e8ec90",
    "w": 1448
+  },
+  "Pixcelmon/Frostman.png": {
+   "h": 1536,
+   "sha256": "b5290478e2a025bff45fbe843e65d334a5689cd2afd6a48adcee64b8e65094c4",
+   "size": 3449326,
+   "v": "b5290478",
+   "w": 2048
+  },
+  "Pixcelmon/Haricre.png": {
+   "h": 1536,
+   "sha256": "d9e7b8e3f246e84d15b26aa7ecbfdeb87bfb45970c76169c543cc0f980aa6ffc",
+   "size": 4877036,
+   "v": "d9e7b8e3",
+   "w": 2048
+  },
+  "Pixcelmon/Raflae.png": {
+   "h": 384,
+   "sha256": "20241d43cccc4c973ac4d881dc0ebe09ab7af47abfced018e3acb246a99707db",
+   "size": 292985,
+   "v": "20241d43",
+   "w": 512
   },
   "VFX/B1.png": {
    "h": 768,
