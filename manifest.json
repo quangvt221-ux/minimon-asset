@@ -1,5 +1,5 @@
 {
- "count": 357,
+ "count": 369,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -270,10 +270,70 @@
    "size": 2789580,
    "v": "bdc4e142"
   },
+  "Field/static/base_h.webp": {
+   "sha256": "218a28f755d7b42fcec92b634195fbba9246d05b2a24cceaae01d1174c4d4265",
+   "size": 2512760,
+   "v": "218a28f7"
+  },
+  "Field/static/base_s.webp": {
+   "sha256": "fd96488f6f3fe6dc2aa2049a645f1b1bcde06b2dc97e78e2b6324b9cc63f0bb2",
+   "size": 2253206,
+   "v": "fd96488f"
+  },
+  "Field/static/base_w.webp": {
+   "sha256": "772ef1a705056c84a5eafaaf29aa352315c6a5402eac42dd84a1f1d211ad78e1",
+   "size": 2455852,
+   "v": "772ef1a7"
+  },
+  "Field/static/trans_d_w.webp": {
+   "sha256": "2943a51352b82104a7c3b1f6a3fcd143fad6d7fb62759de0da897e7a01f072c2",
+   "size": 1093406,
+   "v": "2943a513"
+  },
   "Field/static/trans_g_d.webp": {
    "sha256": "e44fc6f6d30519270e4fc0e58c47ae5cea43f5b0ffc4aba639f78bbf98eb4276",
    "size": 657122,
    "v": "e44fc6f6"
+  },
+  "Field/static/trans_g_s.webp": {
+   "sha256": "c7964a4ffe960042e53e3394eed7ffa5ecc014dd9592e793e8e2bd88303695f3",
+   "size": 1263152,
+   "v": "c7964a4f"
+  },
+  "Field/static/trans_g_w.webp": {
+   "sha256": "f0a3d4f543326ddb54ac91c45eaec176fd04b6e3c3cf8c8ed0390ccb81a280ad",
+   "size": 1587908,
+   "v": "f0a3d4f5"
+  },
+  "Field/static/trans_h_d.webp": {
+   "sha256": "6a4cb6d0feab1e761505834f6caf7ad5b88896e2303fee35fb892202dc75a632",
+   "size": 1306452,
+   "v": "6a4cb6d0"
+  },
+  "Field/static/trans_h_g.webp": {
+   "sha256": "19d8240f0516cf26febae8a834010c9f4129a4aed8e35fbdaca2404021320940",
+   "size": 1322812,
+   "v": "19d8240f"
+  },
+  "Field/static/trans_h_s.webp": {
+   "sha256": "5a21f257a6b7aceb1539acd196fe7d3d4a284ebda4933cdad6c9183f2a5bece3",
+   "size": 1277304,
+   "v": "5a21f257"
+  },
+  "Field/static/trans_h_w.webp": {
+   "sha256": "6b253682a653c9172c653194f1f03474be4643c03b9e84e57c92be2a6815665f",
+   "size": 1467356,
+   "v": "6b253682"
+  },
+  "Field/static/trans_s_d.webp": {
+   "sha256": "61a85b82bf2179301e2914d0ba36da7c93b1dfb10aeca9469c947cfc965cbeb6",
+   "size": 1326528,
+   "v": "61a85b82"
+  },
+  "Field/static/trans_s_w.webp": {
+   "sha256": "e7ddf52dcbed4f7af0ba570355423f16d78f9d8d10985469fbe0815c5e2d43fe",
+   "size": 1347538,
+   "v": "e7ddf52d"
   },
   "Icon/Gacha.png": {
    "h": 1024,
