@@ -261,9 +261,9 @@
    "w": 1254
   },
   "Field/static/base_d.webp": {
-   "sha256": "55ca36b85d335965e8cead1129ee24da5fe1d9aa6f70b06b2b6ac6d73cdcbb52",
-   "size": 1873260,
-   "v": "55ca36b8"
+   "sha256": "416ff9439a4969192fc49d1b518b35e7fc1cf5876272738fa129af0b43882ba9",
+   "size": 1820790,
+   "v": "416ff943"
   },
   "Field/static/base_g.webp": {
    "sha256": "30e5062bbd4957f5c99587a814a8e71be1430a480117bfe528a16e8d4f32f030",
@@ -326,9 +326,9 @@
    "v": "72b7283f"
   },
   "Field/static/trans_s_d.webp": {
-   "sha256": "a9ccb1c53b60fe6badf0ac64e76c716613423242e6c71328b1457266f618ba85",
-   "size": 1064150,
-   "v": "a9ccb1c5"
+   "sha256": "247a6fc00e8133ce18cd0409c71368295de99b17a0d3202b0548a4baf39b44e8",
+   "size": 1063772,
+   "v": "247a6fc0"
   },
   "Field/static/trans_s_w.webp": {
    "sha256": "767848ccfe212fddf6a4474a3db9c3f4cd2a8b1377b1862bc2805c30ff810b83",
