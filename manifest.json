@@ -261,19 +261,19 @@
    "w": 1254
   },
   "Field/static/base_d.webp": {
-   "sha256": "bca78017c91f76a0c071082e87928aef4c32f78b95e049e0be6811d830902df4",
-   "size": 826330,
-   "v": "bca78017"
+   "sha256": "55ca36b85d335965e8cead1129ee24da5fe1d9aa6f70b06b2b6ac6d73cdcbb52",
+   "size": 1873260,
+   "v": "55ca36b8"
   },
   "Field/static/base_g.webp": {
-   "sha256": "ea73f46cf64d84bb0566dc31742f12af9bf59d1b769296b632c543906abed092",
-   "size": 1276238,
-   "v": "ea73f46c"
+   "sha256": "bdc4e14253b191658cc5d06bf5373f348ab4206675eb0d9a4f73ffe274d27ec7",
+   "size": 2789580,
+   "v": "bdc4e142"
   },
   "Field/static/trans_g_d.webp": {
-   "sha256": "30f9bb196511e435d6516eda0f4560b89d4b9399d82dd27518410bdc81e640b9",
-   "size": 658024,
-   "v": "30f9bb19"
+   "sha256": "e44fc6f6d30519270e4fc0e58c47ae5cea43f5b0ffc4aba639f78bbf98eb4276",
+   "size": 657122,
+   "v": "e44fc6f6"
   },
   "Icon/Gacha.png": {
    "h": 1024,
