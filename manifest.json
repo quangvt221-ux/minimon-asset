@@ -1,5 +1,5 @@
 {
- "count": 354,
+ "count": 357,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -259,6 +259,21 @@
    "size": 1988403,
    "v": "a4239e1d",
    "w": 1254
+  },
+  "Field/static/base_d.webp": {
+   "sha256": "bca78017c91f76a0c071082e87928aef4c32f78b95e049e0be6811d830902df4",
+   "size": 826330,
+   "v": "bca78017"
+  },
+  "Field/static/base_g.webp": {
+   "sha256": "ea73f46cf64d84bb0566dc31742f12af9bf59d1b769296b632c543906abed092",
+   "size": 1276238,
+   "v": "ea73f46c"
+  },
+  "Field/static/trans_g_d.webp": {
+   "sha256": "30f9bb196511e435d6516eda0f4560b89d4b9399d82dd27518410bdc81e640b9",
+   "size": 658024,
+   "v": "30f9bb19"
   },
   "Icon/Gacha.png": {
    "h": 1024,
