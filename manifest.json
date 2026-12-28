@@ -266,14 +266,14 @@
    "v": "55ca36b8"
   },
   "Field/static/base_g.webp": {
-   "sha256": "bdc4e14253b191658cc5d06bf5373f348ab4206675eb0d9a4f73ffe274d27ec7",
-   "size": 2789580,
-   "v": "bdc4e142"
+   "sha256": "6764a249552e187ad6613406bf4aca5498c05618e233727b2447f9cf4f9fa3fe",
+   "size": 2366314,
+   "v": "6764a249"
   },
   "Field/static/base_h.webp": {
-   "sha256": "218a28f755d7b42fcec92b634195fbba9246d05b2a24cceaae01d1174c4d4265",
-   "size": 2512760,
-   "v": "218a28f7"
+   "sha256": "9fd4e0e6ced8c2463b9f8b9860e466354c175860aee780a4e4c72e43e15ca274",
+   "size": 2127216,
+   "v": "9fd4e0e6"
   },
   "Field/static/base_s.webp": {
    "sha256": "fd96488f6f3fe6dc2aa2049a645f1b1bcde06b2dc97e78e2b6324b9cc63f0bb2",
@@ -311,9 +311,9 @@
    "v": "6a4cb6d0"
   },
   "Field/static/trans_h_g.webp": {
-   "sha256": "19d8240f0516cf26febae8a834010c9f4129a4aed8e35fbdaca2404021320940",
-   "size": 1322812,
-   "v": "19d8240f"
+   "sha256": "0e0c8e5e41bcaf549d715978e4d3f7357fb1bcb399d22d0ef744ac6cee2e8363",
+   "size": 1185896,
+   "v": "0e0c8e5e"
   },
   "Field/static/trans_h_s.webp": {
    "sha256": "5a21f257a6b7aceb1539acd196fe7d3d4a284ebda4933cdad6c9183f2a5bece3",
@@ -331,9 +331,9 @@
    "v": "61a85b82"
   },
   "Field/static/trans_s_w.webp": {
-   "sha256": "e7ddf52dcbed4f7af0ba570355423f16d78f9d8d10985469fbe0815c5e2d43fe",
-   "size": 1347538,
-   "v": "e7ddf52d"
+   "sha256": "767848ccfe212fddf6a4474a3db9c3f4cd2a8b1377b1862bc2805c30ff810b83",
+   "size": 1219904,
+   "v": "767848cc"
   },
   "Icon/Gacha.png": {
    "h": 1024,
