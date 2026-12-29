@@ -1,5 +1,5 @@
 {
- "count": 384,
+ "count": 388,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -354,12 +354,40 @@
    "v": "d49ee0ce",
    "w": 1024
   },
+  "Field/static/f_d.png": {
+   "h": 640,
+   "sha256": "95ae3fd0bf4d561f6ed7e607fd40be68260f52a2b120af07aca0d93aba3e6371",
+   "size": 625164,
+   "v": "95ae3fd0",
+   "w": 768
+  },
   "Field/static/f_g.png": {
    "h": 640,
    "sha256": "17636098133a29c80ac7251c9562d598676a0f3c2d9eaccba70172aca2164e91",
    "size": 307374,
    "v": "17636098",
    "w": 768
+  },
+  "Field/static/f_h.png": {
+   "h": 640,
+   "sha256": "b964cd39528a236f3e8dced8ef597bbfcd64fc4385b259679dc72a00d7adaeb3",
+   "size": 451402,
+   "v": "b964cd39",
+   "w": 768
+  },
+  "Field/static/f_s.png": {
+   "h": 640,
+   "sha256": "102633f7c38e3a39c09c15275b52fe0d0ab57777c0d77eb8024b92d908b27cce",
+   "size": 435581,
+   "v": "102633f7",
+   "w": 768
+  },
+  "Field/static/f_w.png": {
+   "h": 1280,
+   "sha256": "2ead37966c66c8c4270c70634c418b7246203bbf00a7b8c3d714fe70013a6949",
+   "size": 2877288,
+   "v": "2ead3796",
+   "w": 1536
   },
   "Field/static2/base_d.webp": {
    "sha256": "416ff9439a4969192fc49d1b518b35e7fc1cf5876272738fa129af0b43882ba9",
