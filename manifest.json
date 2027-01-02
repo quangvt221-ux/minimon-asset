@@ -1,5 +1,5 @@
 {
- "count": 396,
+ "count": 404,
  "files": {
   "Field/DoiCoNon.png": {
    "h": 768,
@@ -2426,9 +2426,9 @@
   },
   "VFX/VFX_CORE_05.png": {
    "h": 1152,
-   "sha256": "8c4c570dad9166dae42903af255a01db0afeee532c4c5ab3d8fa5f09b22db99c",
-   "size": 1485767,
-   "v": "8c4c570d",
+   "sha256": "e045e39b35e4a9a43eeeb3a21b88fe71c3e2171ad7d595930b3f532e62e39487",
+   "size": 1360226,
+   "v": "e045e39b",
    "w": 768
   },
   "VFX/VFX_CORE_06.png": {
@@ -2444,6 +2444,62 @@
    "size": 1491944,
    "v": "a58540ef",
    "w": 768
+  },
+  "VFX/VFX_G_dark.png": {
+   "h": 768,
+   "sha256": "c3585f909ae852864a94fc6d2430a6554530ca214e1ce21ba49b7eeeeb8252cc",
+   "size": 312801,
+   "v": "c3585f90",
+   "w": 1152
+  },
+  "VFX/VFX_G_earth.png": {
+   "h": 768,
+   "sha256": "b57509af8ac4e9f7cfb22410a8db3c4a4757302f320943e71f1b2c55318eea64",
+   "size": 358204,
+   "v": "b57509af",
+   "w": 1152
+  },
+  "VFX/VFX_G_electric.png": {
+   "h": 768,
+   "sha256": "afe0ca321531e36709d3fb92b940e723832873fa72d9c7e2b578108dc54d54b9",
+   "size": 276537,
+   "v": "afe0ca32",
+   "w": 1152
+  },
+  "VFX/VFX_G_fire.png": {
+   "h": 768,
+   "sha256": "5e03f6646752376474d8c04e3757d208e6ad0d80b68ac9e10bc849d12897e714",
+   "size": 275831,
+   "v": "5e03f664",
+   "w": 1152
+  },
+  "VFX/VFX_G_ice.png": {
+   "h": 768,
+   "sha256": "9916316ce19222d06cda7335271194c526777db967b75e6dffc1f83ad54d4c8e",
+   "size": 327370,
+   "v": "9916316c",
+   "w": 1152
+  },
+  "VFX/VFX_G_magic.png": {
+   "h": 768,
+   "sha256": "cfb046b56ce72e70462ecd1ffd43f8ed5f7f4c759b154da3f866cb34955daf3a",
+   "size": 142474,
+   "v": "cfb046b5",
+   "w": 1152
+  },
+  "VFX/VFX_G_nature.png": {
+   "h": 768,
+   "sha256": "16219da9002674c7b2a4afface698273725a8b829573aec6b355120a5ef71168",
+   "size": 318736,
+   "v": "16219da9",
+   "w": 1152
+  },
+  "VFX/VFX_G_water.png": {
+   "h": 768,
+   "sha256": "eb7af9ddcad8d82d564d816b77b078f9acac17055f548efb603a75dc43c53271",
+   "size": 314475,
+   "v": "eb7af9dd",
+   "w": 1152
   },
   "VFX/VFX_bind.png": {
    "h": 512,
